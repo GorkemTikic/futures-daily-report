@@ -1,0 +1,187 @@
+{
+  "oneLine": "11月28日周六，比特币和以太坊各下跌约0.9%，恐惧情绪达到极端水平，83%的山寨币下跌，World Liberty Financial的WLFI代币在该项目支撑一笔问题贷款后暴跌52%。",
+  "caveman": "周六加密货币市场陷入困境。比特币和以太坊各下跌约1%。更糟糕的是，几乎所有其他币种（100个中有83个）都下跌了。恐惧指数创出历史新低。最可怕的故事是World Liberty Financial——这是一个由特朗普和他的家人支持的大项目。他们的代币WLFI损失了一半的价值，因为公司不得不救助一笔即将违约的贷款。这就是让投资者对加密货币感到非常恐慌的那种日子。",
+  "priceVolumeSummary": "比特币收于$59,340.80（币安标记价格$59,335.19），以太坊收于$1,646.66（标记价格$1,646.47），各交易所价格相差在0.5%以内。币安在两个交易对上交易量领先，BTC日成交量达$5.58亿，ETH日成交量达$3.04亿。",
+  "positioningSummary": "比特币融资费率在4.7%至10.95%年化范围内（币安衍生品交易所最高），表明即使价格下跌，多头仍向空头支付费率——交易者为反弹做好准备。以太坊融资费率波动范围从-0.64%（币安衍生品交易所）至+10.73%（Bitget）。在币安，比特币多空持仓比为3.00（空头占优），但大户（最大的账户）仍保持看多，多空比为2.06:1。比特币的主动买卖比为0.9992，基本平衡但略有卖压。币安永续合约中仅16.6%在收盘时上涨，反映出广泛投降。恐惧贪婪指数从12下跌至10（极度恐惧）。",
+  "stocksSummary": "周六——亚洲（韩国、香港、中国）和美国没有现货股市交易。币安商品永续合约基本持平（黄金-0.011%，白银-0.182%，WTI原油-0.227%），未反映已关闭的现货市场走势。",
+  "movers": [
+    {
+      "symbol": "WLFIUSDT",
+      "explanation": "World Liberty Financial的代币因该特朗普支持的项目支撑了一笔由其首席技术官共同创立的协议上的稳定币贷款而暴跌52.8%至$0.0169。大额出金触发进一步抛售，贾斯汀·孙公开呼吁下架该代币。",
+      "hasCause": true
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "explanation": "Portal代币在$398M成交量下下跌63.8%至$0.01486。未发现明确的公告或新闻解释此次下跌。",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "EVAA在$536M成交量下暴涨102.2%至$2.7197，波动剧烈。未发现可识别的新闻事件或公告解释此次上涨。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "World Liberty Financial的WLFI代币暴跌52%，特朗普支持的项目为问题贷款辩护",
+        "what": "World Liberty为其在由其首席技术官共同创立的协议上支撑的贷款辩护数小时后，币安上的大额抛售将WLFI推至历史低点，其USD1稳定币一度脱钩。贾斯汀·孙公开呼吁从交易所下架该代币。",
+        "coins": "WLFI, USD1 stablecoin",
+        "timeUTC": "2026-11-28 02:30 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+      },
+      {
+        "headline": "比特币和以太坊各下跌近1%，市场广度跌至16.6%，恐惧指数触及极端",
+        "what": "主要交易对BTC和ETH各下跌约0.92%，币安永续合约中83%收跌。市场广泛投降使恐惧贪婪指数跌至10（极度恐惧），较前一天的12下跌。",
+        "coins": "BTC, ETH, broad market",
+        "timeUTC": "2026-11-28 23:59 UTC",
+        "source": "Data pack / Binance",
+        "url": "https://www.binance.com"
+      },
+      {
+        "headline": "比特币反弹面临129亿美元流动性危机，以太坊上的Tether供应收缩",
+        "what": "跨区块链USDT总供应继续下降——四年来最大幅度收缩。CryptoQuant和市场观察者警告，稳定币流动性萎缩可能成为比特币持续反弹的阻力。",
+        "coins": "BTC, USDT",
+        "timeUTC": "2026-11-28 10:40 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "乌克兰通过加密货币税收法案；稳定币接收方规则仍不明确",
+          "what": "乌克兰议会批准了对年度加密货币收益征税并将加密货币服务提供商纳入监管的法案。该法案预计将带来3.3亿美元收入，但对稳定币收益如何征税仍有疑问。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 18:17 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/"
+        },
+        {
+          "headline": "拉脱维亚央行反对比特币储备计划，对代币化持谨慎态度",
+          "what": "拉脱维亚金融情报部门将加密货币公司的风险等级提升至中高风险，反对国内比特币储备提议，同时支持10%加密货币税申报期以确保合规。",
+          "coins": "BTC, general",
+          "timeUTC": "2026-11-28 15:19 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安获得在不丹建立亚洲中心的初步批准",
+          "what": "币安通过获得不丹的原则性批准建立地区中心，实现了其扩展战略的里程碑。这是继该交易所2025年推出国家加密货币旅游支付系统之后的举动。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 02:30 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Bybit的14亿美元黑客事件事后调查完成但保密",
+          "what": "Bybit完成了对重大黑客事件的法医报告，但以安全考虑为由拒绝公开发布完整细节。该交易所依赖初步的2025年法医报告，同时保持最终调查结果的机密性。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 02:00 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Tether在Bitdeer股价暴跌87%后增持1000万美元股份",
+          "what": "Tether将其在采矿相关公司Bitdeer的持股增加10%至4145万股，尽管因稀释其投票权下降至17.9%。尽管Bitdeer股价大幅下跌，Tether仍进行了此次增持。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 12:48 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11-28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
+        },
+        {
+          "headline": "俄罗斯风险投资家被曝为Tether数十亿美元股东",
+          "what": "《金融时报》报道称，俄罗斯风险投资家贝兹罗德尼赫在2017年左右投资了Tether，是重要的长期持有者。贝兹罗德尼赫曾是卡巴斯基实验室的高管和少数股东。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 23:16 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "CZ对Netflix的《慈善家》系列提出异议，对涉嫌诽谤发出法律威胁",
+          "what": "币安创始人赵长鹏称Netflix该剧'基本上是诽谤'，并表示正在与律师沟通。赵长鹏表示，该剧的时机可能是为了在可能为被定罪的FTX创始人山姆·班克曼·弗里德争取赦免之前改变公众认知。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 14:36 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599"
+        },
+        {
+          "headline": "东盟+3国家同意探索加密货币支付合作",
+          "what": "来自东南亚和东亚国家的工作组同意研究加强国内数字支付网络连接性并协调法规，以便利加密货币跨境结算。",
+          "coins": "general",
+          "timeUTC": "2026-11-28 08:11 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Germany CPI Flash (30 Nov 13:00 UTC) — moderate economic data release; traditionally prompts euro and risk-asset repricing.",
+      "typicalReaction": "对美元/欧元和股票影响有限；加密货币通常跟随传统市场风险情绪。"
+    },
+    {
+      "event": "US Non-Farm Payrolls (04 Dec 13:30 UTC) — major US employment data, historically moves crypto via equity and USD index repricing.",
+      "typicalReaction": "如果数据超出预期，BTC/ETH和山寨币将出现大量成交和波动。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "融资费率",
+      "definition": "永续期货多头和空头持仓者之间的定期支付。当融资费率为正时，多头向空头支付（表明多头过度自信）；当为负时，空头向多头支付。年化费率显示交易者全年的预期。如此高的费率（4.7%-10.95%）意味着多头愿意支付，押注价格上涨。"
+    },
+    {
+      "term": "多空持仓比",
+      "definition": "持有多头头寸（押注价格上升）的交易者与持有空头头寸（押注价格下跌）的交易者的比率。比率高于1.0表示多头多于空头；低于1.0表示空头多于多头。在2026年11月28日，BTC的多空比为3.00（每个多头对应3个空头），表明看空持仓。"
+    },
+    {
+      "term": "大户持仓比",
+      "definition": "交易所上最大交易者的多空持仓比（非所有交易者）。用于衡量大额玩家是否看涨或看跌。在2026年11月28日，BTC大户持仓比为2.06:1的多头（尽管该日下跌，仍保持看涨）。"
+    },
+    {
+      "term": "主动买卖比",
+      "definition": "衡量实时订单簿交易中积极买盘与积极卖盘的比例。吃单订单以当前价格立即成交（积极）。高于1.0表示更多积极买盘；低于1.0表示更多积极卖盘。在2026年11月28日，BTC为0.9992（基本平衡，略有卖压）。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于计算永续期货盈亏的参考价格，通常由现货价格加上小额溢价（基差）计算。防止价格与真实现货市场差异过大。"
+    },
+    {
+      "term": "持仓量",
+      "definition": "永续期货交易所或交易对上所有交易者的所有未平仓多头和空头头寸的总价值。持仓量上升表示更多交易者建立头寸（通常看涨）；下降表示交易者平仓（通常看跌）。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "市场上某一天上涨的币种或资产相对于下跌币种的百分比。高广度（许多币上涨）表示强势；低广度（大多币下跌）表示弱势。在2026年11月28日，币安永续合约中仅16.6%上涨。"
+    },
+    {
+      "term": "恐惧贪婪指数",
+      "definition": "加密货币市场情绪指标，范围从0（极度恐惧）到100（极度贪婪）。它结合了波动率、交易量、社交媒体、市场主导地位和趋势数据。在2026年11月28日，该指数跌至10（极度恐惧）。"
+    },
+    {
+      "term": "稳定币",
+      "definition": "一种设计为通过储备或算法控制保持稳定价值（通常为$1美元）的加密货币。USDT（Tether）和USD1是例子。当稳定币'脱钩'时，交易价格高于或低于其目标$1价值，表明市场压力或信心不足。"
+    },
+    {
+      "term": "永续期货",
+      "definition": "一种杠杆衍生品合约，永不到期（无结算日期）。交易者用它通过借入资金（杠杆）来押注价格变动。是加密货币交易所上波动最大且融资费率最高的合约。"
+    },
+    {
+      "term": "交易量",
+      "definition": "一段时间内给定资产或市场的总交易值（买+卖）。更高的成交量通常表示交易者对价格走动有更多兴趣或信心。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "b4e7f45563ff8b61"
+}

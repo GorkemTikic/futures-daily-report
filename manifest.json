@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-11-28T00:10:29.908Z",
-  "count": 164,
+  "generatedAt": "2026-11-29T00:06:11.929Z",
+  "count": 165,
   "counts": {
-    "total": 164,
-    "market": 77,
+    "total": 165,
+    "market": 78,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-11-27",
+  "latest": "2026-11-28",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-11-28",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -0.9132892772826388,
+        "ETH": -0.9171109800570492
+      },
+      "marketSummary": "On Saturday 28 November, Bitcoin and Ethereum each fell roughly 0.9%, fear sentiment hit extreme levels with 83% of altcoins down, and World Liberty Financial's WLFI token crashed 52% after the project propped up a troubled loan.",
+      "oneLine": "On Saturday 28 November, Bitcoin and Ethereum each fell roughly 0.9%, fear sentiment hit extreme levels with 83% of altcoins down, and World Liberty Financial's WLFI token crashed 52% after the project propped up a troubled loan.",
+      "newsCount": 11,
+      "topMover": {
+        "symbol": "EVAAUSDT",
+        "chgPct": 102.17504268428476
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-11-28/summary_2026-11-28.html",
+        "pdf": "reports/2026-11-28/summary_2026-11-28.pdf",
+        "md": "reports/2026-11-28/summary_2026-11-28.md"
+      }
+    },
     {
       "date": "2026-11-27",
       "kind": "market",

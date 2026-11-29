@@ -1,0 +1,186 @@
+{
+  "oneLine": "On Saturday 28 November, Bitcoin and Ethereum each fell roughly 0.9%, fear sentiment hit extreme levels with 83% of altcoins down, and World Liberty Financial's WLFI token crashed 52% after the project propped up a troubled loan.",
+  "caveman": "On Saturday, the crypto market had a very bad day. Bitcoin and Ethereum both lost about 1% each. Even worse: almost all the other coins (83 out of every 100) went down too. The fear meter hit its worst reading ever. The scariest story was World Liberty Financial, a big project backed by Trump and his family. Their token WLFI lost half its value because the company had to rescue a loan that was breaking. It's the kind of day that makes people very worried about crypto.",
+  "priceVolumeSummary": "Bitcoin closed at $59,340.80 (Binance mark $59,335.19) and Ethereum at $1,646.66 (mark $1,646.47), with venues tracking within 0.5% agreement. Binance led volume on both pairs with $5.58 billion in BTC and $3.04 billion in ETH daily volume.",
+  "positioningSummary": "Bitcoin funding rates ranged 4.7% to 10.95% annualized (Bybit highest), suggesting longs paid shorts even as price fell — traders positioned for recovery. Ethereum funding was mixed, from -0.64% (Bybit) to +10.73% (Bitget). On Binance, BTC's long-to-short ratio favored shorts at 3.00, though top traders (the largest accounts) stayed bullish at 2.06-to-1 long. Taker buy-to-sell on BTC was 0.9992, nearly balanced with slight selling pressure. Only 16.6% of Binance perpetuals finished the day up, signaling broad capitulation. Fear-and-greed fell to 10 (extreme fear) from 12.",
+  "stocksSummary": "Saturday—no cash equity sessions in Asia (Korea, Hong Kong, China) or US. Commodity perps on Binance ended mostly flat (gold -0.011%, silver -0.182%, WTI crude -0.227%), not reflecting cash market moves since those were closed.",
+  "movers": [
+    {
+      "symbol": "WLFIUSDT",
+      "explanation": "World Liberty Financial's token collapsed 52.8% to $0.0169 on news the Trump-backed project propped up a stablecoin loan on a protocol co-founded by its CTO. Large outflows triggered further selling, and Justin Sun publicly called for the token's delisting.",
+      "hasCause": true
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "explanation": "Portal token fell 63.8% to $0.01486 on $398M volume. No clear public announcement or news identified explaining the crash.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "EVAA surged 102.2% to $2.7197 on $536M volume in a volatile mover. No identifiable news event or announcement found to explain the pump.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "World Liberty Financial's WLFI token crashes 52% as Trump-backed project defends troubled loan",
+        "what": "Hours after World Liberty defended a loan it had propped up on a protocol co-founded by its CTO, massive sales on Binance pushed WLFI to record lows and its USD1 stablecoin briefly depegged. Justin Sun publicly called for the token to be delisted from exchanges.",
+        "coins": "WLFI, USD1 stablecoin",
+        "timeUTC": "2026-11-28 02:30 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+      },
+      {
+        "headline": "Bitcoin and Ethereum fall nearly 1%, market breadth plunges to 16.6% as fear index hits extreme",
+        "what": "Major pairs BTC and ETH both lost around 0.92%, while 83% of Binance perpetuals finished down. Market-wide capitulation sent the Fear & Greed index to 10 (extreme fear), down from 12 the prior day.",
+        "coins": "BTC, ETH, broad market",
+        "timeUTC": "2026-11-28 23:59 UTC",
+        "source": "Data pack / Binance",
+        "url": "https://www.binance.com"
+      },
+      {
+        "headline": "Bitcoin recovery faces $12.9 billion liquidity crunch as Tether supply on Ethereum shrinks",
+        "what": "Combined USDT supply across blockchains continued declining—the steepest contraction in four years. CryptoQuant and market observers flagged shrinking stablecoin liquidity as a potential headwind for Bitcoin's sustained recovery.",
+        "coins": "BTC, USDT",
+        "timeUTC": "2026-11-28 10:40 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Ukraine passes crypto tax bill; rules for stablecoin recipients still unclear",
+          "what": "Ukraine's parliament approved legislation that would tax annual crypto gains and bring crypto service providers under regulatory oversight. The bill is expected to bring in $330 million but left some questions about how stablecoin earnings would be taxed.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 18:17 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/"
+        },
+        {
+          "headline": "Latvia's central bank pushes back on bitcoin reserve plans, keeps cautious stance on tokenization",
+          "what": "Latvia's Financial Intelligence Unit raised crypto firms' risk rating to medium-high and pushed back on domestic bitcoin reserve proposals, while backing a 10% crypto tax declaration window for compliance.",
+          "coins": "BTC, general",
+          "timeUTC": "2026-11-28 15:19 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance receives preliminary approval for Asia hub in Bhutan",
+          "what": "Binance reached a milestone in its expansion strategy by securing in-principle approval from Bhutan to establish a regional hub. This follows the exchange's 2025 launch of a national crypto-powered tourism payment system.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 02:30 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Bybit's $1.4 billion hack postmortem complete but kept under wraps",
+          "what": "Bybit completed its forensic report on a major hack but declined to publish full details publicly, citing security concerns about helping attackers. The exchange is relying on preliminary 2025 forensic reports while keeping final findings confidential.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 02:00 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Tether adds $10 million in Bitdeer stock after riding out 87% share collapse",
+          "what": "Tether increased its position in mining-linked Bitdeer by 10% to 41.45 million shares, though its voting control dropped to 17.9% due to dilution. The purchase came despite Bitdeer shares having fallen sharply.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 12:48 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11-28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
+        },
+        {
+          "headline": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether",
+          "what": "Financial Times reported that Russian VC Bezrodnykh invested in Tether around 2017 and is a significant long-term holder. Bezrodnykh was previously an executive and minority shareholder at Kaspersky Lab.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 23:16 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "CZ disputes Netflix's 'The Altruists' series, signals legal action over alleged defamation",
+          "what": "Binance founder Changpeng Zhao called the Netflix show 'basically defamation' and said he is talking to lawyers. Zhao suggested the show may be timed to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 14:36 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599"
+        },
+        {
+          "headline": "ASEAN+3 countries agree to explore crypto payments cooperation",
+          "what": "A working group from Southeast Asian and East Asian nations agreed to examine enhancing connectivity between domestic digital payment networks and harmonizing regulations to facilitate crypto-enabled cross-border settlements.",
+          "coins": "general",
+          "timeUTC": "2026-11-28 08:11 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Germany CPI Flash (30 Nov 13:00 UTC) — moderate economic data release; traditionally prompts euro and risk-asset repricing.",
+      "typicalReaction": "Minor USD/EUR and equities impact; crypto typically follows traditional-market risk tone."
+    },
+    {
+      "event": "US Non-Farm Payrolls (04 Dec 13:30 UTC) — major US employment data, historically moves crypto via equity and USD index repricing.",
+      "typicalReaction": "Major volume and volatility in BTC/ETH and altcoins if print surprises forecasts."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long and short perpetual futures positions. When funding is positive, longs pay shorts (indicating longs are overconfident); when negative, shorts pay longs. Annualized rates show what traders expect year-round. Rates this high (4.7–10.95%) mean long traders are willing to pay, betting on price increases."
+    },
+    {
+      "term": "Long-to-short ratio (long/short ratio)",
+      "definition": "The ratio of traders holding long positions (betting price will rise) to those holding short positions (betting price will fall). A ratio above 1.0 means more longs than shorts; below 1.0 means more shorts. On 2026-11-28, BTC had 3.00 (three shorts for every long), indicating bearish positioning."
+    },
+    {
+      "term": "Top-trader position ratio (topPositionRatio)",
+      "definition": "The long-to-short ratio among the largest traders on an exchange (not all traders). Used to gauge whether big players are bullish or bearish. On 2026-11-28, BTC top traders were 2.06-to-1 long (bullish despite the down day)."
+    },
+    {
+      "term": "Taker buy-to-sell ratio",
+      "definition": "A measure of aggressive buying versus aggressive selling in live order-book trades. Taker orders are filled immediately at the current price (aggressive). Above 1.0 means more aggressive buying; below 1.0 means more aggressive selling. On 2026-11-28, BTC was 0.9992 (nearly balanced, slight selling pressure)."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits and losses on perpetual futures, usually calculated from the spot price plus a small premium (basis). Prevents prices from diverging too far from real spot markets."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all open long and short positions across all traders on a perpetual futures exchange or pair. Rising open interest means more traders entering positions (usually bullish); falling means traders exiting (usually bearish)."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of coins or assets in a market that are trading up versus down on a given day. High breadth (many coins up) signals strength; low breadth (most coins down) signals weakness. On 2026-11-28, only 16.6% of Binance perpetuals were up."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A sentiment meter for crypto markets, ranging from 0 (Extreme Fear) to 100 (Extreme Greed). It combines data from volatility, trading volume, social media, dominance, and trend. On 2026-11-28, it hit 10 (Extreme Fear)."
+    },
+    {
+      "term": "Stablecoin",
+      "definition": "A cryptocurrency designed to hold a steady value (usually $1 USD) by being backed by reserves or algorithmic controls. USDT (Tether) and USD1 are examples. When a stablecoin 'depegs,' it trades above or below its intended $1 value, signaling market stress or lack of confidence."
+    },
+    {
+      "term": "Perpetual futures (perps)",
+      "definition": "A type of leveraged derivatives contract that never expires (no settlement date). Traders use them to bet on price movements with borrowed money (leverage). Most volatile and highest-funded contracts on crypto exchanges."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total value of trades (buy + sell) in a given asset or market over a time period. Higher volume often indicates more trader interest or conviction in a price move."
+    }
+  ],
+  "_source": "cli"
+}
