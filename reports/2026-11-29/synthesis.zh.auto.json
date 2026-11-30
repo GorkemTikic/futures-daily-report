@@ -1,0 +1,208 @@
+{
+  "oneLine": "比特币周日上涨1.1%，以太坊上涨0.5%，尽管市场情绪处于极度恐慌，比特币现货ETF出金创下月度纪录，加密学家组建团队监测AI对加密的威胁。",
+  "caveman": "比特币涨了1%左右，现在差不多6万美元，以太坊涨了半个百分点，差不多1655美元。其他数字币大多也涨了——大约100个里有67个涨了。但问题来了：11月份，人们通过投资基金卖出了55亿美元的比特币，打破了之前卖出最多的月度纪录。这说明所有人都很担心。更糟糕的是，专家组建了一个21人的顶级科学家团队来监测一个危险：超强的人工智能可能会破解保护加密货币的秘密密码。还有人黑了一个项目，偷走了570万美元。所以虽然价格涨了一点点，市场的感受是\"极度恐慌\"——这意味着人们害怕接下来会发生什么。",
+  "priceVolumeSummary": "比特币在各主要交易所的价格基本一致，在59970美元至60000美元之间。币安的交易量最大，BTCUSDT交易额为100亿美元。以太坊在所有交易所都稳定在1655美元左右。",
+  "positioningSummary": "比特币在币安的年化资金费率为7.16%，表明看涨情绪高涨但也存在潜在风险。大户的多空比为2.03:1，但吃单买卖比为0.95，显示活跃交易者倾向于卖方——这是表面下犹豫的信号。以太坊显示类似的多头偏向（大户中为1.83:1），吃单比为0.96。市场广度达到67%上涨，通常是看涨信号，但被比特币现货ETF出金纪录（11月为55亿美元）和极度恐慌情绪（11/100）所压制。未平仓头寸日环比保持稳定。",
+  "stocksSummary": "2026年11月29日周日：所有亚洲股票现货市场都停市（周末）。商品永续期货涨幅很小：黄金+0.97%，白银+1.26%，WTI原油+0.02%，布伦特原油+0.04%。",
+  "movers": [
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "FIGHTUSDT暴涨274.57%，成交量为4.24亿美元，但2026年11月29日没有报道造成此涨幅的重大新闻催化剂。",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "EVAAUSDT上涨190.37%，成交量为20.9亿美元；2026年11月29日没有发现导致此涨幅的公开声明或新闻事件。",
+      "hasCause": false
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "explanation": "ICNTUSDT上涨31.94%，成交量为6500万美元，当天没有报道明确的公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "比特币ETF出金创纪录：11月流出55亿美元",
+        "what": "2026年11月，美国现货比特币ETF净出金55亿美元，超过了6月创下的之前纪录44.51亿美元。周五连续第八天出金后，来自贝莱德IBIT、灰度GBTC和富达FBTC的持续赎回表明，尽管价格稳定，机构信心下降。",
+        "coins": "BTC",
+        "timeUTC": "2026-11-29 (publication date)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+      },
+      {
+        "headline": "顶级密码学家组建审查小组，围绕AI加密突破传言不断",
+        "what": "一个包括来自斯坦福、麻省理工、约翰霍普金斯和德克萨斯大学奥斯汀分校研究人员的21人密码学事件审查小组成立，用以协调披露密码学突破。该小组是由于有传言称AI模型可能接近破解格密码或RSA加密的能力而成立的。Anthropic工程师Steve Weis指出该小组并非由Anthropic本身成立，尽管有传言将催化剂归因于AI发展。",
+        "coins": "general",
+        "timeUTC": "2026-11-29 17:27 UTC",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+      },
+      {
+        "headline": "Pots Money IBS漏洞造成BNB链上571万美元USDT被盗",
+        "what": "攻击者利用Pots Money协议的治理特权铸造了10亿个IBS代币，并通过PancakeSwap上的两轮交换排出了大约571万美元的USDT。漏洞发生后IBS代币价格跌至零。截至报道时，被盗资金仍保留在一个已确认的钱包中。",
+        "coins": "general (BNB Chain)",
+        "timeUTC": "2026-11-29",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+      }
+    ],
+    "groups": {
+      "Institutional flows and ETFs": [
+        {
+          "headline": "比特币ETF出金创纪录：11月流出55亿美元",
+          "what": "2026年11月，美国现货比特币ETF净出金55亿美元，超过了6月创下的之前纪录44.51亿美元。贝莱德IBIT在2026年11月27日周五领先赎回3.2717亿美元，其次是灰度GBTC（2303万美元）、富达FBTC（2078万美元）、Bitwise BITB（1231万美元）和Ark/21Shares ARKB（574万美元）。",
+          "coins": "BTC",
+          "timeUTC": "2026-11-29 (published); data from 2026-11-27 (Friday)",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Pots Money IBS漏洞造成BNB链上571万美元USDT被盗",
+          "what": "攻击者利用Pots Money协议的治理特权铸造了10亿个IBS代币，并通过PancakeSwap上的两轮交换排出了大约571万美元的USDT。漏洞发生后IBS代币价格跌至零。截至报道时，被盗资金仍保留在一个已确认的钱包中。",
+          "coins": "BNB",
+          "timeUTC": "2026-11-29",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "顶级密码学家组建审查小组，围绕AI加密突破传言不断",
+          "what": "一个包括来自斯坦福、麻省理工、约翰霍普金斯和德克萨斯大学奥斯汀分校研究人员的21人密码学事件审查小组成立，用以协调披露密码学突破。该小组是由于有传言称AI模型可能接近破解格密码或RSA加密的能力而成立的。Anthropic工程师Steve Weis指出该小组并非由Anthropic本身成立，尽管有传言将催化剂归因于AI发展。",
+          "coins": "general",
+          "timeUTC": "2026-11-29 17:27 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+        },
+        {
+          "headline": "Anthropic格密码'突破'报告，但许多传言'错误'：持币者摘要",
+          "what": "有传言称AI模型可能即将破解格密码或RSA加密。以太坊开发者通过将升级防御AI和量子威胁的措施作为首要任务来应对。Coinbase报告称没有发现对加密安全的直接威胁的证据。",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "XRP账本最早可能在12月11日启用借贷",
+          "what": "XRP账本验证者多数将金库和原生借贷放在独立的激活时间表上。如果多数投票支持启用借贷，每个资金库中持有的资产将决定借款者接收和偿还的代币。借贷功能可能在2026年12月11日或之后根据验证者共识上线。",
+          "coins": "XRP",
+          "timeUTC": "2026-11-29",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "预测市场法庭诉讼需时日：加密状态",
+          "what": "预测市场平台Kalshi面临的法律诉讼继续进行，两个美国州试图禁止该平台在其境内运营；其中一个州上周成功获得了禁令。随着案件在州法院和可能的联邦法院推进，法庭诉讼预计需要相当长的时间。",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+        },
+        {
+          "headline": "拉脱维亚FIU称俄罗斯加密转向显示制裁有效，逃避网络在演变",
+          "what": "拉脱维亚金融情报部门副主任Paulis Iļjenkovs表示，对俄罗斯的制裁促使了加密技术在逃避制裁中的采用，但指出A7制裁逃避网络自美国指定以来并未放缓运营。追踪这些网络的欧盟特别工作组在活动量的压力下面临困难。",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11-28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+        },
+        {
+          "headline": "英国法案可能有助于从自托管钱包中恢复稳定币",
+          "what": "英国议会委员会在拟议法案中保留了一项条款，可能使部长们能够将稳定币恢复规则扩展到能够阻止来自自托管钱包转账的发行人。这代表了监管可能向中央控制钱包交易以达成合规目的的转变。",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-11-27",
+    "summary": "美国现货比特币ETF在2026年11月27日周五（周日报告前的最后一个交易日）出金3.8903亿美元。贝莱德IBIT以3.2717亿美元领先赎回，其次是灰度GBTC（2303万美元）、富达FBTC（2078万美元）、Bitwise BITB（1231万美元）和Ark/21Shares ARKB（574万美元）。这些日均出金对11月创纪录的55亿美元月度总额有所贡献。",
+    "source": "SoSoValue",
+    "url": "https://www.okx.com/en-us/orbit/insight/94035643215744"
+  },
+  "calendarNotes": [
+    {
+      "event": "Germany CPI Flash November 2026 — Monday 30 Nov, 13:00 UTC",
+      "typicalReaction": "高影响力的传统市场发布。预期外汇和债券出现波动，如果通胀数据向上意外发展，经常会级联到加密货币风险规避走势。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化资金费率",
+      "definition": "长期永续期货中多头交易者（看涨）向空头交易者（看跌）支付的年度百分比率。高费率表示强烈的看涨偏向和杠杆增加。费率通常从8小时周期计算并乘以显示年度等价物。"
+    },
+    {
+      "term": "统计周期",
+      "definition": "用于衡量价格变化的时间框架。UTC日从00:00到23:59 UTC计算。滚动24小时衡量最近24小时的窗口，不管时钟时间。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "市场资产在一段时期内上涨对下跌的百分比。67%上涨意味着大约2个币上涨而1个币下跌。广度高于50%通常表示广泛强势；低于40%表示广泛弱势。"
+    },
+    {
+      "term": "交易所交易基金（ETF）",
+      "definition": "持有资产（如比特币）并在股票交易所像股票一样交易的基金。现货比特币ETF持有实际比特币；流量追踪投资者何时买入（流入）或卖出（流出）基金。"
+    },
+    {
+      "term": "极度恐慌",
+      "definition": "0到100之间的情绪读数，接近0的值表示恐慌和最大关切。极度恐慌通常意味着投资者对亏损非常担忧，可能在卖出。"
+    },
+    {
+      "term": "恐惧贪婪指数",
+      "definition": "从0（极度恐慌）到100（极度贪婪）的情绪衡量标准，衡量市场心理。低于25的值表示恐惧；高于75的值表示贪婪。低于10的读数表示极度恐慌。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续期货中多头和空头交易者之间的定期支付。当费率为正时，多头向空头支付。当为负时，空头向多头支付。费率反映市场偏向和杠杆水平。"
+    },
+    {
+      "term": "多空比",
+      "definition": "看涨（多头）对看跌（空头）下注的交易者比例。3:1比例意味着每1个空头头寸有3个多头头寸。高于1的比例表示更多看涨头寸；低于1表示更多看跌头寸。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "在永续期货中用来计算资金费率和确定清算的参考价格。它通常锚定在现货价格以防止操纵。"
+    },
+    {
+      "term": "净流入/流出",
+      "definition": "ETF总持有量的累积变化。流入发生在投资者买入基金时；流出发生在他们卖出时。流出表示投资者赎回和需求减少。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "永续期货市场中未平仓（尚未平仓）杠杆头寸的总价值。未平仓头寸增加表示新资本进入；下降表示头寸被平仓或清算。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "总未平仓头寸的日环比变化。正变化意味着增加更多杠杆；负变化意味着杠杆被移除。"
+    },
+    {
+      "term": "现货价格/现货市场",
+      "definition": "资产即时交割的当前市场价格，与期货（后来结算）相对。比特币现货市场交易实际比特币；永续期货交易从不结算的合约。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "接受市场价格（吃单者）而不是设定价格（挂单者）的交易者的积极买入对卖出的衡量。比例为1.0是中立的；高于1.0倾向买入；低于1.0倾向卖出。0.95意味着卖方稍微更积极。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所上最大交易者（通常是账户最大的那些）之间的多空头寸比例。高于1.5的比例表示最大交易者重仓看涨；低于0.7表示他们重仓看跌。"
+    },
+    {
+      "term": "成交量（交易量）",
+      "definition": "在一段时期内在交易所或交易对上执行的所有交易的总价值，通常以美元计。成交量越高表示流动性和交易活动越多。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "7178a10754ee7c8c"
+}

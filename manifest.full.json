@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-11-29T00:06:11.929Z",
-  "count": 165,
+  "generatedAt": "2026-11-30T00:10:40.945Z",
+  "count": 166,
   "counts": {
-    "total": 165,
-    "market": 78,
+    "total": 166,
+    "market": 79,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-11-28",
+  "latest": "2026-11-29",
   "reports": [
+    {
+      "date": "2026-11-29",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 1.0599182396931799,
+        "ETH": 0.5447919829942318
+      },
+      "marketSummary": "Bitcoin rose 1.1% and Ethereum 0.5% on Sunday despite extreme fear sentiment, as spot Bitcoin ETF outflows shattered a monthly record and cryptographers formed a group to monitor AI threats to encryption.",
+      "oneLine": "Bitcoin rose 1.1% and Ethereum 0.5% on Sunday despite extreme fear sentiment, as spot Bitcoin ETF outflows shattered a monthly record and cryptographers formed a group to monitor AI threats to encryption.",
+      "newsCount": 11,
+      "topMover": {
+        "symbol": "FIGHTUSDT",
+        "chgPct": 274.5716244002741
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-11-29/summary_2026-11-29.html",
+        "pdf": "reports/2026-11-29/summary_2026-11-29.pdf",
+        "md": "reports/2026-11-29/summary_2026-11-29.md"
+      }
+    },
     {
       "date": "2026-11-28",
       "kind": "market",

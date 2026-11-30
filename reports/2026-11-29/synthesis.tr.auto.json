@@ -1,0 +1,208 @@
+{
+  "oneLine": "Bitcoin Pazar günü %1,1 ve Ethereum %0,5 yükselirken, aşırı korku duyarlılığına rağmen spot Bitcoin ETF'ler aylık rekor çıkış yaşadı ve kriptograflar yapay zekanın şifreleme güvenliğine yönelik tehditleri izlemek üzere bir grup oluşturdu.",
+  "caveman": "Bitcoin yaklaşık %1 oranında yükseldi ve 60.000 dolara ulaştı. Ethereum da %0,5 yükseldi ve 1.655 dolara geldi. Diğer dijital paralardan da çoğu yükseldi — 100'den 67'si. Ama endişe verici kısım şu: İnsanlar Kasım ayında yatırım fonları aracılığıyla 5,5 milyar dolar değerinde Bitcoin sattılar. Bu, insanların bir ayda hiç satmadığı rekordan daha fazla. Herkes çok korkuyor demek bu. Çok endişe verici olan haber şu: 21 tane ünlü bilim adamı, yapay zekanın kripto paralar için güvenli kodları kırabilir mi diye izlemek üzere bir grup oluşturdular. Birileri bir projeyi hacklediler ve 5,7 milyon dolar çaldılar. Yani fiyatlar biraz yükselmiş olsa da, pazar duyarlılığı \"aşırı korku\" idi — bu, insanların sonra ne olabileceğinden korktuğu anlamına geliyor.",
+  "priceVolumeSummary": "Bitcoin fiyatları büyük borsalarda 59.970–60.000 dolar arasında yakından tutarlıydı. Binance, BTCUSDT üzerinde 10 milyar dolar hacimle pazar hakimiyeti gösterdi. Ethereum tüm platformlarda 1.655 dolar civarında sabit kaldı.",
+  "positioningSummary": "Binance'de Bitcoin'in fonlama oranı yıllıklandırılmış %7,16'da kaldı; bu yüksek boğa duyarlılığını ancak gizli riski de gösteriyor. En büyük tüccarlar 2,03:1 uzun/kısa oranında tutum aldılar, ancak taker alış/satış oranı 0,95'te kalan aktif tüccarların satış tarafını tercih ettiklerini gösterdi — yüzey altında tereddüt işareti. Ethereum benzer uzun eğilim gösterdi (başlıca tüccarlar arasında 1,83:1) ve taker oranı 0,96 idi. Pazar genişliği %67 yükselişe ulaştı; normalde boğa göstergesi olsa da rekor Bitcoin ETF çıkışları (Kasım için 5,5 milyar dolar) ve Aşırı Korku duyarlılığı (11/100) tarafından gölgelendirildi. Açık pozisyon gün bazında sabit kaldı.",
+  "stocksSummary": "Pazar 2026-11-29: Tüm Asya hisse senedi nakit seansları kapalıydı (hafta sonu). Emtia vadeli işlemleri minimum hareketler gösterdi: altın +0,97%, gümüş +1,26%, WTI ham petrol +0,02%, Brent ham petrol +0,04%.",
+  "movers": [
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "FIGHTUSDT, 424 milyon dolar hacimle %274,57 oranında yükseldi ancak 2026-11-29'da hareketi açıklayan herhangi bir önemli haber katalizörü bildirilmedi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "EVAAUSDT, 2,09 milyar dolar hacimle %190,37 kazanç sağladı; 2026-11-29'da rallisi için herhangi bir kamuya açık duyuru veya haber olayı belirlenmedi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "explanation": "ICNTUSDT, 65 milyon dolar hacimle %31,94 yükseldi ve gün içinde net bir kamuya açık neden bildirilmedi.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin ETF'leri Kasım'da 5,5 Milyar Dolar Çıkışla Aylık Çıkış Rekorunu Kırdı",
+        "what": "ABD spot Bitcoin ETF'leri Kasım 2026'da 5,5 milyar dolar net çıkış yaşadı; bu, Haziran'da belirlenen 4,51 milyar dolar önceki rekoru aştı. Cuma günü sekiz ardışık çıkış gününün ardından, BlackRock IBIT, Grayscale GBTC ve Fidelity FBTC'den devam eden itfalar, fiyat istikrarına rağmen kurumsal güvenin kaybını gösteriyor.",
+        "coins": "BTC",
+        "timeUTC": "2026-11-29 (yayın tarihi)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+      },
+      {
+        "headline": "Üst Düzey Kriptograflar, Şifreleme Alanında Yapay Zeka Atılımı Söylentileri Çerken İnceleme Grubu Oluşturuyor",
+        "what": "Stanford, MIT, Johns Hopkins ve UT Austin araştırmacılarından oluşan 21 üyeli bir Kriptografi Olayları İnceleme Grubu, kriptografik kırılmaların açıklanmasını koordine etmek amacıyla kuruldu. Grup, yapay zeka modellerinin kafes veya RSA şifrelemesini kırma yeteneklerine yaklaşıyor olabileceğine dair söylentilerle tetiklendi. Anthropic mühendisi Steve Weis, grubun Anthropic tarafından kendisi kurulmadığını, ancak söylentilerin katalizörünün yapay zeka gelişmelerine atfedildiğini belirtti.",
+        "coins": "general",
+        "timeUTC": "2026-11-29 17:27 UTC",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+      },
+      {
+        "headline": "Pots Money IBS Sömürüsü BNB Chain'de 5,71 Milyon Dolar USDT'yi Boşalttı",
+        "what": "Bir saldırgan, Pots Money protokolündeki yönetişim ayrıcalıklarını kötüye kullanarak 1 milyar IBS jetonu bastı ve PancakeSwap'ta iki tur swapla yaklaşık 5,71 milyon dolar USDT'yi boşalttı. Sömürü sonrasında IBS jeton fiyatı sıfıra düştü. Çalınan fonlar rapor edilene kadar tanımlanmış bir cüzdanda kaldı.",
+        "coins": "general",
+        "timeUTC": "2026-11-29",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+      }
+    ],
+    "groups": {
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin ETF'leri Kasım'da 5,5 Milyar Dolar Çıkışla Aylık Çıkış Rekorunu Kırdı",
+          "what": "ABD spot Bitcoin ETF'leri Kasım 2026'da 5,5 milyar dolar net çıkış yaşadı; bu, Haziran'ın 4,51 milyar dolar rekorunu aştı. 2026-11-27 Cuma günü BlackRock IBIT 327,17 milyon dolar, Grayscale GBTC 23,03 milyon dolar, Fidelity FBTC 20,78 milyon dolar, Bitwise BITB 12,31 milyon dolar ve Ark/21Shares ARKB 5,74 milyon dolar itfa yaptı.",
+          "coins": "BTC",
+          "timeUTC": "2026-11-29 (yayın tarihi); veriler 2026-11-27'den (Cuma)",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Pots Money IBS Sömürüsü BNB Chain'de 5,71 Milyon Dolar USDT'yi Boşalttı",
+          "what": "Bir saldırgan, Pots Money protokolündeki yönetişim ayrıcalıklarını kötüye kullanarak 1 milyar IBS jetonu bastı ve PancakeSwap'ta iki tur swapla yaklaşık 5,71 milyon dolar USDT'yi boşalttı. Sömürü sonrasında IBS jeton fiyatı sıfıra düştü. Çalınan fonlar rapor edilene kadar tanımlanmış bir cüzdanda kaldı.",
+          "coins": "BNB",
+          "timeUTC": "2026-11-29",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Üst Düzey Kriptograflar, Şifreleme Alanında Yapay Zeka Atılımı Söylentileri Çerken İnceleme Grubu Oluşturuyor",
+          "what": "Stanford, MIT, Johns Hopkins ve UT Austin araştırmacılarından oluşan 21 üyeli bir Kriptografi Olayları İnceleme Grubu, kriptografik kırılmaların açıklanmasını koordine etmek amacıyla kuruldu. Grup, yapay zeka modellerinin kafes veya RSA şifrelemesini kırma yeteneklerine yaklaşıyor olabileceğine dair söylentilerle tetiklendi. Anthropic mühendisi Steve Weis, grubun Anthropic tarafından kendisi kurulmadığını, ancak söylentilerin katalizörünün yapay zeka gelişmelerine atfedildiğini belirtti.",
+          "coins": "general",
+          "timeUTC": "2026-11-29 17:27 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+        },
+        {
+          "headline": "Anthropic kafes 'atılımı' raporu, ancak birçok söylenti 'yanlış': Hodler's Digest",
+          "what": "Yapay zeka modellerinin kafes veya RSA kriptografyasını kırma eşiğinde olabileceğine dair söylentiler dolaştı. Ethereum geliştiricileri, yapay zeka ve kuantum tehditlerine karşı yükseltilmiş savunmaları en yüksek öncelik yaparak yanıt verdi. Coinbase, kripto güvenliğine anında bir tehdit bulunduğuna dair kanıt bulamadığını bildirdi.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "XRP Ledger Kredileri Aralık 11'de Açabilir",
+          "what": "XRP Ledger doğrulayıcı çoğunlukları, kasaları ve yerel kredileri ayrı aktivasyon saatlerine yerleştirdi. Çoğunluklar kredi aktivasyonunu oylarsa, her fonlama kasasında tutulan varlık, borçluların hangi jetonları aldığını ve geri ödediğini belirleyecektir. Kredi, doğrulayıcı mutabakatına bağlı olarak 11 Aralık 2026'da veya daha sonra canlı olabilir.",
+          "coins": "XRP",
+          "timeUTC": "2026-11-29",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Tahmin Pazarı Mahkeme Hareketleri Zaman Alacak: Kripto Durumu",
+          "what": "Tahmin pazarı platformu Kalshi'ye yönelik yasal zorluklar devam etti; iki ABD eyaleti platformu sınırlarından çıkarmaya çalıştı; biri geçen hafta emir almayı başardı. Davalar eyalet ve potansiyel olarak federal mahkemelerde ilerledikçe, mahkeme işlemlerinin önemli zaman alması bekleniyor.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+        },
+        {
+          "headline": "Rusya'nın Kripto Dönüşümü Yaptırımların İşe Yaradığını Gösteriyor; Kaçağı Ağları Gelişiyor, Letonya Mali İstihbarat Birliği Söylüyor",
+          "what": "Letonya'nın Mali İstihbarat Birimi başkan yardımcısı Paulis Iļjenkovs, Rusya'ya yönelik yaptırımların yaptırım kaçağını amaçlayan kripto para benimsenmesini teşvik ettiğini ancak A7 yaptırım kaçağı ağının ABD atanması sonrasında operasyonları yavaşlatmadığını belirtti. Bu ağları izleyen AB görev güçleri, faaliyet miktarından kaynaklanan baskı altında yer alıyor.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11-28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+        },
+        {
+          "headline": "Bir İngiltere Yasa Tasarısı, Kendi Kendilerine Barındırılan Cüzdanlardan Stablecoin Kurtarılmasına Yardımcı Olabilir",
+          "what": "Bir İngiltere parlamentosu komitesi, bakanların kendi kendilerine barındırılan cüzdanlardan transfer bloklayabilen ihraççılara stablecoin kurtarma kurallarını genişletmesine izin verebilecek önerilen mevzuatta bir maddeyi korudu. Bu, uyum amaçları için cüzdan işlemlerinin merkezi kontrolüne doğru potansiyel bir düzenleyici kayacağı temsil ediyor.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-11-27",
+    "summary": "ABD spot Bitcoin ETF'leri 2026-11-27 Cuma günü 389,03 milyon dolar net çıkış yaşadı (hafta sonu raporu öncesi son işlem günü). BlackRock IBIT 327,17 milyon dolar ile başı çekti; bunu Grayscale GBTC (23,03 milyon dolar), Fidelity FBTC (20,78 milyon dolar), Bitwise BITB (12,31 milyon dolar) ve Ark/21Shares ARKB (5,74 milyon dolar) takip etti. Bu günlük çıkışlar, Kasım'ın rekor 5,5 milyar dolar aylık toplamına katkıda bulundu.",
+    "source": "SoSoValue",
+    "url": "https://www.okx.com/en-us/orbit/insight/94035643215744"
+  },
+  "calendarNotes": [
+    {
+      "event": "Germany CPI Flash November 2026 — Monday 30 Nov, 13:00 UTC",
+      "typicalReaction": "Yüksek etkili geleneksel pazar yayını. Enflasyon verileri yukarı yönde sürpriz yaparsa, forex ve tahvillerde oynaklık bekleyin; bu genellikle risk-off kripto para hamleleriyle eşlik eder."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Yıllıklandırılmış fonlama oranı",
+      "definition": "Vadeli işlemlerde uzun tüccarların (boğa) kısa tüccarları (ayı) ödediği yıllık yüzde oranı. Yüksek oranlar güçlü boğa eğilimini ve yüksek kaldıracı gösterir. Oranlar tipik olarak 8 saatlik dönemlerden hesaplanır ve yıllık eşdeğeri göstermek için çarpılır."
+    },
+    {
+      "term": "Basis",
+      "definition": "Fiyat değişimini ölçmek için kullanılan zaman dilimi. UTC-gün, 00:00 ile 23:59 UTC arasında ölçer. Hareketli-24s, saat diliminden bağımsız olarak en son 24 saatlik pencereyi ölçer."
+    },
+    {
+      "term": "Genişlik (pazar genişliği)",
+      "definition": "Bir dönem içinde bir pazarın varlıklarının yüksek karşılık düşük yüzdesinin yüzdesi. %67 yükselişi, her 1 düşen için kabaca 2 jetonun yükseldiği anlamına gelir. %50'nin üzerindeki genişlik tipik olarak geniş gücü gösterir; %40'ın altı geniş zayıflığı gösterir."
+    },
+    {
+      "term": "ETF (Borsada İşlem Gören Fon)",
+      "definition": "Bir varlık (Bitcoin gibi) tutan ve bir hisse senedi gibi borsa üzerinde işlem gören bir fon. Spot Bitcoin ETF'leri gerçek Bitcoin tutar; akışlar, yatırımcıların fonu ne zaman satın aldığını (giriş) veya sattığını (çıkış) izler."
+    },
+    {
+      "term": "Aşırı Korku",
+      "definition": "0–100 arasında bir duyarlılık ölçümü; 0'a yakın değerler panik ve maksimum endişeyi gösterir. Aşırı Korku, tipik olarak yatırımcıların kayıplar konusunda çok endişeli olduğu ve satış yapıyor olabileceği anlamına gelir."
+    },
+    {
+      "term": "Korku ve Açgözlülük Endeksi",
+      "definition": "Pazar psikolojisini ölçen, 0 (Aşırı Korku) ile 100 (Aşırı Açgözlülük) arasında bir duyarlılık göstergesi. 25'in altındaki değerler korkuyu; 75'in üzerindekiler açgözlülüğü gösterir. 10'un altındaki okumalar Aşırı Korkuyu gösterir."
+    },
+    {
+      "term": "Fonlama oranı",
+      "definition": "Vadeli işlemlerde uzun ve kısa tüccarlar arasında periyodik ödeme. Oranlar pozitif olduğunda, uzunlar kısaları öder. Negatif olduğunda, kısalar uzunları öder. Oranlar pazar eğilimi ve kaldıraç seviyelerini yansıtır."
+    },
+    {
+      "term": "Uzun/kısa oranı",
+      "definition": "Yükselişe oynayan (uzun) veya düşüşe oynayan (kısa) tüccarların oranı. 3:1 oranı, her 1 kısa için 3 uzun pozisyon anlamına gelir. 1'den üzerindeki oranlar daha boğa konumlandırmasını; 1'in altındakiler daha ayı konumlandırmasını gösterir."
+    },
+    {
+      "term": "İşaret fiyatı",
+      "definition": "Vadeli işlemlerde fonlamayı hesaplamak ve likidasyonları belirlemek için kullanılan referans fiyat. Manipülasyonu önlemek için tipik olarak spot fiyata sabitlenir."
+    },
+    {
+      "term": "Net giriş / çıkış",
+      "definition": "Bir ETF'nin toplam holdingininin kümülatif değişimi. Giriş, yatırımcılar fonu satın aldığında gerçekleşir; çıkış, sattıklarında. Çıkışlar yatırımcı itfalarını ve azalan talebi gösterir."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Vadeli işlemler pazarında açık (henüz kapatılmamış) olan kaldıraçlı pozisyonların toplam değeri. Yükselen açık pozisyon, yeni sermayenin girdiğini; düşen, pozisyonların kapatıldığını veya tasfiye edildiğini gösterir."
+    },
+    {
+      "term": "Açık pozisyon değişimi",
+      "definition": "Toplam açık pozisyonlardaki gün bazında değişim. Pozitif değişim daha fazla kaldıracın eklendiğini; negatif, kaldıracın kaldırıldığını anlamına gelir."
+    },
+    {
+      "term": "Spot fiyat / spot pazar",
+      "definition": "Vadeli işlemlerin (daha sonra kapatılanlar) aksine, bir varlığın anında teslimatı için cari pazar fiyatı. Bitcoin spot piyasaları gerçek Bitcoin'i işlem görür; vadeli işlemler hiçbir zaman kapanmayan sözleşmeleri işlem görür."
+    },
+    {
+      "term": "Taker alış/satış oranı",
+      "definition": "Pazar fiyatlarını belirleyen (yapıcılar) yerine kabul eden (alıcılar) tüccarlar tarafından agresif satın alma karşılık satış ölçümü. 1,0 oranı tarafsızdır; 1,0'ın üzerinde alışı tercih eder; 1,0'ın altında satışı tercih eder. 0,95, satıcıların biraz daha agresif olduğu anlamına gelir."
+    },
+    {
+      "term": "Başlıca tüccar uzun/kısa oranı",
+      "definition": "Özellikle bir borsada en büyük tüccarlar (genellikle en büyük hesaplara sahip olanlar) arasındaki uzun-kısa konumlandırma oranı. 1,5'ün üzerindeki oranlar en büyük tüccarların ağır şekilde uzun olduğunu; 0,7'nin altındakiler ağır şekilde kısa olduklarını gösterir."
+    },
+    {
+      "term": "Hacim (işlem hacmi)",
+      "definition": "Bir borsa veya işlem çifti üzerinde bir zaman dilimi içinde yürütülen tüm işlemlerin toplam değeri; genellikle USD cinsinden ölçülür. Daha yüksek hacim daha fazla likidite ve işlem aktivitesini gösterir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "7178a10754ee7c8c"
+}

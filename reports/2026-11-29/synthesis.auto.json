@@ -1,0 +1,207 @@
+{
+  "oneLine": "Bitcoin rose 1.1% and Ethereum 0.5% on Sunday despite extreme fear sentiment, as spot Bitcoin ETF outflows shattered a monthly record and cryptographers formed a group to monitor AI threats to encryption.",
+  "caveman": "Bitcoin went up by about 1% to around $60,000, and Ethereum went up half a percent to around $1,655. Most other digital coins also went up — about 67 out of 100. But here's the concerning part: people sold $5.5 billion worth of Bitcoin through investment funds in November, which broke the old record for how much people have ever sold in one month. That shows everyone is very worried. The really worrying news is that experts formed a group of 21 top scientists to watch for a danger: very smart computers (AI) might be able to break the secret codes that keep cryptocurrencies safe. And someone hacked a project and stole $5.7 million. So while prices went up a little, the feeling in the market was \"extreme fear\" — that means people are scared about what could happen next.",
+  "priceVolumeSummary": "Bitcoin prices matched closely across major exchanges at $59,970–$60,000. Binance dominated volume with $10 billion in trading on BTCUSDT. Ethereum held steady around $1,655 across all venues.",
+  "positioningSummary": "Bitcoin's funding rate stood at 7.16% annualized on Binance, indicating elevated bullish sentiment but also latent risk. The largest traders held a 2.03:1 long-to-short ratio, but the taker buy/sell ratio of 0.95 showed active traders favoring sellers—a sign of hesitation beneath the surface. Ethereum showed similar long bias (1.83:1 among top traders) with a taker ratio of 0.96. Market breadth reached 67% up, normally bullish, but was overshadowed by record Bitcoin ETF outflows ($5.5 billion for November) and Extreme Fear sentiment (11/100). Open interest remained stable day-over-day.",
+  "stocksSummary": "Sunday 2026-11-29: All Asia equity cash sessions were closed (weekend). Commodity perps showed minimal moves: gold +0.97%, silver +1.26%, WTI crude oil +0.02%, Brent crude +0.04%.",
+  "movers": [
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "FIGHTUSDT surged 274.57% with $424M in volume, but no major news catalyst was reported on 2026-11-29 explaining the move.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "EVAAUSDT gained 190.37% with $2.09B in volume; no public announcement or news event identified on 2026-11-29 for the rally.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "explanation": "ICNTUSDT rose 31.94% on $65M volume with no clear public cause reported on the day.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "what": "U.S. spot Bitcoin ETFs suffered $5.5 billion in net outflows during November 2026, surpassing the previous record of $4.51 billion set in June. After an eighth consecutive day of outflows on Friday, sustained redemptions from BlackRock IBIT, Grayscale GBTC, and Fidelity FBTC signal loss of institutional confidence despite price stability.",
+        "coins": "BTC",
+        "timeUTC": "2026-11-29 (publication date)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+      },
+      {
+        "headline": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+        "what": "A 21-member Cryptography Incident Review Group including researchers from Stanford, MIT, Johns Hopkins, and UT Austin formed to coordinate disclosure of cryptographic breaks. The group was prompted by rumors that AI models may be approaching capabilities to break lattice or RSA encryption. Anthropic engineer Steve Weis noted the group was not formed by Anthropic itself, though rumors attributed the catalyst to AI developments.",
+        "coins": "general",
+        "timeUTC": "2026-11-29 17:27 UTC",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+      },
+      {
+        "headline": "Pots Money IBS Exploit Drains $5.71M in USDT on BNB Chain",
+        "what": "An attacker exploited governance privileges on the Pots Money protocol to mint 1 billion IBS tokens and drained approximately $5.71 million in USDT through two rounds of swaps on PancakeSwap. The IBS token price collapsed to zero after the exploit. Stolen funds remained in an identified wallet as of reporting.",
+        "coins": "general (BNB Chain)",
+        "timeUTC": "2026-11-29",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+      }
+    ],
+    "groups": {
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+          "what": "U.S. spot Bitcoin ETFs suffered $5.5 billion in net outflows during November 2026, surpassing June's $4.51 billion record. BlackRock IBIT led redemptions at $327.17 million on Friday 2026-11-27, followed by Grayscale GBTC ($23.03M), Fidelity FBTC ($20.78M), Bitwise BITB ($12.31M), and Ark/21Shares ARKB ($5.74M).",
+          "coins": "BTC",
+          "timeUTC": "2026-11-29 (published); data from 2026-11-27 (Friday)",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Pots Money IBS Exploit Drains $5.71M in USDT on BNB Chain",
+          "what": "An attacker exploited governance privileges on the Pots Money protocol to mint 1 billion IBS tokens and drained approximately $5.71 million in USDT through two rounds of swaps on PancakeSwap. The IBS token price collapsed to zero after the exploit. Stolen funds remained in an identified wallet as of reporting.",
+          "coins": "BNB",
+          "timeUTC": "2026-11-29",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+          "what": "A 21-member Cryptography Incident Review Group including researchers from Stanford, MIT, Johns Hopkins, and UT Austin formed to coordinate disclosure of cryptographic breaks. The group was prompted by rumors that AI models may be approaching capabilities to break lattice or RSA encryption. Anthropic engineer Steve Weis noted the group was not formed by Anthropic itself, though rumors attributed the catalyst to AI developments.",
+          "coins": "general",
+          "timeUTC": "2026-11-29 17:27 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+        },
+        {
+          "headline": "Anthropic lattice 'breakthrough' report, but many rumors 'wrong': Hodler's Digest",
+          "what": "Rumors circulated that AI models may be on the verge of breaking lattice or RSA cryptography. Ethereum developers responded by making upgraded defenses against AI and quantum threats a top priority. Coinbase reported finding no evidence of an immediate threat to crypto security.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "XRP Ledger could switch on lending as early as Dec. 11",
+          "what": "XRP Ledger validator majorities placed vaults and native lending on separate activation clocks. If majorities vote for lending activation, the asset held in each funding vault would determine which tokens borrowers receive and repay. Lending could go live on December 11, 2026 or later pending validator consensus.",
+          "coins": "XRP",
+          "timeUTC": "2026-11-29",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Prediction market court moves will take some time: State of Crypto",
+          "what": "Legal challenges to prediction market platform Kalshi continued as two U.S. states sought to bar the platform from their borders; one succeeded in obtaining an order last week. Court proceedings are expected to take considerable time as the cases progress through state and potentially federal courts.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+        },
+        {
+          "headline": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+          "what": "Latvia's Financial Intelligence Unit deputy head Paulis Iļjenkovs stated that sanctions on Russia have prompted crypto adoption for sanctions evasion, but noted the A7 sanctions evasion network has not slowed operations since its U.S. designation. EU task forces tracking these networks are facing strain under the volume of activity.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11-28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+        },
+        {
+          "headline": "A UK bill could help recover stablecoins from self-hosted wallets",
+          "what": "A UK parliamentary committee retained a clause in proposed legislation that could enable ministers to extend stablecoin recovery rules to issuers capable of blocking transfers from self-hosted wallets. This represents a potential regulatory shift toward central control of wallet transactions for compliance purposes.",
+          "coins": "general",
+          "timeUTC": "2026-11-29",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-11-27",
+    "summary": "U.S. spot Bitcoin ETFs saw $389.03 million in net outflows on Friday, 2026-11-27 (the last trading day before the Sunday report). BlackRock IBIT led redemptions with $327.17M, followed by Grayscale GBTC ($23.03M), Fidelity FBTC ($20.78M), Bitwise BITB ($12.31M), and Ark/21Shares ARKB ($5.74M). These daily outflows contributed to November's record $5.5 billion monthly total.",
+    "source": "SoSoValue",
+    "url": "https://www.okx.com/en-us/orbit/insight/94035643215744"
+  },
+  "calendarNotes": [
+    {
+      "event": "Germany CPI Flash November 2026 — Monday 30 Nov, 13:00 UTC",
+      "typicalReaction": "High-impact traditional market release. Expect volatility in forex and bonds, which often cascades into risk-off cryptocurrency moves if inflation data surprises to the upside."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized funding rate",
+      "definition": "The yearly percentage rate at which long traders (bet-up) pay short traders (bet-down) in perpetual futures. High rates signal strong bullish bias and elevated leverage. Rates are typically calculated from 8-hour periods and multiplied to show annual equivalent."
+    },
+    {
+      "term": "Basis",
+      "definition": "The timeframe used to measure price change. UTC-day measures from 00:00 to 23:59 UTC. Rolling-24h measures the most recent 24-hour window regardless of clock time."
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of a market's assets that moved up versus down over a period. 67% up means roughly 2 coins rose for every 1 that fell. Breadth above 50% typically signals broad strength; below 40% signals broad weakness."
+    },
+    {
+      "term": "ETF (Exchange-Traded Fund)",
+      "definition": "A fund that holds an asset (like Bitcoin) and trades on a stock exchange like a stock. Spot Bitcoin ETFs hold actual Bitcoin; flows track when investors buy (inflow) or sell (outflow) the fund."
+    },
+    {
+      "term": "Extreme Fear",
+      "definition": "A sentiment reading from 0–100 where values near 0 indicate panic and maximum concern. Extreme Fear typically means investors are very worried about losses and may be selling."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A sentiment gauge from 0 (Extreme Fear) to 100 (Extreme Greed) measuring market psychology. Values below 25 indicate fear; above 75 indicate greed. Readings under 10 indicate Extreme Fear."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long and short traders in perpetual futures. When rates are positive, longs pay shorts. When negative, shorts pay longs. Rates reflect market bias and leverage levels."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The proportion of traders betting up (long) versus down (short). A 3:1 ratio means 3 long positions for every 1 short. Ratios above 1 indicate more bullish positioning; below 1 indicate more bearish."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used in perpetual futures to calculate funding and determine liquidations. It is usually anchored to the spot price to prevent manipulation."
+    },
+    {
+      "term": "Net inflow / outflow",
+      "definition": "The cumulative change in an ETF's total holdings. Inflows occur when investors buy the fund; outflows when they sell. Outflows indicate investor redemptions and reduced demand."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of leveraged positions open (not yet closed) in a perpetual futures market. Rising open interest indicates new capital entering; falling indicates positions being closed or liquidated."
+    },
+    {
+      "term": "Open interest change",
+      "definition": "The day-over-day shift in total open positions. Positive change means more leverage is being added; negative means leverage is being removed."
+    },
+    {
+      "term": "Spot price / spot market",
+      "definition": "The current market price for immediate delivery of an asset, as opposed to futures (which settle later). Bitcoin spot markets trade actual Bitcoin; perpetual futures trade contracts that never settle."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying versus selling by traders who accept market prices (takers) rather than setting them (makers). A ratio of 1.0 is neutral; above 1.0 favors buying; below 1.0 favors selling. 0.95 means sellers are slightly more aggressive."
+    },
+    {
+      "term": "Top trader long/short ratio",
+      "definition": "The long-to-short positioning ratio specifically among the largest traders on an exchange (usually those with the biggest accounts). Ratios above 1.5 indicate the largest traders are heavily long; below 0.7 indicate they are heavily short."
+    },
+    {
+      "term": "Volume (trading volume)",
+      "definition": "The total value of all trades executed on an exchange or trading pair during a time period, usually measured in USD. Higher volume indicates more liquidity and trading activity."
+    }
+  ],
+  "_source": "cli"
+}
