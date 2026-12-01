@@ -1,0 +1,195 @@
+{
+  "oneLine": "2026年11月30日（周一），比特币下跌0.65–0.69%，以太坊上涨0.56–0.57%，市场消化了11月比特币暴跌25%的影响（自2022年6月以来最差单月表现），以及Anthropic公司在加密研究领域的突破（研究人员证实不会威胁比特币或以太坊）。",
+  "caveman": "11月30日比特币经历了艰难的一天——小幅下跌。但真正的故事是11月对比特币来说简直太恐怖了，价值下跌了25%，这是自2022年6月以来最糟糕的单月表现。这吓坏了很多人。同时以太坊表现还不错，实际上还小幅上涨。一家名叫Anthropic的公司的科学家们发现了关于加密的新东西，这让人们担心比特币可能有问题——但其他专家验证后说比特币现在完全安全，所以这个恐慌就过去了。在传统股市方面，美国股票上涨了一点（+0.63%），科技股表现更好（+1.33%）。韩国三星和SK海力士等半导体公司大幅上涨，参与了更广泛的科技反弹。总的来说这是一个可怕的日子，因为比特币11月的大幅暴跌表明人们对未来的方向感到非常担忧。",
+  "priceVolumeSummary": "五大主要交易所对比特币价格（约59,595美元）和以太坊价格（约1,665美元）达成共识。币安领导交易量：比特币期货成交量138亿美元，以太坊74亿美元，OKX在比特币成交量上紧跟其后，达76.5亿美元。",
+  "positioningSummary": "比特币交易者持有大量多头头寸：所有交易者中多空比为3.25:1，大户中为2.09:1。以太坊多头偏好类似，为2.79:1。币安所有交易所的资金费率（多头支付的成本）均为正，范围在年化3.5%至11%，表明多头在市场中占主导。交易者（以市场价立即买入的交易者）对买入比特币的偏好略微超过平均（1.02比率，表明买盘稍微更激进），但在以太坊上显示轻微的卖压（0.97）。币安永续期货中74.6%头寸当日上涨，未平仓头寸分别为比特币63亿美元、以太坊41亿美元，尽管11月市场大幅下跌，交易者仍保持头寸以应对进一步的波动。恐慌指数与贪婪指数处于19（极度恐慌），与前一天的特征不变，但比前次读数11略有提升。",
+  "stocksSummary": "亚洲股市推动了传统市场大部分涨幅。韩国半导体领先：SK海力士飙升9.43%，三星电子上涨7.26%，两者都作为受全球动力驱动的广泛科技反弹的一部分进行交易，这种动力源于NVIDIA首席执行官黄仁勋即将进行的国会证词。香港市场表现不一，SK海力士和三星的杠杆产品分别上涨17.5%和13.7%，但一些人工智能公司（中集创新光电、小米）下跌。中国股市平平。美股小幅上涨（标普500 +0.63%，纳斯达克 +1.33%），小盘股飙升（SHAZ +26.4%，BE +24%）。大宗商品收盘下跌：石油-0.03%至-1.06%，黄金-2.0%，白银-3.1%，整个贵金属板块走弱。",
+  "movers": [
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "没有明显的公开原因；成交量283亿美元，高点至19.30美元后收于16.82美元。",
+      "hasCause": false
+    },
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "没有明显的公开原因；成交量10.5亿美元，涨跌幅从0.0092至0.02547美元。",
+      "hasCause": false
+    },
+    {
+      "symbol": "EULUSDT",
+      "explanation": "没有明显的公开原因；成交量4.49亿美元，从0.6841美元低点上升至1.4848美元高点。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Anthropic的Claude发现了重大密码学突破，但研究人员表示比特币和以太坊是安全的",
+        "what": "Anthropic发布了关于基于格密码学的研究，这是对量子计算机的潜在防御，显示某些设计用于提供128位安全性的加密系统可能无法长期保持。比特币和以太坊专家确认他们使用不同的椭圆曲线签名系统——这个系统容易受到量子计算机的攻击，但会在本研究中所研究的格破裂之前就被破坏。",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "2026-11-30 15:38 UTC",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+      },
+      {
+        "headline": "比特币步入自2022年6月以来最差月份，11月下跌25%",
+        "what": "比特币在2026年11月失去了价值的25%，标志着自2022年6月以来（当时跌幅更大为37%）第二差的月度表现。这次暴跌伴随现货ETF的创纪录赎回和衍生品市场的不断压力，这些压力有可能将衰退延续到12月。",
+        "coins": "Bitcoin",
+        "timeUTC": "2026-11-30 05:26 UTC",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"
+      },
+      {
+        "headline": "Galaxy领衔投资者购买1.03亿美元SKY代币以缓解流动性危机",
+        "what": "Galaxy Digital和Hermeneutic Research以1.03亿美元购买了32亿枚SKY代币，用于偿还Sky联合创始人Rune Christensen欠stUSDS借贷池的6940万美元债务和清偿另外3360万美元贷款。该交易解冻了借贷池的提取功能，恢复了平台信心，Christensen的公司偿还了93%的债务。",
+        "coins": "SKY",
+        "timeUTC": "2026-11-30 07:03 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC提名人通过参议院委员会，预测市场和人员配置成焦点",
+          "what": "参议院农业委员会推进了特朗普总统领导美国商品期货交易委员会的候选人提名，使该机构更接近摆脱不寻常的单成员身份。预测市场和CFTC人员配置问题仍是辩论的中心。",
+          "coins": "None specific",
+          "timeUTC": "2026-11-30 11:04 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148"
+        },
+        {
+          "headline": "美国参议院委员会推进CFTC提名人至最终投票",
+          "what": "参议院委员会为两名新CFTC委员的确认投票铺平了道路，解决了该委员会不寻常的单成员结构问题，使其能够以满员运作。",
+          "coins": "None specific",
+          "timeUTC": "2026-11-30 10:14 UTC",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "巴西交易所Mercado Bitcoin在4900万美元黑客事件后恢复更多交易服务",
+          "what": "这家巴西交易所在遭受4900万美元洗劫后恢复了法币提取功能，客户流出跟踪低于2%。加密提取至外部钱包仍然暂停，待安全审查和调查完成。",
+          "coins": "Various",
+          "timeUTC": "2026-11-30 06:17 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安增加1,000多只香港上市股票和ETF交易",
+          "what": "币安将其代币化股票产品扩展到1,000多只香港上市的股票和ETF，可作为bStocks使用，支持24/7交易和直接转换为基础股份。",
+          "coins": "None specific",
+          "timeUTC": "2026-11-30 03:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs"
+        },
+        {
+          "headline": "USD1恢复其挂钩价格，但Gate的客户能按时收回代币吗？",
+          "what": "Gate Finance的USD1稳定币在短暂脱钩后恢复了1美元挂钩，但支撑平台收益产品的借贷池几乎没有剩余代币供提取，可能延迟客户赎回，尽管Gate承诺次日处理。",
+          "coins": "USD1",
+          "timeUTC": "2026-11-30 05:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "特朗普传媒以比特币担保贷款清偿8.835亿美元债务，WLFI和TRUMP代币下跌",
+          "what": "特朗普传媒使用4.5亿美元的比特币担保融资和现金回购了8.835亿美元的可转换票据，消除了所有未偿还的可转换债务。此举引发了WLFI（World Liberty Financial）和TRUMP代币的下跌，因为市场重新评估了杠杆和抵押品头寸。",
+          "coins": "Bitcoin, WLFI, TRUMP",
+          "timeUTC": "2026-11-30 06:22 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153"
+        },
+        {
+          "headline": "Michael Saylor的Strategy再增加7150万美元的比特币，纸面亏损仍超过十亿美元",
+          "what": "Michael Saylor的MicroStrategy以7150万美元购买了1,195枚BTC，使总持仓量达到852,500枚比特币（超过比特币总供应量的4%）。该公司面临MSCI指数移除导致的11亿美元抛售，但尽管有135亿美元的纸面亏损，仍继续积累。",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-11-30 03:36 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+        },
+        {
+          "headline": "Bitmine增持7,640枚以太坊，Tom Lee警告人工智能威胁可能加快区块链迁移",
+          "what": "Tom Lee的Bitmine基金增持7,640枚以太坊代币，理由是人工智能突破可能损害传统加密，加快机构对区块链结算的采用。Bitmine现持有以太坊流通供应量的4.98%，合并库资产达109亿美元。",
+          "coins": "Ethereum",
+          "timeUTC": "2026-11-30 03:01 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "比特币研究人员提议保留钱包功能的抗量子签名方案",
+          "what": "Localhost Research提议了NAEST，一种抗量子签名方案，允许比特币用户在不暴露支出密钥的情况下监控资金，并通过可重用的隐形地址接收支付——代价是区块链上的交易显著增大。",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-11-30 05:26 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures"
+        },
+        {
+          "headline": "Core Scientific获得11.25亿美元贷款用于人工智能数据中心扩展",
+          "what": "Core Scientific获得了11.25亿美元的信用额度，并动用了9.25亿美元用于数据中心开发以支持人工智能工作负载，另有2亿美元可用（需满足条件），矿工正从加密转向高性能计算。",
+          "coins": "None specific",
+          "timeUTC": "2026-11-30 01:49 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Eurozone Flash CPI December 2026 (Tuesday 2026-12-01, 10:00 UTC)",
+      "typicalReaction": "欧元区高影响力通胀数据通常会在传统市场中引发波动，可能波及加密货币交易，因为它影响对欧洲央行政策的预期。"
+    },
+    {
+      "event": "US ISM Manufacturing PMI December 2026 (Tuesday 2026-12-01, 15:00 UTC)",
+      "typicalReaction": "高影响力美国经济数据；弱读数可能表明经济放缓，可能推动交易者采取风险厌恶情绪，影响加密货币，而强读数则可能提升股市并降低加密货币的避险吸引力。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基差",
+      "definition": "期货合约与现货价格之间的价格差异。用于报告中追踪期货何时以\"溢价\"或\"折价\"相对于实际市场价格交易。"
+    },
+    {
+      "term": "宽度",
+      "definition": "给定一天内所有交易资产中上升或下跌的百分比。高宽度（如74.6%上升）表明市场参与广泛；低宽度表明涨跌集中在少数资产。"
+    },
+    {
+      "term": "恐慌指数与贪婪指数",
+      "definition": "一个0–100的情绪指标，衡量交易者是处于极度恐慌、恐慌、中立、贪婪还是极度贪婪。19表示极度恐慌——交易者预期亏损，不愿意购买。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "持有多头头寸的交易者定期支付给持有空头头寸的交易者的费用，或反之亦然。正资金费率意味着多头向空头支付，表明更多交易者持有多头头寸。高费率可能表明过热或强平风险。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头头寸（押注价格上升）的交易者数量与持有空头头寸（押注价格下降）的交易者数量的对比。比率高于1.0表示更多交易者看多；低于1.0表示更多交易者看空。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "交易所用于计算期货头寸交易者损益的参考价格，通常是最近交易和现货价格的加权平均值。它与最后交易价格略有不同。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "期货市场上当前未平仓的合约总价值或总数。它显示交易活动的规模和深度。未平仓头寸增加意味着新资金进入；减少意味着资金流出。"
+    },
+    {
+      "term": "买方卖方比",
+      "definition": "市场上激进买盘与卖盘的衡量。\"买入\"流动性的交易者（以要价立即买入或以买价立即卖出）要么在积极买入，要么在积极卖出。比率高于1.0表示更多激进买盘；低于1.0表示更多激进卖压。"
+    },
+    {
+      "term": "头部头寸比",
+      "definition": "仅交易所内最大交易者中的多空比（不是所有交易者）。它显示是否最大的账户押注价格上升或下降。高比率（如2.09）表示巨头高度看多。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "5bc154427e9b8bbb"
+}

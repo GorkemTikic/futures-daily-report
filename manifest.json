@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-11-30T00:10:40.945Z",
-  "count": 166,
+  "generatedAt": "2026-12-01T00:08:01.967Z",
+  "count": 167,
   "counts": {
-    "total": 166,
-    "market": 79,
+    "total": 167,
+    "market": 80,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-11-29",
+  "latest": "2026-11-30",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-11-30",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -0.6857251464230804,
+        "ETH": 0.5768754492681809
+      },
+      "marketSummary": "On Monday 2026-11-30, Bitcoin fell 0.65–0.69% and Ethereum rose 0.56–0.57% as the crypto market absorbed November's 25% Bitcoin crash (worst month since June 2022) and breakthrough encryption research from Anthropic that researchers confirmed poses no threat to Bitcoin or Ethereum.",
+      "oneLine": "On Monday 2026-11-30, Bitcoin fell 0.65–0.69% and Ethereum rose 0.56–0.57% as the crypto market absorbed November's 25% Bitcoin crash (worst month since June 2022) and breakthrough encryption research from Anthropic that researchers confirmed poses no threat to Bitcoin or Ethereum.",
+      "newsCount": 13,
+      "topMover": {
+        "symbol": "EVAAUSDT",
+        "chgPct": 112.73665439921086
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-11-30/summary_2026-11-30.html",
+        "pdf": "reports/2026-11-30/summary_2026-11-30.pdf",
+        "md": "reports/2026-11-30/summary_2026-11-30.md"
+      }
+    },
     {
       "date": "2026-11-29",
       "kind": "market",
