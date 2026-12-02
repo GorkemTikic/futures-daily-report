@@ -1,0 +1,223 @@
+{
+  "oneLine": "比特币和以太坊持平，加密市场市值下跌2.5%，市场极度恐慌，但基础设施增长和密码学安全消息带来了部分缓解。",
+  "caveman": "12月1日，比特币和以太坊价格几乎没有变化，停留在差不多的价格。但是很多其他的加密货币下跌了。那一天很多人害怕加密货币，恐慌达到了多年来最严重的水平。有几件重要的事情发生了：沃伦·巴菲特，世界上最著名的投资者之一，去世了；一家名叫Hut 8的比特币挖矿公司签订了72亿美元的巨大合同，要用18年租用电脑服务器；还有好消息说人工智能可能无法破解保护比特币和以太坊的安全代码。股票市场表现不错，特别是制造电脑芯片的公司。总的来说那是加密货币紧张的一天，因为人们很害怕，但是没有什么东西真的坏掉了。",
+  "priceVolumeSummary": "比特币在59,828美元附近保持稳定，小幅上涨0.14%，以太坊在1,664.54美元附近小幅下跌−0.13%。五大交易所（币安、Bybit、OKX、Bitget、Gate）显示价格一致。币安领先交易量：BTC交易量13.9亿美元，ETH交易量7.9亿美元（以USDT计价），OKX在ETH交易中排名第二，交易量6.3亿美元。",
+  "positioningSummary": "交易者在两种合约上都保持大量做多头寸。比特币显示3.39倍的多空比，顶级交易者比例更加倾斜，达到2.10倍，以太坊比例为2.67倍，顶级交易者为1.93倍。激进卖方主导BTC市场（吃单买卖比0.97），但ETH出现轻微买盘压力（1.01）。尽管资金费率保持正值3.69%年化，比特币未平仓头寸下跌3.5%——这表明有获利了结的迹象。以太坊未平仓头寸上升2.3%，资金费率更高，达到7.17%年化。市场广度保持正面：币安永续合约中57%的交易品种上涨。",
+  "stocksSummary": "亚洲市场上涨：韩国半导体股大幅走强（SK海力士+3.4%，三星+3.5%），香港AI概念股飙升（智谱AI+5.1%），台湾芯片代理商股价上升。美国股市上升（标普500指数+0.84%，纳斯达克+1.43%），加密相关股票大幅上涨——Hut 8在宣布72亿美元数据中心租赁协议后上升13.7%。油价飙升4.3%（布伦特原油）因地缘政治紧张局势。黄金下跌0.6%。",
+  "movers": [
+    {
+      "symbol": "ARIAUSDT",
+      "explanation": "未发现明确的公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "explanation": "未发现明确的公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "未发现明确的公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Hut 8与前沿AI实验室签订18年、72亿美元数据中心租赁协议",
+        "what": "比特币矿商Hut 8与一家未公开的前沿AI实验室签订了18年、72亿美元的数据中心租赁协议。该设施代表在计算能力基础设施方面的重大投资。该公司股价在宣布消息后上升13.7%。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-01 14:00",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+      },
+      {
+        "headline": "Anthropic的密码学研究对比特币和以太坊没有实际威胁",
+        "what": "Anthropic发布了关于AI和格密码系统相关理论密码学攻击的研究。Coinbase、Bitget和安全专家确认比特币的SHA-256哈希和以太坊的密码学防御仍然安全，不受发现的理论漏洞影响。共识是：对现有网络没有即时风险。",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-01 22:00",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking"
+      },
+      {
+        "headline": "特朗普的美证会提名人推进至参议院全体投票",
+        "what": "参议院银行委员会投票支持特朗普总统提名的两位美证会专员提名人进入参议院全体投票，其中一名民主党提名人和一名共和党提名人顺利推进。投票为最终确认投票扫清了道路。",
+        "coins": "general market",
+        "timeUTC": "2026-12-01 20:30",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美联储鲍威尔警告稳定币规则可能错过GENIUS法案截止日期",
+          "what": "美联储委员会成员米歇尔·鲍威尔警告美联储可能无法在《GENIUS法案》2027年1月18日生效日期前完成稳定币监管规则。不过，其他三位美国监管机构表示他们有望在截止日期前完成。",
+          "coins": "stablecoins",
+          "timeUTC": "2026-12-01 20:00",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date"
+        },
+        {
+          "headline": "民主党看到2027年重新推动《澄清法案》的希望",
+          "what": "民主党众议员史蒂文·霍斯福德和乔希·戈特海默表示对在新国会会议中重新审视《澄清法案》版本持乐观态度。该法案旨在澄清数字资产的监管框架。",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 18:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271"
+        },
+        {
+          "headline": "商品期货交易委员会宣布24/7交易圆桌会议参与者",
+          "what": "商品期货交易委员会宣布了新的24小时交易圆桌会议倡议的参与者，这是正在进行的加密市场监管协调的一部分。",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 16:00",
+          "source": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "XRP现货ETF在创纪录最差11月后失去6亿美元净流入纪录",
+          "what": "富兰克林坦普顿的XRP ETF仍是当月仅有的净流入基金，而其他XRP现货基金出现净流出。11月是XRP历史上表现最差的月份。6亿美元净流入纪录在加密市场下跌后被打破。",
+          "coins": "XRP",
+          "timeUTC": "2026-12-01 16:30",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-etfs-lose-their-600-million-inflow-streak-as-xrp-suffers-its-worst-november-in-history/"
+        },
+        {
+          "headline": "富达确认Hyperliquid基金信托备案；现货HYPE ETF计划不明确",
+          "what": "富达确认在11月19日注册了一个Hyperliquid基金特拉华信托，但拒绝评论是否正在开发现货HYPE ETF产品。该备案表明机构对Hyperliquid资产的兴趣。",
+          "coins": "HYPE",
+          "timeUTC": "2026-12-01 15:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272"
+        },
+        {
+          "headline": "瑞波的RLUSD稳定币超越特朗普关联的USD1 2.8亿美元",
+          "what": "瑞波的美元稳定币RLUSD增加了流通市场份额，建立了相对于世界自由金融公司USD1代币的2.8亿美元优势。由于世界自由金融公司债务偿还事件，USD1在一天内损失了约2.58亿个代币。",
+          "coins": "RLUSD, USD1",
+          "timeUTC": "2026-12-01 13:30",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
+        },
+        {
+          "headline": "世界自由金融清偿Dolomite贷款债务；WLFI反弹33%",
+          "what": "特朗普支持的世界自由金融公司偿还了所有由WLFI代币担保的债务，并从Dolomite借贷池中撤回了所有WLFI抵押品，未进行代币清算。该公司表示无计划在未来使用WLFI作为抵押品，打算偿还剩余743万美元USD1债务。",
+          "coins": "WLFI, USD1",
+          "timeUTC": "2026-12-01 13:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安承认在涉嫌贩毒的可疑转账问题上延迟解雇高管",
+          "what": "《纽约时报》调查发现币安在美国当局标记可疑交易后，将高管何塞·大卫·罗亚·桑塔纳留用了一年多，这些交易与委内瑞拉犯罪组织\"阿拉瓜列车\"相关的资金流动有关。币安为其合规控制进行了辩护，称其调查了这些交易、限制了账户并与执法部门合作。",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 18:00",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt"
+        },
+        {
+          "headline": "币安通过比特币区块链向朝鲜黑客发送法律通知",
+          "what": "币安使用链上比特币交易向涉嫌窃取约13亿美元BTC的朝鲜黑客发送了法律通知。这些资金来自币安价值65亿美元的被盗事件。Galaxy Research负责人亚历克斯·托恩在比特币区块链上报告了这种创意法律战术。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-01 10:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
+        },
+        {
+          "headline": "Uphold收购DLT Finance；扩大欧洲代币化证券业务",
+          "what": "Uphold完成了对德国DLT Finance公司的收购，获得了九个MiFID许可证和MiCA授权，可在整个欧洲提供代币化证券。此举加强了Uphold为银行、经纪商和金融科技公司提供受监管数字资产交易服务的地位。",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 09:30",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "沃伦·巴菲特，亿万富翁投资者和伯克希尔哈撒韦公司标志人物，享年96岁去世",
+          "what": "沃伦·巴菲特，被誉为\"奥马哈先知\"，世界上最成功的投资者之一，享年96岁去世。巴菲特的去世标志着金融时代的结束——他一直对比特币持批评态度，但他的去世消除了投资领域中一位杰出的宏观持怀疑者。",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 23:50",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "比特币费用在11月翻三倍，但矿工从较小的区块中获益甚微",
+          "what": "比特币交易费用在11月每个区块上升19.6%，成本几乎翻三倍，但整体区块数量较少限制了矿工月度费用收入仅为6.50 BTC。这种模式表明存在区块空间稀缺但没有相应成交量增长的情况。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-01 09:30",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-fees-nearly-tripled-in-november-but-miners-barely-benefited/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (Thu 03 Dec, 13:30 UTC)",
+      "typicalReaction": "影响风险偏好；较弱的失业申请数据倾向于支持加密货币等风险资产。"
+    },
+    {
+      "event": "US Non-Farm Payrolls and employment data (Fri 04 Dec, 13:30 UTC)",
+      "typicalReaction": "重大市场推动力。较疲软的就业数据通常对加密货币有利（降低加息压力）；强劲的数据支持美元并对替代资产形成压力。"
+    },
+    {
+      "event": "FOMC Rate Decision (Wed 09 Dec, 19:00 UTC)",
+      "typicalReaction": "对所有风险资产影响巨大。降息支持加密货币；加息通常会对价格造成压力。市场为鹰派前瞻指引做好了准备。"
+    },
+    {
+      "event": "US CPI Report (Thu 10 Dec, 13:30 UTC)",
+      "typicalReaction": "通胀数据驱动美联储预期。高CPI强化美元并可能对山寨币造成压力；低CPI可支持风险偏好。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "恐慌指数",
+      "definition": "衡量市场情绪的指标，范围从0到100，其中0-25表示\"极度恐慌\"，75-100表示\"极度贪婪\"。用来判断市场是否过度悲观或乐观。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续期货合约中多头和空头交易者之间的周期性支付。当为正时，多头向空头支付；当为负时，空头向多头支付。高正费率表示多头头寸较重，可能表明市场过热。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头头寸的未平仓头寸百分比除以空头头寸。比率高于1.0意味着更多交易者押注于价格上升；低于1.0意味着更多交易者押注于价格下降。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于计算永续期货利润/损失和资金费用的参考价格。通过以小延迟追踪现货市场价格来防止操纵。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "市场上所有开放（未平仓）永续期货合约的总数量。上升的未平仓头寸表示交易者的信心；下降的未平仓头寸表示清算或获利了结。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "特定时期内总开放合约数量的百分比增加或减少。负变化反映交易者退出头寸；正变化显示新资金进入市场。"
+    },
+    {
+      "term": "现货ETF",
+      "definition": "持有实际比特币或以太坊作为基础资产的交易所交易基金，允许传统投资者获得加密货币敞口而无需承担自托管风险。"
+    },
+    {
+      "term": "稳定币",
+      "definition": "一种设计为保持固定价值的加密货币，通常通过抵押品、算法或储备与美元等货币挂钩。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "市场买单（挂接卖价）与市场卖单（打击买价）的比率。高于1.0表示激进买盘；低于1.0表示激进卖压。"
+    },
+    {
+      "term": "顶级交易者多空比",
+      "definition": "交易所最大交易者之间的多空头寸比例。通常与平均比例存在差异，表明机构或鲸鱼头寸是否与散户不同。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "5824553809c6e556"
+}

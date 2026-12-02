@@ -1,12 +1,12 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-02T00:00:29.245Z",
+  "generatedAt": "2026-12-02T01:09:17.244Z",
   "count": 168,
   "counts": {
     "total": 168,
     "market": 81,
     "divergence": 87,
-    "degraded": 1
+    "degraded": 0
   },
   "latest": "2026-12-01",
   "head": 500,
@@ -19,12 +19,12 @@
       "dangerCount": null,
       "widest": null,
       "macro": {
-        "BTC": 0.12084024248608657,
+        "BTC": 0.14702229502473624,
         "ETH": -0.15134953333893778
       },
-      "marketSummary": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "newsCount": 0,
+      "marketSummary": "Bitcoin and Ethereum stayed flat while crypto market cap fell 2.5% amid extreme fear, though infrastructure growth and cryptography reassurance provided some relief.",
+      "oneLine": "Bitcoin and Ethereum stayed flat while crypto market cap fell 2.5% amid extreme fear, though infrastructure growth and cryptography reassurance provided some relief.",
+      "newsCount": 15,
       "topMover": {
         "symbol": "ARIAUSDT",
         "chgPct": -29.913014935171507
@@ -37,14 +37,12 @@
         "Gate"
       ],
       "languages": [
-        "en"
+        "en",
+        "tr",
+        "zh"
       ],
-      "status": "degraded",
-      "degradedReasons": [
-        "narrative fell back to data-only (CLI-only backend)",
-        "tr report unavailable",
-        "zh report unavailable"
-      ],
+      "status": "ok",
+      "degradedReasons": [],
       "flagged": [],
       "files": {
         "html": "reports/2026-12-01/summary_2026-12-01.html",

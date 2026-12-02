@@ -1,0 +1,223 @@
+{
+  "oneLine": "Bitcoin ve Ethereum sabit kaldı, kripto pazar değeri %2,5 düştü, aşırı korku ortamında olsa da altyapı büyümesi ve kriptografi güvenliği bazı rahatlama sağladı.",
+  "caveman": "1 Aralık'ta Bitcoin ve Ethereum fiyatı neredeyse değişmedi. Ama diğer kripto paralar düştü. O gün insanlar çok korktu—bu yılların en büyük korkusu oldu. Önemli şeyler yaşandı: Warren Buffett adında dünyaca ünlü bir yatırımcı hayatını kaybetti; Hut 8 adlı bir Bitcoin madencisi şirketi 18 yıl için 7,2 milyar dolar değerinde bilgisayar sunucusu kiraladı; ve yapay zekanın Bitcoin ile Ethereum'un güvenlik kodlarını kıramayacağı konusunda iyi haber geldi. Borsa da iyi bir gün yaşadı, özellikle bilgisayar çipleri yapan şirketler. Genel olarak kripto için gergin bir gün oldu çünkü insanlar korktu, ama hiçbir şey bozulmadı.",
+  "priceVolumeSummary": "Bitcoin 59.828 mark fiyatı civarında tutundu, küçük kazanç gösterdi (%0,14), Ethereum 1.664,54'te küçük kayıplarla (%−0,13) işlem gördü. Beş büyük borsa (Binance, Bybit, OKX, Bitget, Gate) tutarlı fiyatlandırma gösterdi. Binance hacim lideriydi: BTC 13,9 milyar dolar ve ETH 7,9 milyar dolar USDT kotiyle hacim, OKX ikinci sırada ETH için 6,3 milyar dolar.",
+  "positioningSummary": "Tüccarlar her iki kontratda da ağırlıklı olarak long pozisyondaydı. Bitcoin 3,39× uzun/kısa oran gösterdi; en büyük tüccarlar 2,10× ile daha eğilimli durumda, Ethereum 2,67× oran ve en büyük tüccarlar 1,93×. Agresif satıcılar BTC'yi hakim kıldı (taker alış/satış 0,97), ama ETH hafif alım baskısı gördü (1,01). Bitcoin açık pozisyon %3,5 düştü, finansman pozitif kaldığı halde (%3,69 yıllıklandırılmış)—kar realizasyonunun bir işareti. Ethereum açık pozisyon %2,3 arttı, daha yüksek finansman ile (%7,17 yıllıklandırılmış). Pazar genişliği pozitif kaldı: Binance vadeli işlemlerin %57'si yükselen işlem gördü.",
+  "stocksSummary": "Asya piyasaları yükseldi: Güney Kore yarı iletken stokları sıçradı (SK Hynix %3,4, Samsung %3,5), Hong Kong yapay zeka oyuncuları hızlı arttı (Zhipu AI %5,1), ve Tayvan çip temsilcisi ilerledi. ABD hisse senetleri kazandı (S&P 500 %0,84, Nasdaq %1,43), kripto bağlantılı hisseler keskin şekilde yükseldi—Hut 8 %13,7, 7,2 milyar dolar veri merkezi kirasal duyurusundan sonra. Petrol jeopolitik gerilimler nedeniyle %4,3 sıçradı (Brent ham). Altın %0,6 düştü.",
+  "movers": [
+    {
+      "symbol": "ARIAUSDT",
+      "explanation": "Açık bir kamu nedeni belirlenemedi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "explanation": "Açık bir kamu nedeni belirlenemedi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "Açık bir kamu nedeni belirlenemedi.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Hut 8, sınır yapay zeka laboratuvarı ile 18 yıllık, 7,2 milyar dolar veri merkezi kirası imzaladı",
+        "what": "Bitcoin madencisi Hut 8, adı bilinmeyen bir sınır yapay zeka laboratuvarı kiracısı ile 18 yıllık, 7,2 milyar dolar veri merkezi kirası taahhüdü verdi. Tesis bilgisayar kapasitesinde büyük bir altyapı yatırımını temsil ediyor. Duyuru üzerine hisse fiyatı %13,7 yükseldi.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-01 14:00",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+      },
+      {
+        "headline": "Anthropic'in kriptografi araştırması Bitcoin ve Ethereum'a pratik bir tehdit oluşturmaz",
+        "what": "Anthropic, yapay zeka ve kafes tabanlı sistemlerle ilgili teorik kriptografi saldırıları hakkında araştırma yayınladı. Coinbase, Bitget ve güvenlik uzmanları, Bitcoin'in SHA-256 hash'i ve Ethereum'un kriptografi savunmalarının keşfedilen teorik zafiyete karşı güvenli kaldığını doğruladı. Görüş birliği: mevcut ağlara acil bir risk yok.",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-01 22:00",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking"
+      },
+      {
+        "headline": "Trump'ın SEC adayları tam Senato oylamasına ilerledi",
+        "what": "Senato Bankacılık Komitesi, Başkan Trump'ın iki SEC komisyoner adayını tam Senato oylamasına ilerleteceğine oy verdi; bir Demokrat ve bir Cumhuriyetçi aday ileri gitti. Oy, komisyonerlerin nihai onay oylamalarının yolunu açtı.",
+        "coins": "general market",
+        "timeUTC": "2026-12-01 20:30",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Fed'in Bowman, stablecoin kurallarının GENIUS Act son tarihini kaçırabileceğini uyardı",
+          "what": "Federal Rezerv Kurulu üyesi Michelle Bowman, Fed'in GENIUS Act'ın Ocak 18, 2027 yürürlük tarihinden önce stablecoin yönetmeliklerini tamamlayamayabileceğini uyardı. Ancak diğer üç ABD düzenleyicisi, son tarihi karşılamak üzere yolda olduklarını söyledi.",
+          "coins": "stablecoins",
+          "timeUTC": "2026-12-01 20:00",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date"
+        },
+        {
+          "headline": "Demokratlar, 2027'de Clarity Act'ı canlandırmanın yolunu görüyor",
+          "what": "Demokrat Temsilciler Steven Horsford ve Josh Gottheimer, yeni kongre oturumunda Clarity Act'ın bir versiyonunu yeniden ziyaret etme konusunda iyimserlik dile getirdiler. Yasa, dijital varlıklar için düzenleyici çerçeveleri açıklığa kavuşturmayı amaçlıyor.",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 18:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271"
+        },
+        {
+          "headline": "CFTC, 24/7 ticaret yuvarlak masa katılımcılarını duyurdu",
+          "what": "Emtia Vadeli İşlemler Ticaret Komisyonu, kripto piyasaları üzerinde devam eden düzenleyici koordinasyonun bir parçası olan yeni 24 saatlik ticaret yuvarlak masa girişiminin katılımcılarını duyurdu.",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 16:00",
+          "source": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "XRP ETF'leri rekor kırılan Kasım ayından sonra 600 milyon dolar akış serisini kaybetti",
+          "what": "Franklin Templeton'ın XRP ETF'i ay boyunca pozitif bölgede kalan tek fon olarak kaldı, diğer XRP spot fonları çıkış gösterdi. Kasım, XRP'nin tarihi boyunca en kötü aylık performansını işaretledi. 600 milyon dolar akış serisi, kripto piyasası düşüşünden sonra sona erdi.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-01 16:30",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-etfs-lose-their-600-million-inflow-streak-as-xrp-suffers-its-worst-november-in-history/"
+        },
+        {
+          "headline": "Fidelity, Hyperliquid Fon güven başvurusunu doğruladı; spot HYPE ETF planları belirsiz",
+          "what": "Fidelity, 19 Kasım'da Fidelity Hyperliquid Fonu için bir Delaware tröstü kaydını doğruladı, ancak spot HYPE ETF ürünün geliştirme aşamasında olup olmadığı konusunda yorum yapmayı reddetti. Başvuru, Hyperliquid varlıklarına kurumsal ilgi olduğunu gösteriyor.",
+          "coins": "HYPE",
+          "timeUTC": "2026-12-01 15:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272"
+        },
+        {
+          "headline": "Ripple'ın RLUSD stablecoini, Trump'la bağlantılı USD1'i 280 milyon dolar kadar geride bıraktı",
+          "what": "Ripple'ın dolar stablecoini RLUSD, dolaşım payı kazanarak World Liberty Financial'ın USD1 tokenine karşı 280 milyon dolar öncü oluşturdu. USD1, World Liberty Financial borç ödemesi olayı nedeniyle tek bir günde kabaca 258 milyon token kaybetti.",
+          "coins": "RLUSD, USD1",
+          "timeUTC": "2026-12-01 13:30",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
+        },
+        {
+          "headline": "World Liberty Financial, Dolomite kredi borcunu temizledi; WLFI %33 yükseldi",
+          "what": "Trump'ın desteklediği World Liberty Financial, WLFI tokenleri ile güvence altına alınan tüm borcu geri ödedi ve tokenler tasfiye etmeden Dolomite kredi havuzundan tüm WLFI teminatını çekti. Firma, gelecekte WLFI'yı teminat olarak kullanmayı planlamadığını ve kalan 7,43 milyon dolar USD1 borcunu geri ödemeyi amaçladığını söyledi.",
+          "coins": "WLFI, USD1",
+          "timeUTC": "2026-12-01 13:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance, şüpheli uyuşturucu bağlantılı transferler nedeniyle yöneticiyi kovmakta gecikmeyi kabul etti",
+          "what": "New York Times araştırması, Binance'ın ABD yetkilileri tarafından işaretlendikten bir yıldan fazla sonra yönetici José David Roa Santana'yı personel olarak tuttuğunu ortaya çıkardı; bu, onu Tren de Aragua adlı Venezuela'lı suçlu örgütü ile ilgili fonlarla bağlıyor. Binance, transfer araştırması yaptığını, hesabı kısıtladığını ve kanun uygulayıcılarla işbirliği yaptığını söyleyerek uyum kontrollerini savundu.",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 18:00",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt"
+        },
+        {
+          "headline": "Binance, Bitcoin blokzincirini kullanarak Kuzey Kore'li hackerlerere tebligat verdi",
+          "what": "Binance, şirketin 6,5 milyar dolar hackinde çalınan yaklaşık 1,3 milyar dolar BTC tutan şüpheli Kuzey Kore'li hackerlerere yasal tebligat vermek için zincir üstü Bitcoin işlemlerini kullandı. Galaxy Research başkanı Alex Thorn, Bitcoin blokzinciri üzerindeki yaratıcı yasal taktiği bildirdi.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-01 10:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
+        },
+        {
+          "headline": "Uphold, DLT Finance'ı satın aldı; Avrupa'da tokenize menkul kıymetleri genişletti",
+          "what": "Uphold, Almanya merkezli DLT Finance'ı satın alma işlemini tamamladı; dokuz MiFID lisansı ve Avrupa genelinde tokenize menkul kıymetler sunmak için MiCA yetkilendirmesi kazandı. Bu hamle, Uphold'ın düzenlenen dijital varlık ticaretinde bankalar, brokerler ve fintech'lere hizmet vermedeki konumunu güçlendiriyor.",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 09:30",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "'Omaha'nın Bilgesi' Warren Buffett, 96 yaşında öldü",
+          "what": "'Omaha'nın Bilgesi' Warren Buffett ve dünyanın en başarılı yatırımcılarından biri, 96 yaşında hayatını kaybetti. Buffett'ın ölümü finansta bir dönemin sonunu işaretliyor—Bitcoin'e karşı eleştiriydi ancak ölümü, yatırım ortamından önemli bir makro şüphecini çıkardı.",
+          "coins": "general market",
+          "timeUTC": "2026-12-01 23:50",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Bitcoin ücretleri Kasım'da üç katına çıktı, ancak madenciler daha küçük bloklardan pek fayda sağlamadı",
+          "what": "Bitcoin işlem ücretleri Kasım'da blok başına %19,6 arttı, maliyeti neredeyse üç katına çıkardı, ancak daha küçük genel blok sayısı, toplam madenci ücreti gelirini ay için yalnızca 6,50 BTC ile sınırlandırdı. Patern, karşılık gelen hacim büyümesi olmadan blok alanı kıtlığını gösteriyor.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-01 09:30",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-fees-nearly-tripled-in-november-but-miners-barely-benefited/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (Thu 03 Dec, 13:30 UTC)",
+      "typicalReaction": "Risk iştahını etkiler; zayıf hasar veri, kripto gibi risk varlıklarını destekleme eğilimindedir."
+    },
+    {
+      "event": "US Non-Farm Payrolls and employment data (Fri 04 Dec, 13:30 UTC)",
+      "typicalReaction": "Önemli piyasa hareketi. Daha yumuşak istihdam tipik olarak kripto için yükselişe işarettir (oran artış baskısını azaltır); daha güçlü veriler USD'yi destekler ve alternatiflere ağırlık verir."
+    },
+    {
+      "event": "FOMC Rate Decision (Wed 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Tüm risk varlıkları için yüksek etkisi var. Oran kesintileri kripto'yu destekler; oran artışları tipik olarak fiyatlara baskı yapar. Pazar, şahin rehberliğine hazırlanıyor."
+    },
+    {
+      "event": "US CPI Report (Thu 10 Dec, 13:30 UTC)",
+      "typicalReaction": "Enflasyon verileri Fed beklentilerini yönlendirir. Yüksek CPI, USD'yi güçlendirir ve altcoinlere baskı yapabilir; düşük CPI, risk iştahını destekleyebilir."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Korku endeksi",
+      "definition": "Piyasa duyarlılığının 0–100 ölçeğinde bir ölçüsü; 0–25 'Aşırı Korku' ve 75–100 'Aşırı Açgözlülük' olarak tanımlanır. Piyasanın çok kötümser mi yoksa iyimser mi olduğunu ölçmek için kullanılır."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Vadeli işlemler sözleşmelerinde uzun pozisyon ve kısa pozisyon tüccarları arasında periyodik bir ödeme. Pozitif olduğunda uzun pozisyonlar kısa pozisyonlara öder; negatif olduğunda kısa pozisyonlar uzun pozisyonlara öder. Yüksek pozitif oranlar ağır long konumlandırmasını işaret eder ve aşırı ısınmayı gösterebilir."
+    },
+    {
+      "term": "Uzun/kısa oran",
+      "definition": "Açık pozisyon içinde uzun pozisyonların kısa pozisyonlara oranı. 1,0'dan büyük bir oran daha fazla tüccarın fiyat artışlarına bahse girdiğini; 1,0'dan küçük bir oran daha fazlasının azalışa bahse girdiğini gösterir."
+    },
+    {
+      "term": "İşaret fiyatı",
+      "definition": "Vadeli işlemlerde kar/zararları ve finansman ödemelerini hesaplamak için kullanılan referans fiyat. Spot piyasa fiyatını küçük bir gecikmeyle takip ederek manipülasyonu önler."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Piyasada açık (kapatılmamış) vadeli işlemler sözleşmelerinin toplam sayısı. Yükselen açık pozisyon tüccarlar arasında kanaati işaret eder; düşen açık pozisyon tasfiyeyi veya kar almayı önerir."
+    },
+    {
+      "term": "Açık pozisyon değişimi",
+      "definition": "Belirli bir dönemde toplam açık sözleşmelerin yüzde artış veya azalışı. Negatif değişiklik tüccarların pozisyonlarından çıktığını yansıtır; pozitif değişiklik piyasaya giren yeni parayı gösterir."
+    },
+    {
+      "term": "Spot ETF",
+      "definition": "Temel varlık olarak gerçek Bitcoin veya Ethereum tutan bir borsada işlem gören fon; geleneksel yatırımcıların koruma riskinden bağımsız olarak kripto riskine maruz kalmasını sağlar."
+    },
+    {
+      "term": "İstikrarlı para",
+      "definition": "Teminat, algoritmalar veya rezervler aracılığıyla sabit bir değer—genellikle ABD doları gibi bir para birimine sabitlenmiş—olarak tutmak üzere tasarlanmış bir kripto para."
+    },
+    {
+      "term": "Alıcı/satıcı oranı",
+      "definition": "Pazar alış siparişlerinin (soruyu kaldırma) pazar satış siparişlerine (teklifi vuruş) oranı. 1,0 üzerinde agresif alımı; 1,0 altında agresif satış baskısını gösterir."
+    },
+    {
+      "term": "Üst tüccar uzun/kısa oranı",
+      "definition": "Bir borsadaki en büyük tüccarlar arasındaki uzun/kısa pozisyon oranı. Genellikle ortalama oranından sapar, kurumsal veya balina konumlandırmasının perakende pazarından farklı olup olmadığını gösterir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "5824553809c6e556"
+}
