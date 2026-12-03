@@ -1,0 +1,219 @@
+{
+  "oneLine": "Bitcoin and Ethereum fell over 1% on Wednesday amid extreme fear and broad market weakness, with major institutional selling, an ApeCoin hack, and regulatory wins for tokenized assets.",
+  "caveman": "Bitcoin dropped to around $58,900 and Ethereum to around $1,646 — both down about 1% during the day. This happened as most other crypto coins also went down, and people are feeling very scared right now (the \"fear index\" stayed at extreme). The big stories were: someone hacked ApeCoin and stole about $10 million, which made ApeCoin drop 18%; Ripple's stablecoin (RLUSD) became bigger than Trump's stablecoin (USD1); Telegram added staking for their Gram token so people can earn rewards; and the US government approved a company called Alpaca to manage stocks that have been turned into digital tokens. Most of this was a worrying day because prices dropped and way more coins went down than went up (only 31% went up), but there were some good regulatory wins for crypto.",
+  "priceVolumeSummary": "Bitcoin closed at $58,900 (down 1.29%) and Ethereum at $1,646 (down 0.99%), with venues in agreement on prices. Binance led trading volume on both pairs, with $9.9 billion in Bitcoin volume and $5.8 billion in Ethereum volume.",
+  "positioningSummary": "Large traders remained heavily long on both Bitcoin and Ethereum (long/short ratio 2.51 and 2.58 respectively on Binance), but funding rates show caution: Bitcoin at 7.48% annualized and Ethereum at 8.51% annualized, both above the 0% neutral point but not extreme. Taker buy/sell ratios near 1 indicate a balanced to slightly bearish sentiment, with more aggressive selling than buying. Market breadth was severely negative: only 30.65% of Binance perps were up on the day, with 69.35% down. The top traders (largest accounts) showed long bias with ratios of 2.29 on Bitcoin and 2.02 on Ethereum, suggesting conviction among whales but tempered by cautious funding levels.",
+  "stocksSummary": "Asian equities showed widespread weakness on Wednesday. South Korea's KRX fell broadly: SK Hynix -1.16%, Samsung -0.6%, Hyundai Motor -3.72%, and LG Electronics -2.55%. Hong Kong's HKEX also declined, with AI-focused Zhipu AI down 8.98% (the day's sharpest Asian performer), Tencent -1.55%, Xiaomi -2.60%, and SK Hynix-linked leveraged products down 3.27%. China's SSE/SZSE mixed: Unitree Robotics +2.96% (rare bright spot), CXMT -2.05%. US equities sold off during their session: S&P 500 -0.026%, Nasdaq -0.42%, with tech names hit hardest (CRM -12.26%, GTLB -11.66%, MDB -11.30%). Semiconductor pressure evident from SOXS (3x inverse semiconductors) up 7.93%. US 10Y Treasury yields climbed above 5%, gold fell 0.56%, and the US dollar gained 0.17%, signaling a broad shift toward safety and higher rates.",
+  "movers": [
+    {
+      "symbol": "MEMEUSDT",
+      "explanation": "No clear public cause",
+      "hasCause": false
+    },
+    {
+      "symbol": "AGTUSDT",
+      "explanation": "No clear public cause",
+      "hasCause": false
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "explanation": "No clear public cause",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9 million",
+        "what": "An attacker exploited a vulnerability in ApeChain's smart contract to inflate their balance from 1 APE to 268 million native APE tokens, then bridged $9.87 million worth of APE to Ethereum. Yuga Labs paused the ApeChain network and offered a 10% bounty (roughly $1 million) to the attacker to return the stolen funds by 18:00 UTC on December 4.",
+        "coins": "APE",
+        "timeUTC": "2026-12-02 approximately 15:00",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m"
+      },
+      {
+        "headline": "Bitcoin ETF outflows extend 10-day streak to $4.2 billion; December 2 sees zero flows",
+        "what": "US spot Bitcoin ETFs recorded their tenth consecutive day of net outflows through December 1, totaling approximately $4.18 billion. BlackRock's iShares Bitcoin Trust (IBIT) accounted for 86% of the outflows. On December 2 itself, Farside data shows all major Bitcoin ETFs recorded zero net flows.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-01 to 2026-12-02 00:00",
+        "source": "Farside Investors / CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+      },
+      {
+        "headline": "South Korea's Parliament delays 22% crypto tax until 2029, the fourth postponement",
+        "what": "The National Assembly passed legislation extending the implementation of South Korea's 22% capital gains tax on crypto trading to January 2029, citing coordination with the OECD's new Crypto-Asset Reporting Framework (CARF) launching that year. The law also introduces a three-year loss carryforward provision allowing investors to offset future gains with 2029+ losses.",
+        "coins": "general",
+        "timeUTC": "2026-12-02 approximately 09:00",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/02/south-korea-weighs-fourth-delay-on-its-crypto-gains-tax-pushing-it-to-2029"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "California Attorney General sues Kalshi for operating illegal sports gambling platform",
+          "what": "California AG Bonta filed suit in Sacramento Superior Court accusing prediction market operator Kalshi of circumventing state gambling law and placing \"a casino inside consumers' pockets.\" The lawsuit seeks an injunction, $2,500 per violation in civil penalties, and restitution. This is the first state-level lawsuit against a prediction market operator.",
+          "coins": "general",
+          "timeUTC": "2026-12-02 approximately 15:00",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
+        },
+        {
+          "headline": "B2C2 wins New York BitLicense for OTC crypto trading with Wall Street institutions",
+          "what": "The SBI-backed trading firm received approval from the New York Department of Financial Services (NYDFS) to conduct virtual currency business, enabling OTC spot trading (direct peer-to-peer deals) to hedge funds, asset managers, and fintech firms in New York. BitLicense holders face state audits, capital reserves, and cybersecurity requirements.",
+          "coins": "general",
+          "timeUTC": "2026-12-02 approximately 09:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
+        },
+        {
+          "headline": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+          "what": "The brokerage firm secured FINRA approval to hold both tokenized stocks and their underlying shares under a single clearing relationship for 300+ broker partners. Alpaca holds over $4 billion in assets under custody, backing more than 90% of tokenized stock volume. This milestone enables atomic settlement between tokenized stocks and stablecoins.",
+          "coins": "general",
+          "timeUTC": "2026-12-02 approximately 12:00",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Ethereum ETF outflows ease dramatically to $498k on December 1",
+          "what": "US spot Ethereum ETFs recorded only $498,710 in net withdrawals on December 1, a 99.6% reduction from the prior trading day's $130.7 million outflows. BlackRock's ETHA pulled $19.8 million, while Fidelity's FETH attracted $19.3 million, suggesting a potential easing of institutional selling pressure after November's $1.5 billion monthly outflow record.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-01 23:59",
+          "source": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/66628"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Telegram adds Gram staking and AI agent, backs TON prediction market in ecosystem overhaul",
+          "what": "At the Blockchain Life 2026 conference in Dubai on December 2, Telegram founder Pavel Durov and TON leaders announced integration of liquid staking for Gram tokens (yielding approximately 16% annualized, with rewards every 18 hours) directly into Telegram's wallet. The platform is also backing Telemarket, a TON-based decentralized prediction market, as part of a broader ecosystem expansion led by the new Gram Foundation.",
+          "coins": "GRAM",
+          "timeUTC": "2026-12-02 approximately 12:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Binance recovers $27.82 million USD1 stablecoins via admin controls after October hack",
+          "what": "World Liberty Financial used administrative privileges to move 27.82 million frozen USD1 tokens (worth approximately $27.8 million) from a wallet linked to the October Binance hack back to Binance on December 2. This demonstrates how stablecoin issuers can recover frozen balances when traditional hackers hold stolen coins. Roughly $2.85 billion of the $6.3 billion stolen total remains to be recovered.",
+          "coins": "USD1",
+          "timeUTC": "2026-12-01 21:24",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange"
+        },
+        {
+          "headline": "XRP Ledger delays lending upgrade after security checks find software issues",
+          "what": "Ripple and XRP Ledger validators withdrew support for three amendments underpinning the blockchain's native lending infrastructure on December 1 and 2 after formal verification identified problems requiring fixes. The move cancels planned December 9 activation of Single Asset Vaults and December 11 Lending Protocol launch. Validator support fell from 19 votes to 16 votes between December 1 and 2.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-01 approximately 18:00",
+          "source": "Coincode",
+          "url": "https://coincodex.com/article/96334/xrp-lending-launch-delayed-after-final-review-uncovers-technical-issues/"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "US equities sell off on higher Treasury yields; Nasdaq falls 0.42%, tech names down 10-12%",
+          "what": "The S&P 500 fell 0.026% and the Nasdaq Composite dropped 0.419% on Wednesday as US 10-year Treasury yields climbed above 5%. Software names took the biggest hits: Salesforce (CRM) -12.26%, Gitlab (GTLB) -11.66%, and MongoDB (MDB) -11.30%. Semiconductor names also pressured, with the 3x inverse semiconductor ETF (SOXS) up 7.93%. Gold fell 0.56% and the US dollar gained 0.167%.",
+          "coins": "general",
+          "timeUTC": "2026-12-02 20:00",
+          "source": "Twelve Data",
+          "url": "https://twelvedata.com/"
+        },
+        {
+          "headline": "Asian equities and semiconductors weaken across major exchanges",
+          "what": "South Korea's KRX saw SK Hynix fall 1.16% and Hyundai Motor down 3.72%. Hong Kong's HKEX declined with Zhipu AI (AI-focused) down 8.98% and Tencent falling 1.55%. China's Shanghai and Shenzhen exchanges showed mixed signals: Unitree Robotics rose 2.96%, while CXMT fell 2.05%. Semiconductor exposure across all regions reflected weakness in the chip industry amid broader tech selloff.",
+          "coins": "general",
+          "timeUTC": "2026-12-02 06:00",
+          "source": "Twelve Data",
+          "url": "https://twelvedata.com/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-02",
+    "summary": "Bitcoin ETF flows: $0 net on December 2 (Farside), but in context of a 10-day outflow streak totaling $4.18 billion through December 1, with BlackRock's iShares Bitcoin Trust accounting for 86% of withdrawals. Ethereum ETF flows: $498,710 net outflow on December 1, representing a dramatic 99.6% reduction from prior-day outflows, suggesting easing institutional selling pressure.",
+    "source": "Farside Investors, CoinDesk, TokenPost",
+    "url": "https://farside.co.uk/btc/"
+  },
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (December 3): Thu 03 Dec, 13:30 UTC",
+      "typicalReaction": "High-impact release — expect sharp moves in US equity and bond futures, potentially cascading into crypto. Weaker-than-expected claims could ease inflation fears and benefit risk assets; stronger claims could signal economic weakness and dent sentiment."
+    },
+    {
+      "event": "US ISM Services PMI (December 3): Thu 03 Dec, 15:00 UTC",
+      "typicalReaction": "High-impact release — PMI readings directly influence Fed rate expectations. Surprisingly weak services data could spike volatility in Treasury yields and equities, with spillover to crypto sentiment."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized funding rate",
+      "definition": "The yearly percentage cost or subsidy paid between long and short traders on a perpetual futures contract. Positive rates favor shorts (longs pay); negative rates favor longs (shorts pay). Extreme positive rates signal overbought conditions and conviction among longs."
+    },
+    {
+      "term": "BitLicense",
+      "definition": "A license issued by the New York Department of Financial Services (NYDFS) that permits companies to operate virtual currency businesses in New York State. Holders must meet capital reserves, cybersecurity, and anti-money-laundering requirements."
+    },
+    {
+      "term": "Exploit / Smart contract exploit",
+      "definition": "A vulnerability in computer code (often a smart contract on a blockchain) that an attacker uses to steal funds or disrupt the system. Once exploited, the attacker can drain or manipulate the contract's balances."
+    },
+    {
+      "term": "FINRA",
+      "definition": "The Financial Industry Regulatory Authority, which oversees US brokerage firms and their employees. FINRA approval is required for brokers to offer new services like custody of tokenized securities."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "See Annualized funding rate."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of trading accounts or contracts holding long positions (bet on price up) to those holding short positions (bet on price down). Ratios above 1 indicate more longs than shorts; below 1 indicate more shorts. Extreme ratios suggest overbought or oversold conditions."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used by a futures exchange to calculate profits, losses, and liquidations for perpetual contracts. Usually calculated as a weighted average of recent spot and futures prices to prevent manipulation."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of assets in a market that are rising (up) versus falling (down) on a given day. Breadth below 40% up is considered bearish, signaling broad market weakness; above 60% up is bullish."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total number of contracts (or coins) locked into perpetual futures positions at a given moment. Rising open interest suggests growing participation; falling open interest suggests traders are exiting positions."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The day-to-day or period-to-period change in total open interest, expressed as a percentage or absolute number. Positive change means traders are adding positions; negative change means traders are closing positions."
+    },
+    {
+      "term": "OTC trading",
+      "definition": "Over-the-counter trading: direct peer-to-peer transactions between two parties (often large institutions) negotiated privately, outside a public exchange order book. OTC trades are typically used for large blocks to avoid slippage."
+    },
+    {
+      "term": "Stablecoin",
+      "definition": "A cryptocurrency designed to maintain a stable value, usually pegged to the US dollar (1:1) or another asset. Examples include USDC, USDT, and RLUSD. Stablecoins are used for transfers and collateral on exchanges."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders filled (taking the ask price) to market sell orders filled (taking the bid price) over a period. Ratios above 1 indicate more aggressive buying; below 1 indicate more aggressive selling. Extreme ratios near 1 suggest neutral or uncertain sentiment."
+    },
+    {
+      "term": "Tokenized stocks",
+      "definition": "Shares of a company converted into digital tokens on a blockchain, allowing fractional ownership and 24/7 trading outside traditional stock exchange hours. Custody and clearing of tokenized stocks now fall under regulated brokers like Alpaca."
+    },
+    {
+      "term": "Top trader long/short ratio",
+      "definition": "The long-to-short ratio among the largest accounts or positions on an exchange. This differs from the overall long/short ratio by filtering to only the whale traders. Extreme ratios among top traders signal conviction in one direction."
+    },
+    {
+      "term": "White hat bounty",
+      "definition": "A payment offered by a project or company to a hacker or attacker who returns stolen funds or discloses a vulnerability responsibly. Yuga Labs offered ApeCoin hackers a 10% bounty as an incentive to return stolen funds."
+    }
+  ],
+  "_source": "cli"
+}

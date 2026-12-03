@@ -1,20 +1,20 @@
 {
-  "runId": "2026-12-02T00:00:01.424Z",
+  "runId": "2026-12-02T01:00:01.949Z",
   "dateOverride": null,
   "reuseSynthesis": false,
-  "startedAt": "2026-12-02T00:00:01.424Z",
-  "status": "degraded",
-  "finishedAt": "2026-12-02T00:00:34.441Z",
-  "durationSec": 33,
+  "startedAt": "2026-12-02T01:00:01.949Z",
+  "status": "ok",
+  "finishedAt": "2026-12-02T01:09:23.673Z",
+  "durationSec": 562,
   "date": "2026-12-01",
   "live": true,
   "window": {
     "label": "2026-12-01 00:00 → 24:00 UTC",
     "startMs": 1796083200000,
     "endMs": 1796169599999,
-    "dayAligned": true,
+    "dayAligned": false,
     "rolling": false,
-    "asOfUTC": "00:00 UTC"
+    "asOfUTC": "01:00 UTC"
   },
   "sources": {
     "exchanges": {
@@ -81,24 +81,24 @@
     "backfill": null
   },
   "synthesis": {
-    "source": "data-only",
-    "fellBack": true,
+    "source": "cli",
+    "fellBack": false,
     "cliOnly": true,
-    "errorKind": "cli-error"
+    "errorKind": null
   },
   "languages": [
-    "en"
+    "en",
+    "tr",
+    "zh"
   ],
   "pdf": {
-    "en": true
+    "en": true,
+    "tr": true,
+    "zh": true
   },
   "publish": {
     "pushed": true,
     "branch": "main"
   },
-  "reasons": [
-    "narrative fell back to data-only (CLI-only backend)",
-    "tr report unavailable",
-    "zh report unavailable"
-  ]
+  "reasons": []
 }

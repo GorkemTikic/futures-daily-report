@@ -1,0 +1,220 @@
+{
+  "oneLine": "比特币和以太坊周三下跌超1%，市场陷入极度恐慌和广泛疲软，出现了机构大规模抛售、ApeCoin被黑客攻击以及代币化资产监管利好等情况。",
+  "caveman": "比特币跌到5.89万美元，以太坊跌到1646美元，当天都下跌了约1%。几乎所有加密币都在下跌，大家心里很害怕（恐慌指数处于极端水平）。重要新闻包括：有人黑客攻击ApeCoin盗走1000万美元，导致ApeCoin下跌18%；瑞波的稳定币RLUSD超过了特朗普的稳定币USD1；Telegram为Gram代币推出质押功能，让用户能赚取奖励；美国政府批准Alpaca公司托管数字化股票。总的来说这是悲观的一天——币价下跌且大部分币都在跌（只有31%上涨），但加密货币也有一些监管利好消息。",
+  "priceVolumeSummary": "比特币收盘价5.89万美元（下跌1.29%），以太坊收盘价1646美元（下跌0.99%），各交易所价格一致。币安在两个交易对上成交量领先，比特币成交量99亿美元，以太坊成交量58亿美元。",
+  "positioningSummary": "大型交易者在比特币和以太坊上都持有大量多头头寸（币安上多空比分别为2.51和2.58），但资金费率显示谨慎态度：比特币年化费率7.48%，以太坊年化费率8.51%，都在0%中性点上方但非极端水平。成交量买卖比接近1，表明情绪处于平衡到略微看空之间，卖方比买方更积极。市场广度严重偏负：币安永续合约中只有30.65%上涨，69.35%下跌。大型交易者（最大账户）在比特币和以太坊上分别显示2.29和2.02的多头偏向，表明鲸鱼有把握但资金费率保持谨慎。",
+  "stocksSummary": "亚洲股市周三普遍下跌。韩国交易所（KRX）走势疲弱：SK海力士下跌1.16%，三星下跌0.6%，现代汽车下跌3.72%，LG电子下跌2.55%。香港交易所（HKEX）也出现下跌，其中AI公司智谱AI下跌8.98%（亚洲跌幅最大的个股），腾讯下跌1.55%，小米下跌2.60%，SK海力士相关杠杆产品下跌3.27%。中国沪深交易所表现参差不齐：宇树科技上涨2.96%（难得的亮点），中芯国际下跌2.05%。美国股市跌幅较大：标普500指数下跌0.026%，纳斯达克下跌0.42%，科技股跌幅最大（CRM下跌12.26%，GTLB下跌11.66%，MDB下跌11.30%）。芯片板块承压，从3倍反向芯片ETF（SOXS）上涨7.93%就能看出。美国10年期国债收益率突破5%，黄金下跌0.56%，美元上涨0.17%，显示市场普遍转向避险且利率上升。",
+  "movers": [
+    {
+      "symbol": "MEMEUSDT",
+      "explanation": "公开原因不明",
+      "hasCause": false
+    },
+    {
+      "symbol": "AGTUSDT",
+      "explanation": "公开原因不明",
+      "hasCause": false
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "explanation": "公开原因不明",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "攻击者将1个APE变成990万美元后，ApeCoin下跌18%",
+        "what": "攻击者利用ApeChain智能合约的漏洞将其余额从1个APE虚增至2.68亿个APE原生代币，随后将价值987万美元的APE桥接到以太坊。Yuga Labs暂停了ApeChain网络，并为攻击者提供10%的赏金（约100万美元），要求其在12月4日18:00 UTC前归还被盗资金。",
+        "coins": "APE",
+        "timeUTC": "2026-12-02 approximately 15:00",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m"
+      },
+      {
+        "headline": "比特币ETF资金流出延续至第10天，累计42亿美元；12月2日零净流",
+        "what": "美国现货比特币ETF截至12月1日连续第10天出现净流出，累计约41.8亿美元。贝莱德旗下iShares比特币信托基金（IBIT）占流出的86%。12月2日当天，Farside数据显示所有主要比特币ETF录得零净流。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-01 to 2026-12-02 00:00",
+        "source": "Farside Investors / CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+      },
+      {
+        "headline": "韩国国会将22%加密税延期至2029年，这是第四次延期",
+        "what": "国民议会通过法案，将韩国22%的加密交易所得税实施推迟至2029年1月，理由是与经合组织新推出的加密资产报告框架（CARF）协调。该法律还引入了三年亏损结转条款，允许投资者用2029年后的亏损抵消未来收益。",
+        "coins": "general",
+        "timeUTC": "2026-12-02 approximately 09:00",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/policy/2026/12/02/south-korea-weighs-fourth-delay-on-its-crypto-gains-tax-pushing-it-to-2029"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "加州总检察长控告Kalshi非法运营体育博彩平台",
+          "what": "加州总检察长Bonta在萨克拉门托高等法院提起诉讼，指控预测市场运营商Kalshi规避州赌博法规并在消费者口袋里放了个'赌场'。该诉讼要求禁令、每次违规民事罚款2500美元和赔偿。这是针对预测市场运营商的首起州级诉讼。",
+          "coins": "general",
+          "timeUTC": "2026-12-02 approximately 15:00",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit"
+        },
+        {
+          "headline": "B2C2获得纽约BitLicense执照，为华尔街机构提供场外加密交易",
+          "what": "这家获得SBI支持的交易公司获得纽约金融服务部（NYDFS）批准，获得虚拟货币业务许可证，可以向纽约的对冲基金、资产管理公司和金融科技公司提供场外现货交易（直接点对点交易）。BitLicense持有者需要接受州审计、满足资本储备和网络安全要求。",
+          "coins": "general",
+          "timeUTC": "2026-12-02 approximately 09:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
+        },
+        {
+          "headline": "Alpaca获得FINRA批准托管和清算代币化股票",
+          "what": "这家经纪公司获得FINRA批准，可以在单一清算关系下为超过300家经纪商合作伙伴托管代币化股票及其基础股份。Alpaca托管资产超40亿美元，占代币化股票交易量的90%以上。这个里程碑式的批准使代币化股票与稳定币之间能够实现原子结算。",
+          "coins": "general",
+          "timeUTC": "2026-12-02 approximately 12:00",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "12月1日以太坊ETF资金流出大幅缓解至49.8万美元",
+          "what": "美国现货以太坊ETF在12月1日仅录得49.8710万美元的净赎回，较前一交易日的1.307亿美元流出下降99.6%。贝莱德的ETHA赎回1980万美元，而富达的FETH吸引了1930万美元净申购，表明在11月创纪录的15亿美元月度流出后，机构抛售压力有所缓解。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-01 23:59",
+          "source": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/66628"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Telegram推出Gram质押和AI助手，支持TON预测市场生态重组",
+          "what": "在12月2日迪拜Blockchain Life 2026大会上，Telegram创始人Pavel Durov和TON领导人宣布将Gram代币的流动质押（年化收益约16%，每18小时发放一次奖励）直接集成到Telegram钱包中。该平台还支持Telemarket（一个基于TON的去中心化预测市场），这是由新成立的Gram基金会主导的更广泛生态扩张的一部分。",
+          "coins": "GRAM",
+          "timeUTC": "2026-12-02 approximately 12:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "币安通过管理权限恢复2782万美元USD1稳定币，涉及10月黑客攻击",
+          "what": "World Liberty Financial利用管理权限在12月2日将2782万个被冻结的USD1代币（价值约2780万美元）从与10月币安黑客事件相关的钱包转回币安。这说明稳定币发行者可以通过冻结黑客持有的被盗币来恢复资金。在总计63亿美元被盗资金中，仍有约28.5亿美元待恢复。",
+          "coins": "USD1",
+          "timeUTC": "2026-12-01 21:24",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange"
+        },
+        {
+          "headline": "XRP Ledger延期推出借贷升级，安全检查发现软件问题",
+          "what": "瑞波和XRP Ledger验证者在12月1日和2日撤回对三项支撑区块链原生借贷基础设施的修正案的支持，因为正式验证发现了需要修复的问题。此举取消了计划于12月9日激活的单资产金库和12月11日推出的借贷协议。验证者支持票从12月1日的19票下降到12月2日的16票。",
+          "coins": "XRP",
+          "timeUTC": "2026-12-01 approximately 18:00",
+          "source": "Coincode",
+          "url": "https://coincodex.com/article/96334/xrp-lending-launch-delayed-after-final-review-uncovers-technical-issues/"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "美国股市因国债收益率上升而下跌；纳斯达克跌0.42%，科技股跌10-12%",
+          "what": "周三标普500指数下跌0.026%，纳斯达克综合指数下跌0.419%，因为美国10年期国债收益率突破5%。软件股跌幅最大：Salesforce（CRM）下跌12.26%，Gitlab（GTLB）下跌11.66%，MongoDB（MDB）下跌11.30%。芯片类股也承压，3倍反向半导体ETF（SOXS）上涨7.93%。黄金下跌0.56%，美元上涨0.167%。",
+          "coins": "general",
+          "timeUTC": "2026-12-02 20:00",
+          "source": "Twelve Data",
+          "url": "https://twelvedata.com/"
+        },
+        {
+          "headline": "亚洲股票和芯片股在主要交易所全线走弱",
+          "what": "韩国交易所（KRX）中SK海力士下跌1.16%，现代汽车下跌3.72%。香港交易所（HKEX）走低，其中AI公司智谱AI下跌8.98%，腾讯下跌1.55%。中国沪深交易所表现参差不齐：宇树科技上涨2.96%，中芯国际下跌2.05%。所有地区的芯片板块都反映出芯片行业在科技股大幅下跌中的疲软表现。",
+          "coins": "general",
+          "timeUTC": "2026-12-02 06:00",
+          "source": "Twelve Data",
+          "url": "https://twelvedata.com/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-02",
+    "summary": "比特币ETF资金流：12月2日净流为$0（Farside数据），但需考虑到截至12月1日连续10天的资金流出，累计41.8亿美元，贝莱德iShares比特币信托基金占流出的86%。以太坊ETF资金流：12月1日净流出49.8710万美元，较前一日的流出大幅减少99.6%，表明机构抛售压力有所缓解。",
+    "source": "Farside Investors, CoinDesk, TokenPost",
+    "url": "https://farside.co.uk/btc/"
+  },
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (December 3): Thu 03 Dec, 13:30 UTC",
+      "typicalReaction": "高影响力数据——预期美国股票和债券期货会出现剧烈波动，可能波及加密货币。初请失业金人数弱于预期可能缓解通胀担忧并利好风险资产；强于预期可能表明经济疲软并打压情绪。"
+    },
+    {
+      "event": "US ISM Services PMI (December 3): Thu 03 Dec, 15:00 UTC",
+      "typicalReaction": "高影响力数据——PMI读数直接影响美联储利率预期。服务业数据意外疲软可能导致国债收益率和股票波动加剧，并波及加密货币情绪。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化资金费率",
+      "definition": "永续合约中多头交易者和空头交易者之间每年支付的百分比费用或补贴。正费率对空头有利（多头支付）；负费率对多头有利（空头支付）。极高的正费率表明市场过度看多且多头信心高涨。"
+    },
+    {
+      "term": "BitLicense",
+      "definition": "纽约金融服务部（NYDFS）颁发的执照，允许公司在纽约州从事虚拟货币业务。执照持有人必须满足资本准备、网络安全和反洗钱要求。"
+    },
+    {
+      "term": "漏洞利用/智能合约漏洞",
+      "definition": "计算机代码中的漏洞（通常是区块链上的智能合约），攻击者利用这些漏洞来盗取资金或破坏系统。一旦被利用，攻击者就可以清空或操纵合约的余额。"
+    },
+    {
+      "term": "FINRA",
+      "definition": "金融业监管局，监管美国经纪公司及其员工。经纪商要提供代币化证券托管等新服务需要获得FINRA批准。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "见年化资金费率。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头头寸（看涨）的交易账户或合约与持有空头头寸（看跌）的交易账户或合约的比值。比值在1以上表示多头多于空头；低于1表示空头多于多头。极端比值表明市场过度买入或过度卖出。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "期货交易所使用的参考价格，用于计算永续合约的利润、亏损和强制平仓。通常计算为最近现货价格和期货价格的加权平均，以防止价格操纵。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "市场上上涨资产与下跌资产的百分比。广度低于40%被认为看空，表明市场普遍疲软；高于60%被认为看多。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "在永续期货中锁定的合约（或币）总数。未平仓头寸增加表明参与者增加；未平仓头寸减少表明交易者正在平仓。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "总未平仓头寸在日度或时期间的变化，以百分比或绝对数字表示。正变化表示交易者在增加头寸；负变化表示交易者在平仓。"
+    },
+    {
+      "term": "场外交易",
+      "definition": "两方（通常是大型机构）之间的直接点对点交易，在交易所公开订单簿外私下协商。场外交易通常用于大额交易以避免滑点。"
+    },
+    {
+      "term": "稳定币",
+      "definition": "一种加密货币，设计用来维持稳定价值，通常与美元（1:1）或其他资产挂钩。例如包括USDC、USDT和RLUSD。稳定币用于交易所上的转账和担保品。"
+    },
+    {
+      "term": "成交量买卖比",
+      "definition": "一段时期内成交的市价买单（以要价成交）与市价卖单（以出价成交）的比值。比值高于1表示买方更积极；低于1表示卖方更积极。极端比值接近1表示情绪中性或不确定。"
+    },
+    {
+      "term": "代币化股票",
+      "definition": "公司股份转换为区块链上的数字代币，允许部分所有权和24/7交易，超出传统股票交易所营业时间。代币化股票的托管和清算现在由Alpaca等受监管的经纪商处理。"
+    },
+    {
+      "term": "大额交易者多空比",
+      "definition": "交易所中最大账户或头寸的多空比。与整体多空比不同，这只筛选鲸鱼交易者。大额交易者中极端比值表明在某个方向上有强烈信心。"
+    },
+    {
+      "term": "白帽赏金",
+      "definition": "项目或公司向黑客或攻击者提供的付款，作为对其返还被盗资金或负责任地披露漏洞的奖励。Yuga Labs为ApeCoin黑客提供10%的赏金，以激励其返还被盗资金。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "a2541036369687f2"
+}
