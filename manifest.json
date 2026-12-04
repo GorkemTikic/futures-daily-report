@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-03T00:11:15.819Z",
-  "count": 169,
+  "generatedAt": "2026-12-04T00:12:44.879Z",
+  "count": 170,
   "counts": {
-    "total": 169,
-    "market": 82,
+    "total": 170,
+    "market": 83,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-02",
+  "latest": "2026-12-03",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-03",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -10.126036439198959,
+        "ETH": -1.963976551347092
+      },
+      "marketSummary": "On December 3, U.S. government warnings about cryptographic vulnerabilities sent crypto markets into panic—Bitcoin crashed 10.3% to two-year lows while blockchain networks rushed to announce quantum-resistant upgrades.",
+      "oneLine": "On December 3, U.S. government warnings about cryptographic vulnerabilities sent crypto markets into panic—Bitcoin crashed 10.3% to two-year lows while blockchain networks rushed to announce quantum-resistant upgrades.",
+      "newsCount": 11,
+      "topMover": {
+        "symbol": "STRKUSDT",
+        "chgPct": 37.083165930092406
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-03/summary_2026-12-03.html",
+        "pdf": "reports/2026-12-03/summary_2026-12-03.pdf",
+        "md": "reports/2026-12-03/summary_2026-12-03.md"
+      }
+    },
     {
       "date": "2026-12-02",
       "kind": "market",

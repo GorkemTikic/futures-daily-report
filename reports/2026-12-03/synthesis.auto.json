@@ -1,0 +1,186 @@
+{
+  "oneLine": "On December 3, U.S. government warnings about cryptographic vulnerabilities sent crypto markets into panic—Bitcoin crashed 10.3% to two-year lows while blockchain networks rushed to announce quantum-resistant upgrades.",
+  "caveman": "The U.S. government warned on Thursday that computers might soon be able to break the security codes protecting Bitcoin and Ethereum. This scared a lot of people, so they sold quickly—Bitcoin dropped 10% in one day, its worst day in four years. Some very old Bitcoin wallets (from the early days of Bitcoin) moved money for the first time in many years, which made people even more afraid. But here's the thing: smart crypto people said 'don't panic, we've been getting ready for this, and we have plans.' One blockchain company announced a new secure system and its coin (STRK) jumped up 37% because people thought it had an answer. By the end of the day, most experts said the real danger is months away and people probably shouldn't have panicked this much. It was a very scary, very busy day.",
+  "priceVolumeSummary": "All five major exchanges showed Bitcoin down 10.3%, Ethereum down 2.0%, with tight price agreement across venues. Binance led volume at $52.5 billion on BTC and $20.7 billion on ETH, with panic selling driving exceptionally heavy trading as positions unwound.",
+  "positioningSummary": "Despite the crash, long positions remained dominant: Binance BTC traders held a 3.3-to-1 long-to-short ratio, and the largest traders maintained 2.3-to-1 long exposure. However, the taker buy/sell ratio of 0.98 showed persistent selling pressure. Market breadth was deeply negative at 71.7% down—only 28.3% of coins traded higher. Funding rates stayed positive at 8.6–10.95% annualized across venues, meaning long traders were still paying shorts for the privilege of holding, even as the market fell sharply; this suggested traders viewed the crash as an overreaction rather than a fundamental regime shift.",
+  "stocksSummary": "Asian semiconductor stocks surged sharply amid quantum concerns: South Korea's SK Hynix led with +9.1%, Samsung gained +7.1%, and Hong Kong's MiniMax jumped 33%. The rally likely reflects expectations that quantum-security concerns will accelerate demand for cryptographic hardware and security-focused chips, though no formal announcements confirmed this thesis. Traditional commodity perps declined—WTI crude −3.1%, Brent crude −2.7%—while precious metals perps rose: gold +2.3%, silver +3.3%.",
+  "movers": [
+    {
+      "symbol": "STRK",
+      "explanation": "Starknet announced a quantum-resistant layer-1 called 'Vault' and hired security researcher Nikita Bier, targeting Q1 2027 mainnet launch. The market repriced STRK as a potential winner in quantum-safe infrastructure.",
+      "hasCause": true
+    },
+    {
+      "symbol": "AGTUSDT",
+      "explanation": "AGT rose 35% with no clear public cause tied to news or events.",
+      "hasCause": false
+    },
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "FIGHT fell 25% with no clear cause identified; weakness consistent with broader altcoin risk-off.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "NSA cryptography warning triggers Bitcoin crash to two-year low",
+        "what": "An NSA warning about potential quantum-computing threats to cryptographic systems sparked panic selling on Dec 3, with Bitcoin plunging 10.3% to $50,805 and altcoins falling broadly. The alert, which raised concerns about AI-driven advances in cryptography, sent the market to 'Extreme Fear' (index 13). However, cryptography experts and industry leaders later emphasized that no immediate threat exists to current systems, characterizing the selloff as an overreaction to precautionary guidance.",
+        "coins": "Bitcoin, all major altcoins",
+        "timeUTC": "2026-12-03 (early morning UTC)",
+        "source": "CoinDesk and multiple outlets",
+        "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+      },
+      {
+        "headline": "Starknet announces quantum-resistant layer-1 'Vault', STRK surges 37%",
+        "what": "Starknet announced plans for a quantum-resistant layer-1 chain and hired security researcher Nikita Bier, with a Q1 2027 mainnet target. The announcement positioned Starknet as a solution to quantum-cryptography concerns. STRK jumped 37% as traders repriced the token as a potential winner in the emerging quantum-safe narrative.",
+        "coins": "STRK, Starknet ecosystem",
+        "timeUTC": "2026-12-03 06:32 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+      },
+      {
+        "headline": "ApeCoin ApeChain exploit conjures 268M APE, triggering record lows",
+        "what": "An attacker exploited ApeChain's bridge to conjure 268 million APE tokens in a single transaction, doubling a 1 APE balance 28 times and bridging 138 million across chains before the network paused. The exploit sent APE to record lows as liquidity evaporated. The hack is unrelated to quantum concerns and represents a separate technical vulnerability in ApeChain's bridge mechanics.",
+        "coins": "ApeCoin (APE)",
+        "timeUTC": "2026-12-02/2026-12-03 UTC",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC proposes retail protections for prediction markets",
+          "what": "The U.S. derivatives regulator proposed new rules to protect retail investors in prediction markets, targeting influencer marketing and gambling-like trading practices. The proposal marks a regulatory shift toward direct involvement in retail crypto trading, with stricter marketing controls and risk disclosures.",
+          "coins": "Prediction markets generally",
+          "timeUTC": "2026-12-03 11:00 UTC",
+          "source": "CFTC official",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+        },
+        {
+          "headline": "SEC Chair signals broader tokenized securities rulemaking ahead",
+          "what": "SEC Chair Paul Atkins signaled that the agency is preparing broader rulemaking for tokenized securities in the coming months. The statement provides regulatory clarity that companies can issue securities as tokens rather than traditional paper.",
+          "coins": "Tokenized securities broadly",
+          "timeUTC": "2026-12-03",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+        },
+        {
+          "headline": "Upbit parent co-founder resigns over regulatory hurdles",
+          "what": "Dunamu co-founder Kim Hyung-nyon resigned, citing excessive regulation and delays in a planned company merger. The move reflects mounting regulatory pressure on South Korean crypto exchanges.",
+          "coins": "Korean crypto exchanges",
+          "timeUTC": "2026-12-03",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "JPMorgan: Bitcoin short covering has begun after extreme bearish positioning",
+          "what": "JPMorgan analysts noted that short covering and signs of easing ETF outflows could help Bitcoin and gold recover in the near term. The bank viewed the extreme bearish positioning as potentially self-correcting after the initial panic surge.",
+          "coins": "Bitcoin, Gold",
+          "timeUTC": "2026-12-03 10:19 UTC",
+          "source": "The Block citing JPMorgan",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Babylon Bitcoin staking collateral risks flagged by Aave risk adviser",
+          "what": "LlamaRisk's Aave risk adviser proposed a 20 BTC collateral cap for Babylon Bitcoin staking, citing risk concerns. The recommendation would limit Babylon's borrowing capacity to roughly one-third of 1% of its daily active stake, reflecting concerns about concentrated exposure to Bitcoin staking.",
+          "coins": "Babylon (BTRST), Bitcoin",
+          "timeUTC": "2026-12-03 09:33 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-collateral-cap"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "Nvidia CEO tells Senate chips may be smuggled to China despite export controls",
+          "what": "Nvidia CEO Jensen Huang defended his company's export compliance during Senate testimony and acknowledged concerns about chip smuggling into China. The testimony came amid broader U.S. efforts to restrict advanced chip exports and reflects ongoing tech competition with China.",
+          "coins": "AI hardware, semiconductor sector broadly",
+          "timeUTC": "2026-12-03 09:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Cryptography firms deny quantum breakthrough; RSA-2048 confirmed secure",
+          "what": "Disclosures from OpenAI and Anthropic about cryptographic research sparked panic on Dec 3, but sources briefed on the findings clarified that RSA-2048 and other widely-used encryption remain secure. Industry leaders and cryptographers emphasized no immediate threat exists to blockchain systems.",
+          "coins": "Bitcoin, Ethereum, all crypto (potential impact only)",
+          "timeUTC": "2026-12-03",
+          "source": "Decrypt and multiple cryptographers",
+          "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+        },
+        {
+          "headline": "Trump Media loan collateral at risk as Bitcoin plunges 10%",
+          "what": "Trump Media disclosed that Coinbase and Blockchain.com are the lenders behind its Bitcoin-backed financing deal. With Bitcoin down 10% on Dec 3, the loan's collateral has come under pressure, raising questions about potential margin call risks.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-03 02:47 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Non-Farm Employment Change (US Employment Situation December 2026) scheduled for Friday 04 Dec, 13:30 UTC",
+      "typicalReaction": "This data strongly moves crypto—expect high volatility in Bitcoin and altcoins as employment figures affect risk sentiment and Federal Reserve policy expectations."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Collateral",
+      "definition": "Assets pledged to a lender as security for a loan. If the asset's value falls, the borrower may face a margin call requiring additional funds or liquidation."
+    },
+    {
+      "term": "Exploit",
+      "definition": "A security vulnerability in code that an attacker uses to gain unauthorized access or steal funds."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long and short positions on perpetual futures, designed to keep the futures price near the spot price. Positive rates mean longs pay shorts; negative rates mean shorts pay longs."
+    },
+    {
+      "term": "Layer-1 (L1)",
+      "definition": "The base blockchain network where all transactions settle directly on the main chain. Bitcoin and Ethereum are layer-1 chains."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The proportion of traders holding long positions (betting price will rise) versus short positions (betting price will fall). A ratio above 1.0 means more longs; below 1.0 means more shorts."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of coins trading higher versus lower over a period. High breadth (most coins up) suggests broad strength; low breadth (most coins down) suggests broad weakness."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of outstanding long and short positions in perpetual futures contracts. Rising OI during a price move suggests new money entering; falling OI suggests positions closing."
+    },
+    {
+      "term": "Quantum-resistant",
+      "definition": "Cryptographic systems designed to resist attacks from quantum computers, which may eventually be powerful enough to break current encryption methods like RSA."
+    },
+    {
+      "term": "Short covering",
+      "definition": "When traders holding short positions (bets that price will fall) buy back the asset to close the position and lock in profits, often pushing the price higher."
+    },
+    {
+      "term": "Spot Bitcoin ETF",
+      "definition": "An exchange-traded fund that holds actual Bitcoin and allows investors to gain Bitcoin exposure through traditional brokerage accounts without directly owning or securing the asset."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of trading aggression: above 1.0 means more market buy orders (takers buying at the ask) than sell orders; below 1.0 means more sell orders (takers selling at the bid)."
+    },
+    {
+      "term": "Top-position ratio",
+      "definition": "The long-to-short ratio among the largest traders on an exchange. Tracks whether the biggest money is long or short at any moment."
+    }
+  ],
+  "_source": "cli"
+}

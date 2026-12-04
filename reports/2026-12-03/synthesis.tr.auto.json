@@ -1,0 +1,187 @@
+{
+  "oneLine": "3 Aralık'ta ABD hükümetinin kriptografik güvenlik açıkları hakkındaki uyarıları kripto pazarlarını panikle sardı—Bitcoin %10,3 düşerek iki yıl düşüğüne inerse, blockchain ağları acilen kuantum dirençli güncellemeler açıklamaya başladı.",
+  "caveman": "ABD hükümetinin çarşamba günü bilgisayarların Bitcoin ve Ethereum'u koruyan güvenlik kodlarını kırabileceklerini söylemesi herkesi korkuttu. Çok kişi hızlıca satış yaptı—Bitcoin tek gün içinde %10 düştü, dört yılın en kötü günü. Uzun zaman öncesinden kalan çok eski Bitcoin cüzdanları (Bitcoin'in ilk günlerinden) ilk kez paraları hareket ettirdi, bu da insanları daha da çok korkuttu. Ama iş şu: kripto uzmanları 'panik yapmayın, buna karşı hazırlandık' dedi. Bir blockchain şirketi yeni güvenli sistem açıkladı ve onun altcoin'i (STRK) %37 yükseldi çünkü insanlar çözüm bulmuş olabilir diye düşündü. Günün sonunda çoğu uzman 'asıl tehlike aylar sonra gelebilir, bu kadar panik yapmamız gerekmezdi' dedi. Çok korkutucu, çok hareketli bir gündü.",
+  "priceVolumeSummary": "Beş büyük borsada da Bitcoin %10,3 düşüş, Ethereum %2,0 düşüş, fiyatlar borsalar arasında sıkı uyumlu. Binance işlem hacminde öncü konumdaydı: BTC'de 52,5 milyar dolar, ETH'de 20,7 milyar dolar, panik satışı ve pozisyon kapatmaları çok ağır işlem hacmi yarattı.",
+  "positioningSummary": "Çöküşe rağmen, uzun pozisyonlar hakim kaldı: Binance BTC tüccarları 3,3'e 1 oranında long/short pozisyonu tutuyordu, en büyük tüccarlar 2,3'e 1 long maruziyeti korudu. Ancak taker alım/satım oranı 0,98'le devam eden satış baskısını gösterdi. Pazar genişliği %71,7 negatifti—sadece %28,3 altcoin yükseldi. Finansman oranları tüm borsalarda yıllık %8,6–10,95 pozitif kaldı, yani long tüccarlar kısa pozisyon tutanları pazarın keskin düşmesine rağmen ödemeye devam ediyordu; bu tüccarların çöküşü aşırı bir tepki olarak gördüğünü, temel rejim değişimi olarak değil, gösterdi.",
+  "stocksSummary": "Asya yarıiletken hisseleri kuantum endişeleri nedeniyle keskin yükseldi: Güney Kore'nin SK Hynix %9,1 öncü, Samsung %7,1 kazandı, Hong Kong'un MiniMax %33 sıçradı. Ralli muhtemelen kuantum güvenliği endişelerinin kriptografik donanım ve güvenlik odaklı çip talebini hızlandıracağı beklentisini yansıtıyor, ancak bu tezi resmi açıklamalar doğrulamadı. Geleneksel emtia perpetuelleri düştü—WTI ham petrol −%3,1, Brent ham petrol −%2,7—değerli metaller perpetuelleri yükseldi: altın +%2,3, gümüş +%3,3.",
+  "movers": [
+    {
+      "symbol": "STRK",
+      "explanation": "Starknet, 'Vault' adlı kuantum dirençli layer-1 açıkladı ve güvenlik araştırmacısı Nikita Bier'i işe aldı, 2027 Q1 mainnet lansmanını hedefledi. Pazar STRK'yi kuantum-güvenli altyapının potansiyel kazananı olarak yeniden fiyatlandırdı.",
+      "hasCause": true
+    },
+    {
+      "symbol": "AGTUSDT",
+      "explanation": "AGT %35 yükseldi, ancak haberlere veya olaylara bağlı açık bir neden yok.",
+      "hasCause": false
+    },
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "FIGHT %25 düştü, belirlenmiş açık bir neden yok; zayıflık geniş altcoin risk-off'la tutarlı.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "NSA kriptografi uyarısı Bitcoin'i iki yıl düşüğüne çekti",
+        "what": "NSA'nın kuantum bilgisayarının kriptografik sistemleri tehdit edebilmesi konusundaki uyarısı 3 Aralık'ta panik satışını tetikledi; Bitcoin %10,3 oranında 50.805 dolara düştü, altcoinler geniş tabanlı düştü. İş bu uyarı yapay zeka tarafından yönlendirilen kriptografi ilerlemesi konusundaki endişeler yarattı ve pazar 'Aşırı Korku'ya (endeks 13) düştü. Ancak kriptografi uzmanları ve sektör liderleri daha sonra mevcut sistemler için acil bir tehlike olmadığını, satışı ihtiyati rehberliğe karşı aşırı bir tepki olarak nitelendirdiler.",
+        "coins": "Bitcoin, tüm büyük altcoinler",
+        "timeUTC": "2026-12-03 (erken sabah UTC)",
+        "source": "CoinDesk and multiple outlets",
+        "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+      },
+      {
+        "headline": "Starknet kuantum dirençli layer-1 'Vault'unu açıkladı, STRK %37 yükseldi",
+        "what": "Starknet kuantum dirençli layer-1 zinciri için plan açıkladı ve güvenlik araştırmacısı Nikita Bier'i işe aldı, 2027 Q1 mainnet hedefiyle. Açıklama Starknet'i kuantum-kriptografi endişelerine çözüm olarak konumlandırdı. STRK %37 yükseldi çünkü tüccarlar token'ı yükselen kuantum-güvenli anlatısında potansiyel kazanan olarak yeniden fiyatlandırdı.",
+        "coins": "STRK, Starknet ekosistemi",
+        "timeUTC": "2026-12-03 06:32 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+      },
+      {
+        "headline": "ApeCoin ApeChain exploitinde 268 milyon APE yaratıldı, rekor düşüşler tetiklendi",
+        "what": "Saldırgan ApeChain'in köprüsünü istismar ederek tek bir işlemde 268 milyon APE token yaratıldı; 1 APE bakiyesi 28 kez ikiye katlandı ve 138 milyon zincirler arasında köprü atıldı, ağ durdu. Exploit APE'yi yoğun satış nedeniyle rekor düşüklere düşürdü. Hack kuantum endişeleriyle ilgisiz, ApeChain'in köprü mekanizmasındaki ayrı bir teknik açığı temsil ediyor.",
+        "coins": "ApeCoin (APE)",
+        "timeUTC": "2026-12-02/2026-12-03 UTC",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC tahmin pazar ürünleri için perakende koruma önerdi",
+          "what": "ABD türev düzenleyicisi tahmin pazar ürünlerinde perakende yatırımcıları korumak için yeni kurallar önerdi, influencer pazarlaması ve kumara benzer ticaret uygulamalarını hedef aldı. Önerge perakende kripto ticaretine doğrudan katılım konusunda düzenleyici kaymayı işaret ediyor; daha sıkı pazarlama denetimleri ve risk açıklamalarıyla.",
+          "coins": "Tahmin pazar ürünleri genel",
+          "timeUTC": "2026-12-03 11:00 UTC",
+          "source": "CFTC official",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+        },
+        {
+          "headline": "SEC Başkanı tokenleştirilmiş menkul kıymet kurallaştırması işareti verdi",
+          "what": "SEC Başkanı Paul Atkins ajansın ilerleyen aylar içinde tokenleştirilmiş menkul kıymetler için daha geniş kurallaştırmaya hazırlandığını işaret etti. Açıklama şirketlerin menkul kıymetleri geleneksel kağıt yerine token olarak verebileceklerini açıklıyor.",
+          "coins": "Tokenleştirilmiş menkul kıymetler genel",
+          "timeUTC": "2026-12-03",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+        },
+        {
+          "headline": "Upbit ana şirketi kurucu düzenleyici zorluk nedeniyle istifa etti",
+          "what": "Dunamu kurucu ortağı Kim Hyung-nyon aşırı düzenleme ve planlanan şirket birleşmesindeki gecikmeler nedeniyle istifa etti. Hamle Güney Kore kripto borsalarında artan düzenleyici baskıyı yansıtıyor.",
+          "coins": "Kore kripto borsaları",
+          "timeUTC": "2026-12-03",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "JPMorgan: Aşırı bearish pozisyonlama sonrası short kapaması başladı",
+          "what": "JPMorgan analistleri short kapaması ve ETF çıkışlarının rahatlama belirtilerinin Bitcoin ve altın toparlanmasına yardımcı olabileceğine dikkat çekti. Banka aşırı bearish pozisyonlamayı ilk panik dalgasından sonra kendini düzeltebilecek olarak görüyordu.",
+          "coins": "Bitcoin, Altın",
+          "timeUTC": "2026-12-03 10:19 UTC",
+          "source": "The Block citing JPMorgan",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Babylon Bitcoin staking teminatı riskleri Aave risk danışmanı tarafından işaretlendi",
+          "what": "LlamaRisk'in Aave risk danışmanı Babylon Bitcoin staking için 20 BTC teminat üst sınırı önerdi, risk endişelerini belirtti. Tavsiye Babylon'un borçlanma kapasitesini günlük aktif stake'inin kabaca %1'inin üçte biri ile sınırlandıracaktı, Bitcoin staking'e yoğun maruziyetle ilgili endişeleri yansıtıyor.",
+          "coins": "Babylon (BTRST), Bitcoin",
+          "timeUTC": "2026-12-03 09:33 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-collateral-cap"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "Nvidia CEO'su Senato'ya çiplerin İhracat kontrolleri rağmen Çin'e sızabileceğini söyledi",
+          "what": "Nvidia CEO'su Jensen Huang Senato tanıklığında şirketinin ihracat uyumluluğunu savundu ve Çin'e yöneltilen çip kaçakçılığı konusundaki endişeleri kabul etti. Tanıklık geniş tabanlı ABD gelişmiş çip ihracatını kısıtlama çabalarının ortasında olup, Çin ile devam eden teknoloji rekabetini yansıtıyor.",
+          "coins": "Yapay zeka donanımı, yarıiletken sektörü geniş",
+          "timeUTC": "2026-12-03 09:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Kriptografi firmaları kuantum atılımını yalanladı; RSA-2048 güvenli doğrulandı",
+          "what": "OpenAI ve Anthropic'in kriptografik araştırma hakkında açıklamaları 3 Aralık'ta panik yarattı, ancak bulgular hakkında bilgilendirilen kaynaklar RSA-2048 ve diğer yaygın kullanılan şifrelemenin güvenli kaldığını açıkladı. Sektör liderleri ve kriptograflar blockchain sistemlerine acil bir tehlike olmadığını vurguladılar.",
+          "coins": "Bitcoin, Ethereum, tüm kripto (sadece potansiyel etki)",
+          "timeUTC": "2026-12-03",
+          "source": "Decrypt and multiple cryptographers",
+          "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+        },
+        {
+          "headline": "Trump Media kredi teminatı Bitcoin %10 düşüşle risk altında",
+          "what": "Trump Media kredi verenlerin Coinbase ve Blockchain.com olduğunu açıkladı. Bitcoin 3 Aralık'ta %10 düştüğü için, kredinin teminatı baskı altına geldi, marjin çağrısı riskleri hakkında sorular ortaya çıktı.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-03 02:47 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Non-Farm Employment Change (US Employment Situation December 2026) scheduled for Friday 04 Dec, 13:30 UTC",
+      "typicalReaction": "Bu veriler kripto piyasasını çok etkiler—istihdam rakamları risk duyarlılığını ve Federal Rezerv politikası beklentilerini etkilediği için Bitcoin ve altcoinlerde yüksek oynaklık bekleyin."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Teminat",
+      "definition": "Bir kredi için borç verene güvenlik olarak rehin verilen varlıklar. Varlığın değeri düşerse, borçlu ek fonlar veya tasfiye gerektiren margin çağrısıyla karşılaşabilir."
+    },
+    {
+      "term": "Exploit",
+      "definition": "Koddaki güvenlik açığı; saldırgan bunu yetkisiz erişim veya fon çalma için kullanır."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Perpetual futures üzerinde long ve short pozisyon tutan tüccarlar arasında piyasanın işlem fiyatını spot fiyatına yakın tutması için tasarlanmış periyodik ödeme. Pozitif oranlar long'ların short'lara ödeme yaptığını; negatif oranlar short'ların long'lara ödeme yaptığını gösterir."
+    },
+    {
+      "term": "Layer-1 (L1)",
+      "definition": "Tüm işlemlerin doğrudan ana zincirde gerçekleştiği temel blockchain ağı. Bitcoin ve Ethereum layer-1 zinciridir."
+    },
+    {
+      "term": "Long/short oranı",
+      "definition": "Fiyatın yükseleceğine bahis yapan long pozisyonları tutan tüccarlar ile fiyatın düşeceğine bahis yapan short pozisyonları tutanlar arasındaki oran. 1,0'dan büyük oran daha fazla long; 1,0'dan küçük oran daha fazla short anlamına gelir."
+    },
+    {
+      "term": "Pazar genişliği",
+      "definition": "Bir dönem içinde yükselen ve düşen altcoinlerin yüzdesi. Yüksek genişlik (çoğu altcoin yükseli) geniş tabanlı gücü; düşük genişlik (çoğu altcoin düşeli) geniş tabanlı zayıflığı gösterir."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Perpetual futures sözleşmelerinde mevcut olan long ve short pozisyonlarının toplam değeri. Fiyat hareketiyle birlikte açık pozisyonun artması yeni para girmesi; düşmesi pozisyon kapatılması gösterir."
+    },
+    {
+      "term": "Kuantum dirençli",
+      "definition": "Kuantum bilgisayarları tarafından atacaktan korunmak için tasarlanmış kriptografik sistemler; kuantum bilgisayarlar sonunda RSA gibi mevcut şifreleme yöntemlerini kıracak kadar güçlü olabilir."
+    },
+    {
+      "term": "Short kapatma",
+      "definition": "Fiyatın düşeceğine bahis yapan short pozisyonları tutan tüccarlar varlığı geri satın alarak pozisyonu kapatır ve kâr kilitler; genellikle fiyatı daha yukarı iter."
+    },
+    {
+      "term": "Spot Bitcoin ETF",
+      "definition": "Gerçek Bitcoin tutan ve yatırımcılara varlığa doğrudan sahip olmadan veya güvenliğini sağlamadan geleneksel aracı kurum hesapları üzerinden Bitcoin maruziyeti kazandıran borsa yatırım fonu."
+    },
+    {
+      "term": "Taker alım/satım oranı",
+      "definition": "Ticaret agresivitesi ölçüsü: 1,0'dan büyük piyasa alım emirleri (taker'lar fiyat sorusuyla alıyor) daha fazla; 1,0'dan küçük satış emirleri (taker'lar fiyat teklifinden satıyor) daha fazla anlamına gelir."
+    },
+    {
+      "term": "Top pozisyon oranı",
+      "definition": "Bir borsada en büyük tüccarlar arasında long/short oranı. En büyük paranın herhangi bir anda long mu short mu olduğunu gösterir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "4e41d6f830e2e8a5"
+}

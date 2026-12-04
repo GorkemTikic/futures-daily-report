@@ -1,0 +1,187 @@
+{
+  "oneLine": "12月3日，美国政府关于密码学漏洞的警告引发加密市场恐慌——比特币下跌10.3%，跌至两年低点，同时区块链网络竞相宣布量子防护升级。",
+  "caveman": "12月3日（星期四），美国政府警告说，电脑可能很快就能破解保护比特币和以太坊的安全密码。这吓坏了很多人，他们急着卖出——比特币一天下跌10%，这是四年来最糟糕的一天。一些非常老的比特币钱包（来自比特币早期）许多年来首次转移资金，这让人们更加害怕。但这里有个重点：懂行的加密货币人说\"不用慌张，我们一直在为这做准备，我们有计划\"。一个区块链公司宣布了新的安全系统，它的币（STRK）暴涨37%，因为人们认为它有解决方案。到了一天结束时，大多数专家表示真正的危险还要几个月后才会出现，人们不应该这么恐慌。这是非常可怕、非常忙碌的一天。",
+  "priceVolumeSummary": "五家主要交易所都显示比特币下跌10.3%，以太坊下跌2.0%，不同平台的价格走势紧密一致。币安成交量领先，BTC成交额$52.5 billion，ETH成交额$20.7 billion，恐慌性抛售导致交易异常活跃，仓位纷纷平仓。",
+  "positioningSummary": "尽管行情下跌，多头仓位仍占主导：币安BTC交易者维持3.3-to-1的多空比，大户维持2.3-to-1的多头敞口。然而，吃单买卖比为0.98显示持续的抛售压力。市场广度极度负面，71.7%下跌——只有28.3%的币种上涨。资金费率在交易所间保持正值8.6–10.95%年化，意味着即使市场大幅下跌，做多交易者仍在向做空者支付持仓费用；这表明交易者认为这次下跌是过度反应，而不是根本面发生变化。",
+  "stocksSummary": "亚洲半导体股因量子担忧而大幅上涨：韩国SK Hynix领跑，涨9.1%，Samsung涨7.1%，香港MiniMax涨33%。这波涨势可能反映市场预期量子安全担忧将加快对密码学硬件和安全芯片的需求，尽管没有正式公告证实这一论点。传统商品期货下跌——WTI crude −3.1%，Brent crude −2.7%——而贵金属期货上升：gold +2.3%，silver +3.3%。",
+  "movers": [
+    {
+      "symbol": "STRK",
+      "explanation": "Starknet宣布了名为'Vault'的量子防护第一层链，并聘请了安全研究员Nikita Bier，目标2027年第一季度上线主网。市场重新评估STRK为量子安全基础设施的潜在赢家。",
+      "hasCause": true
+    },
+    {
+      "symbol": "AGTUSDT",
+      "explanation": "AGT上涨35%，没有明确的新闻或事件原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "FIGHTUSDT",
+      "explanation": "FIGHT下跌25%，没有确定的原因；下跌与更广泛的山寨币风险厌恶一致。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "NSA密码学警告引发比特币跌至两年低点",
+        "what": "12月3日，NSA关于量子计算威胁密码学系统的警告引发恐慌性抛售，比特币暴跌10.3%至$50,805，山寨币广泛下跌。这份警告提出了对AI驱动的密码学进展的担忧，使市场进入'极度恐惧'（指数13）。但密码学专家和行业领袖后来强调，当前系统不存在直接威胁，将这次抛售视为对预防性指导的过度反应。",
+        "coins": "Bitcoin, all major altcoins",
+        "timeUTC": "2026-12-03 (early morning UTC)",
+        "source": "CoinDesk and multiple outlets",
+        "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+      },
+      {
+        "headline": "Starknet宣布量子防护第一层链'Vault'，STRK飙升37%",
+        "what": "Starknet宣布计划推出量子防护第一层链，并聘请安全研究员Nikita Bier，目标2027年第一季度上线主网。该公告将Starknet定位为应对量子密码学担忧的解决方案。交易者将STRK重新评估为量子安全新叙事中的潜在赢家，STRK因此飙升37%。",
+        "coins": "STRK, Starknet ecosystem",
+        "timeUTC": "2026-12-03 06:32 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+      },
+      {
+        "headline": "ApeCoin ApeChain漏洞凭空造币2.68亿APE，创历史低点",
+        "what": "攻击者利用ApeChain跨链桥的漏洞在一笔交易中凭空造币268 million APE，将1 APE余额翻倍28次，并在网络暂停前将138 million枚跨链转移。这次漏洞导致APE跌至历史新低，流动性蒸发。这次黑客事件与量子担忧无关，代表ApeChain跨链桥机制的独立技术漏洞。",
+        "coins": "ApeCoin (APE)",
+        "timeUTC": "2026-12-02/2026-12-03 UTC",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC提议对预测市场零售投资者的保护措施",
+          "what": "美国衍生品监管机构提议新规则保护零售投资者的预测市场交易，重点是限制网红营销和类赌博交易行为。该提案标志着监管部门直接介入零售加密交易的转变，更严格的营销管制和风险披露要求。",
+          "coins": "Prediction markets generally",
+          "timeUTC": "2026-12-03 11:00 UTC",
+          "source": "CFTC official",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+        },
+        {
+          "headline": "SEC主席暗示即将出台代币化证券更广泛的制规",
+          "what": "SEC主席Paul Atkins暗示该机构在未来几个月将准备代币化证券的更广泛制规。这份声明为企业发行代币化证券（而非传统纸质证券）提供了监管确定性。",
+          "coins": "Tokenized securities broadly",
+          "timeUTC": "2026-12-03",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+        },
+        {
+          "headline": "Upbit母公司联合创始人因监管阻碍辞职",
+          "what": "Dunamu联合创始人Kim Hyung-nyon辞职，理由是过度监管和计划公司合并的延迟。此举反映了韩国加密交易所面临的越来越大的监管压力。",
+          "coins": "Korean crypto exchanges",
+          "timeUTC": "2026-12-03",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "摩根大通：极度看空仓位后空头回补已开启",
+          "what": "摩根大通分析师指出，空头回补和ETF流出缓解迹象可能有助于比特币和黄金在短期内反弹。该行认为极度看空仓位可能在初始恐慌后自我修正。",
+          "coins": "Bitcoin, Gold",
+          "timeUTC": "2026-12-03 10:19 UTC",
+          "source": "The Block citing JPMorgan",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Aave风险顾问警告Babylon比特币质押抵押品风险",
+          "what": "LlamaRisk的Aave风险顾问提议为Babylon比特币质押设置20 BTC抵押品上限，理由是风险担忧。这项建议将限制Babylon的借款能力约为其日活跃质押金额的1/3以下，反映了对比特币质押集中风险的担忧。",
+          "coins": "Babylon (BTRST), Bitcoin",
+          "timeUTC": "2026-12-03 09:33 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-collateral-cap"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "英伟达CEO告诉参议院芯片可能被走私到中国",
+          "what": "英伟达CEO黄仁勋在参议院证词中为公司的出口合规性进行了辩护，并承认了对芯片走私到中国的担忧。这份证词是在美国更广泛限制先进芯片出口的努力中进行的，反映了美国与中国的持续科技竞争。",
+          "coins": "AI hardware, semiconductor sector broadly",
+          "timeUTC": "2026-12-03 09:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "密码学公司否认量子突破；RSA-2048确认安全",
+          "what": "OpenAI和Anthropic关于密码学研究的披露在12月3日引发恐慌，但知情人士澄清RSA-2048和其他广泛使用的加密仍然安全。行业领袖和密码学家强调当前区块链系统不存在直接威胁。",
+          "coins": "Bitcoin, Ethereum, all crypto (potential impact only)",
+          "timeUTC": "2026-12-03",
+          "source": "Decrypt and multiple cryptographers",
+          "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+        },
+        {
+          "headline": "比特币暴跌10%，Trump Media贷款抵押品面临风险",
+          "what": "Trump Media披露Coinbase和Blockchain.com是其比特币担保融资交易的贷方。比特币在12月3日下跌10%，贷款抵押品面临压力，引发了对潜在追加保证金风险的疑问。",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-03 02:47 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Non-Farm Employment Change (US Employment Situation December 2026) scheduled for Friday 04 Dec, 13:30 UTC",
+      "typicalReaction": "此数据对加密货币影响很大——预计比特币和山寨币将出现高波动性，因为就业数据影响风险情绪和美联储政策预期。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "抵押品",
+      "definition": "借款人向贷方承诺的资产，作为贷款的担保。如果资产价值下跌，借款人可能面临追加保证金或被迫清算的风险。"
+    },
+    {
+      "term": "漏洞利用",
+      "definition": "代码中的安全漏洞，攻击者利用它获得未授权访问或窃取资金。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续期货中持有多头和空头仓位的交易者之间的定期支付，设计目的是保持期货价格接近现货价格。正费率意味着多头向空头支付；负费率意味着空头向多头支付。"
+    },
+    {
+      "term": "第一层（L1）",
+      "definition": "基础区块链网络，所有交易直接在主链上结算。比特币和以太坊是第一层链。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头仓位（看涨价格上升）的交易者与持有空头仓位（看涨价格下跌）的交易者的比例。比率高于1.0意味着多头更多；低于1.0意味着空头更多。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "一段时间内上涨的币种占比与下跌的币种占比。高广度（大部分币种上涨）提示广泛强势；低广度（大部分币种下跌）提示广泛弱势。"
+    },
+    {
+      "term": "未平仓合约总额",
+      "definition": "永续期货合约中未平仓多头和空头仓位的总价值。价格上升期间未平仓总额上升表示新资金进场；下降表示仓位平仓。"
+    },
+    {
+      "term": "量子防护",
+      "definition": "为抵抗量子计算机的攻击而设计的密码学系统。量子计算机最终可能强大到足以破解RSA等现有加密方法。"
+    },
+    {
+      "term": "空头回补",
+      "definition": "持有空头仓位（看跌价格下跌）的交易者回购资产以平仓的行为，通常会推高价格并锁定利润。"
+    },
+    {
+      "term": "现货比特币ETF",
+      "definition": "持有实际比特币的交易所交易基金，让投资者通过传统经纪账户获得比特币敞口，无需直接持有或保管资产。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "交易攻击性的衡量指标：高于1.0意味着市场买单（吃单者以卖价买入）多于卖单；低于1.0意味着卖单（吃单者以买价卖出）更多。"
+    },
+    {
+      "term": "头寸比",
+      "definition": "交易所最大交易者之间的多空比。跟踪最大资金在任何时刻是做多还是做空。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "4e41d6f830e2e8a5"
+}
