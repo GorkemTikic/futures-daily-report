@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "kind": "market",
+  "dateLong": "Friday, 4 December 2026",
+  "coversUTC": "2026-12-04 00:00–23:59 UTC",
+  "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
+  "newsCount": 0,
+  "macro": {
+    "BTC": -14.287364090564006,
+    "ETH": -12.39171654831394
+  },
+  "topMover": {
+    "symbol": "EVAAUSDT",
+    "chgPct": -96.85971460525784
+  },
+  "venues": [
+    "Binance",
+    "Bybit",
+    "OKX",
+    "Bitget",
+    "Gate"
+  ],
+  "generatedAtUTC": "05 Dec 00:00 UTC",
+  "languages": [
+    "en",
+    "tr",
+    "zh"
+  ],
+  "status": "degraded",
+  "degradedReasons": [
+    "narrative fell back to data-only"
+  ]
+}
