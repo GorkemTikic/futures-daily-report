@@ -1,148 +1,172 @@
 {
-  "oneLine": "Bitcoin and altcoins crashed over 13% on quantum security fears and weak jobs data, with capitulation-level exchange inflows surging to 4-year highs.",
-  "caveman": "Bitcoin is digital money that millions of people trade. Today was very scary — Bitcoin fell from $52,000 to $45,000 (down 14%), and Ethereum fell 12%. Two things caused the panic: first, some scientists warned that new 'quantum computers' might eventually break Bitcoin's security codes (though this won't happen for many years), and second, the US government said fewer jobs were created than people expected, making everyone worried. When people get that scared, they all try to sell at once, which makes prices fall even more. People lost about $4 billion today, hitting prices not seen since early 2024. It was a very worrying day.",
-  "priceVolumeSummary": "Bitcoin fell to $45,466 and Ethereum to $1,413.94 across all major venues with consistent pricing. Binance led volume with $41.6 billion in Bitcoin trading and $15.9 billion in Ethereum trading, dominating the market.",
-  "positioningSummary": "Bitcoin funding held steady at 1.43% annualized and Ethereum at 8.45%, both bullish but tepid. Despite this, top traders remained heavily long (Bitcoin 2.13 to 1, Ethereum 2.09 to 1), yet taker buy/sell ratios fell below 1 (Bitcoin 0.92, Ethereum 0.96), showing aggressive selling overwhelmed buying. Exchange inflows surged to their highest since FTX's collapse — a sign of capitulation as investors dumped coins. Only 7% of altcoins gained while 93% fell, marking extreme panic across the market.",
-  "stocksSummary": "Asian semiconductor stocks led declines: South Korea's SK Hynix fell 11.1% and Samsung fell 9.0%. The US S&P 500 fell 1.5% and Nasdaq 2.4%, with semiconductor ETFs hit hard (long semiconductor ETF fell 23.5%, inverse ETF surged 25%). Gold rose 0.16% and the US dollar fell 0.1% as investors rotated to safety.",
+  "oneLine": "Bitcoin and altcoins tumbled 14% on quantum-computing security fears, with Bitcoin falling below $50,000 for the first time since February 2024 amid panic selling and over $1 billion in liquidations.",
+  "caveman": "Bitcoin fell sharply on Friday—dropping 14%—because people got scared about quantum computers. Quantum computers are a type of super-powerful computer that might be able to break the special math that keeps Bitcoin safe. The fear started when rumors spread about artificial intelligence getting much smarter very quickly, which made people worry that quantum computers were coming sooner. Everyone started panic-selling at once, trying to get their money out before prices fell further. Bitcoin crashed below $50,000 for the first time since early 2024, losing more than half its peak value. Many people who had borrowed money to bet on Bitcoin got wiped out—about $1 billion in losses from forced selling. This was a very scary day for crypto, not a calm one.",
+  "priceVolumeSummary": "Bitcoin fell 13.9% to $45,474 and Ethereum dropped 12.4% to $1,414, with venues agreeing closely on prices. Binance led volume with $41.6 billion in BTC trading and $16 billion in ETH, with consistent selling pressure across all five major exchanges.",
+  "positioningSummary": "Open interest fell 15.3% on Binance as traders exited long positions in a capitulation event. Long-to-short positioning remained bullish at 4.21:1, but taker volume (0.92 buy-to-sell ratio) tilted sharply toward selling aggression. Top traders (top position ratio of 2.13) were also net long but overwhelmed by selling pressure. Funding rates diverged across venues—Bybit and OKX turned negative (-6.1% and -3.7% annualized)—signaling rapid deleveraging. Market breadth collapsed with only 6.5% of Binance perps rising (93.5% down), marking one of the worst days in market history.",
+  "stocksSummary": "Asian semiconductors tumbled on quantum and AI computing fears. South Korea's KRX saw SK Hynix drop 13.1% and Samsung fall 10.6%, dragging the KOSPI down 9.1%. Hong Kong's semiconductor proxy (CSOP SK Hynix 2x leveraged) plunged 24%, and China's Unitree Robotics fell 4.3%. US equities weakened with the S&P 500 down 1.5% and Nasdaq off 2.4%, while semiconductor stocks collapsed—the 3x leveraged tech ETF (SOXL) fell 24.8% while its inverse (SOXS) surged 27.2%. Gold rose 1.3% and silver 0.7% as investors sought safety.",
   "movers": [
     {
       "symbol": "EVAAUSDT",
-      "explanation": "Collapsed 96.85% with no clear public cause amid market-wide panic",
+      "explanation": "No clear public cause; fell as part of broad market capitulation.",
       "hasCause": false
     },
     {
       "symbol": "AKEUSDT",
-      "explanation": "Plunged 44.93% with no identifiable news driver",
+      "explanation": "No clear public cause; declined with broader altcoin weakness amid quantum fears.",
       "hasCause": false
     },
     {
       "symbol": "RIVERUSDT",
-      "explanation": "Dropped 37.28% with no specific catalyst identified",
+      "explanation": "No clear public cause; part of market-wide capitulation selling.",
       "hasCause": false
     }
   ],
   "news": {
     "topThree": [
       {
-        "headline": "Bitcoin breaks below $50K for first time since 2024; quantum fears and weak jobs trigger $4B capitulation",
-        "what": "Bitcoin crashed from $52K to below $49K — its lowest level since February 2024 — as quantum computing security warnings and weak US jobs data triggered panic selling. Over $1 billion in leveraged positions liquidated in hours. Exchange inflows surged to their highest level since FTX's collapse, with investors moving coins to exchanges to sell. Fear & Greed Index fell to 6 (Extreme Fear).",
-        "coins": "Bitcoin, altcoins",
-        "timeUTC": "Throughout December 4; low reached ~14:34 UTC",
-        "source": "CryptoSlate, The Block, Decrypt",
-        "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/"
-      },
-      {
-        "headline": "Quantum computing security concerns spark developer response; Bitcoin devs target January proposals",
-        "what": "Warnings about quantum computing's potential threat to Bitcoin's cryptography triggered panic despite experts saying no immediate risk exists. Bitcoin developers pledged to have post-quantum signature proposals ready by end of January. Standard Chartered halved Bitcoin price forecasts through 2030 citing quantum and AI risks. F2Pool cofounder publicly backed quantum-resistant Bitcoin upgrades.",
+        "headline": "Bitcoin falls below $49,000 for the first time since February 2024 as liquidations top $1 billion",
+        "what": "Bitcoin fell below $49,000 to $48,900 as quantum-computing fears and macro weakness triggered panic selling and over $1 billion in liquidations. Investors recorded $4 billion in cumulative losses as the market underwent what analytics firms called the largest capitulation day ever.",
         "coins": "Bitcoin",
-        "timeUTC": "Throughout day; developer announcement 16:28 UTC",
-        "source": "The Block, CryptoSlate, Decrypt, Bitcoin developers",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
+        "timeUTC": "11:16",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
       },
       {
-        "headline": "CFTC approves prediction-market rule; Fidelity files for NEAR and Hyperliquid ETFs",
-        "what": "The CFTC finalized its public-interest test framework for event contracts, greenlighting sports bets while restricting assassination, terrorism, and in-game prop contracts. Simultaneously, Fidelity filed with the SEC for two new cryptocurrency ETFs tracking NEAR and Hyperliquid tokens, signaling institutional appetite despite market turmoil.",
-        "coins": "NEAR, Hyperliquid, prediction markets",
-        "timeUTC": "CFTC rule 15:13 UTC; Fidelity filing 21:46 UTC",
-        "source": "CFTC, The Block",
-        "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26"
+        "headline": "Standard Chartered halves long-term Bitcoin price targets through 2030 on AI and quantum risks",
+        "what": "Standard Chartered cut its Bitcoin price forecasts for 2027–2030 by half, citing advances in artificial intelligence and quantum computing as key risks. The bank now projects Bitcoin at $60,000 by year-end 2026, down from prior forecasts, as institutional investors reassess long-term holdings amid security concerns.",
+        "coins": "Bitcoin",
+        "timeUTC": "08:08",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+      },
+      {
+        "headline": "Bitcoin Core developers target January 2027 for post-quantum security upgrade proposals",
+        "what": "F2Pool's cofounder and Bitcoin developers announced plans to target the end of January 2027 for post-quantum security upgrade proposals, moving the timeline forward in response to quantum-computing concerns. Mining leaders backed the effort to strengthen Bitcoin's long-term cryptographic resilience.",
+        "coins": "Bitcoin",
+        "timeUTC": "06:48",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
       }
     ],
     "groups": {
       "Regulation and policy": [
         {
-          "headline": "CFTC approves final public-interest test rule for prediction-market event contracts",
-          "what": "The CFTC completed its rulemaking on event contracts, defining which prediction-market offerings serve the public interest. The rule clears game outcomes and sports statistics while restricting contracts tied to terrorism, assassination, war, and in-game events.",
-          "coins": "Prediction markets",
-          "timeUTC": "15:13 UTC",
-          "source": "CFTC",
-          "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26"
+          "headline": "CFTC approves new rule for event contracts, greenlighting sports betting and predictions",
+          "what": "The CFTC finalized a rule setting a public-interest test for prediction and event contracts, allowing bets on game outcomes, scores, and season stats while blocking contracts tied to terrorism, assassination, war, and youth sports. The rule drew bipartisan support as the SEC and CFTC worked on regulatory clarity for crypto and prediction markets.",
+          "coins": "Bitcoin, Ethereum (prediction market ecology)",
+          "timeUTC": "14:19",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
         },
         {
-          "headline": "FinCEN delays MEXC transfer ban to January 9, 2027; exchange seeks resolution",
-          "what": "The US Treasury's Financial Crimes Enforcement Network postponed its transfer restrictions on MEXC by 30 days, pushing the enforcement date from December to January 9, 2027. The delay allows MEXC more time to negotiate with US authorities.",
-          "coins": "MEXC-listed assets",
-          "timeUTC": "21:48 UTC",
+          "headline": "FinCEN delays enforcement of MEXC transfer ban to January 9, 2027",
+          "what": "The U.S. Treasury's Financial Crimes Enforcement Network extended the deadline for its transfer restrictions on MEXC by 30 days to January 9, 2027, allowing the exchange time to seek resolution with regulators. All other provisions of the order remain in effect.",
+          "coins": "Various",
+          "timeUTC": "10:48",
           "source": "Cointelegraph",
           "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution"
         },
         {
-          "headline": "Democrats urge Trump administration to revoke World Liberty Financial's bank charter",
-          "what": "Democratic lawmakers are pressing the Trump administration's banking regulator to consider revoking World Liberty Financial's bank charter following recent crypto market turmoil and regulatory questions.",
+          "headline": "CFTC proposes requirement for Bitcoin derivatives traders to use registered brokers",
+          "what": "In a December 3 proposal, the CFTC said it wants registered intermediaries to handle customer checks and orders for Bitcoin derivatives, even when traders fund their own accounts fully. Collateral would be held by the clearinghouse or its custodian, shifting execution to regulated entities.",
+          "coins": "Bitcoin",
+          "timeUTC": "09:33",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/"
+        },
+        {
+          "headline": "Democrats urge Trump administration to block World Liberty Financial's bank charter",
+          "what": "Democratic lawmakers sent a letter to the Trump administration's top banking regulator asking him to consider revoking World Liberty Financial's bank charter after the crypto firm's token (WLFI) crashed alongside broader market turmoil. The move came after WLFI's price collapse raised questions about the firm's financial stability.",
           "coins": "WLFI",
-          "timeUTC": "20:17 UTC",
+          "timeUTC": "10:04",
           "source": "The Block",
           "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
         }
       ],
       "Institutional flows and ETFs": [
         {
-          "headline": "Fidelity files for NEAR and Hyperliquid ETFs; institutional products continue expanding",
-          "what": "Wall Street giant Fidelity filed with the SEC for two new exchange-traded funds tracking NEAR and Hyperliquid tokens, continuing the expansion of institutional crypto investment vehicles despite market stress.",
+          "headline": "Fidelity files for NEAR and Hyperliquid spot ETFs with the SEC",
+          "what": "Wall Street giant Fidelity filed applications with the SEC for two new spot ETFs tracking NEAR Protocol and Hyperliquid tokens, adding to its growing suite of cryptocurrency investment products. The filings signal institutional appetite for newer layer-1 and decentralized-exchange tokens despite the market downturn.",
           "coins": "NEAR, Hyperliquid",
-          "timeUTC": "21:46 UTC",
+          "timeUTC": "10:40",
           "source": "The Block",
           "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
         },
         {
-          "headline": "Cathie Wood's ARK Invest buys $37M in crypto stocks and Bitcoin during crash",
-          "what": "ARK Invest, led by Cathie Wood, increased positions in Coinbase, Circle, and Bitcoin ETFs by $37 million during the panic selling, showing prominent institutional buyers deploying capital into weakness.",
-          "coins": "Bitcoin, Coinbase, Circle",
-          "timeUTC": "14:46 UTC",
+          "headline": "ARK Invest buys $37 million in crypto stocks and Bitcoin ETF as market crashes",
+          "what": "Cathie Wood's ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin by $37 million as crypto prices tumbled and developers accelerated plans for quantum-resistant upgrades. ARK's purchases suggest the fund sees the sell-off as a buying opportunity despite broader macro concerns.",
+          "coins": "Bitcoin, Ethereum (Circle)",
+          "timeUTC": "11:46",
           "source": "Decrypt",
           "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
         },
         {
-          "headline": "MicroStrategy's unrealized Bitcoin losses swell to $23 billion as MSTR falls 25%",
-          "what": "MicroStrategy's stock fell nearly 20% this week as Bitcoin slumped. The firm's unrealized losses on its Bitcoin treasury now exceed $23 billion, though CEO Michael Saylor maintains long-term conviction.",
+          "headline": "Metaplanet may sell up to 15% of Bitcoin holdings to fund share buybacks",
+          "what": "Tokyo-listed Bitcoin treasury firm Metaplanet said it may sell part of its coin stack to fund share buybacks and boost shareholders' per-token holdings, abandoning its prior 100,000 BTC target. The move comes as Metaplanet's stock price slumped alongside Bitcoin's slide below $50,000.",
           "coins": "Bitcoin",
-          "timeUTC": "22:13 UTC",
-          "source": "The Block",
-          "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
-        },
-        {
-          "headline": "Twenty One Capital becomes crypto's second-largest Bitcoin treasury holder",
-          "what": "Twenty One Capital acquired 521.14 BTC since mid-November, moving into the #2 corporate Bitcoin holding position after MicroStrategy. The buying during the crash shows continued institutional conviction.",
-          "coins": "Bitcoin",
-          "timeUTC": "22:30 UTC",
-          "source": "The Block",
-          "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
-        }
-      ],
-      "Traditional markets": [
-        {
-          "headline": "US equities fall sharply; Asian semiconductors and Treasury yields drop as risk-off spreads",
-          "what": "S&P 500 fell 1.5% and Nasdaq 2.4% on risk-off sentiment. South Korea's SK Hynix fell 11.1% and Samsung fell 9%, while US semiconductor ETFs were hit hard (long ETF down 23.5%, inverse up 25%). The 10-year Treasury yield fell, with IEF up 0.54%.",
-          "coins": "None (traditional market context)",
-          "timeUTC": "13:30–20:00 UTC (US trading hours)",
-          "source": "Twelve Data",
-          "url": "https://twelvedata.com/"
-        }
-      ],
-      "Unconfirmed and watch items": [
-        {
-          "headline": "Bitcoin developers promise post-quantum upgrade proposals by end of January",
-          "what": "In response to quantum security concerns, Bitcoin developers announced they would have concrete post-quantum signature proposals ready by end of January 2026. The timeline accelerated from earlier estimates, though actual implementation would require years of consensus-building if approved.",
-          "coins": "Bitcoin",
-          "timeUTC": "10:16 UTC (article)",
-          "source": "Bitcoin developers, Decrypt",
-          "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january"
-        },
-        {
-          "headline": "Metaplanet exploring Bitcoin sales to fund share buybacks",
-          "what": "Metaplanet, the Tokyo-listed Bitcoin treasury company, is considering selling up to 15% of its Bitcoin holdings to fund share buybacks at depressed prices. The move would reduce total coins held but increase Bitcoin per remaining share.",
-          "coins": "Bitcoin",
-          "timeUTC": "Throughout day",
+          "timeUTC": "09:47",
           "source": "Decrypt",
           "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
         },
         {
-          "headline": "Hyperliquid claims blockchain design could ease post-quantum migration",
-          "what": "The Hyperliquid project claimed its blockchain architecture could simplify migration to quantum-resistant cryptography when needed. Testnet and mainnet releases are planned but dates remain unannounced.",
-          "coins": "Hyperliquid",
-          "timeUTC": "21:50 UTC",
-          "source": "CryptoSlate",
-          "url": "https://cryptoslate.com/hyperliquid-says-its-blockchain-architecture-could-make-quantum-security-migration-easier/"
+          "headline": "Trump Media's Bitcoin-backed loan approaches estimated liquidation levels",
+          "what": "Trump Media's loan agreement, which uses Bitcoin as collateral, fell into a danger zone as Bitcoin dropped below estimated liquidation thresholds in the $48,000–$50,000 range. The company disclosed the Bitcoin-backed financing arrangement earlier in December but faces potential forced collateral sale if Bitcoin stays depressed.",
+          "coins": "Bitcoin",
+          "timeUTC": "11:39",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+        },
+        {
+          "headline": "Twenty One Capital becomes second-largest Bitcoin holder after acquiring 521 BTC",
+          "what": "Investment firm Twenty One Capital surpassed Metaplanet to become the second-largest corporate Bitcoin holder after acquiring 521 BTC across four purchases since mid-November. The firm bought during the market decline while Metaplanet faced pressure to consider selling part of its stack.",
+          "coins": "Bitcoin",
+          "timeUTC": "11:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+        },
+        {
+          "headline": "Strategy (MSTR) stock hits lowest since 2024 as Bitcoin losses near $23 billion",
+          "what": "Strategy shares closed at $64.40, down nearly 20% for the week, as Bitcoin's collapse deepened the company's unrealized losses on its Bitcoin treasury to nearly $23 billion. The stock's weakness reflects investor concern that the company's Bitcoin holdings will continue to depreciate if the cryptocurrency stays depressed.",
+          "coins": "Bitcoin",
+          "timeUTC": "11:20",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance warns Android users of Chrome security flaw",
+          "what": "Binance advised Android users to update their Chrome browsers immediately to patch a security vulnerability that could expose saved passwords if users visited malicious webpages. The flaw is unrelated to Binance's systems but affects users of the most popular browser globally.",
+          "coins": "Various (platform security)",
+          "timeUTC": "11:38",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords"
+        },
+        {
+          "headline": "Token Terminal acquires Artemis' crypto data business",
+          "what": "On-chain analytics platform Token Terminal acquired Artemis' crypto data division, with Artemis shifting focus to AI-powered investment research across all asset classes. Artemis' crypto data customers will migrate to Token Terminal under the acquisition.",
+          "coins": "Various (data/analytics)",
+          "timeUTC": "11:00",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Quantum-computing security threat debate: fearmongering or real risk?",
+          "what": "Multiple sources offered conflicting perspectives on quantum risks: Elon Musk said Bitcoin faces 'no immediate risk' from AI or quantum advances; Aptos CEO argued AI threats are 'equally, if not more worrisome'; and EthLabs researchers criticized opaque quantum warnings, noting Ethereum has been preparing for years. Standard Chartered's forecast cut reflected institutional concern, while developers accelerated defenses despite dismissive commentary.",
+          "coins": "Bitcoin, Ethereum",
+          "timeUTC": "Variable (04:00–13:00)",
+          "source": "Multiple (Decrypt, The Block, Cointelegraph)",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668"
+        },
+        {
+          "headline": "Mark Cuban turns bearish on crypto but keeps million-dollar stake 'just in case'",
+          "what": "Billionaire investor Mark Cuban said cryptocurrency never delivered the transformative applications he expected, citing Ethereum's failed promise of a world computer. Nevertheless, Cuban keeps a smaller stake in crypto 'just in case' his negative outlook proves wrong, reflecting broader doubt amid the crash.",
+          "coins": "Bitcoin, Ethereum, various",
+          "timeUTC": "10:42",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case"
         }
       ]
     }
@@ -150,58 +174,70 @@
   "etfFlows": null,
   "calendarNotes": [
     {
-      "event": "Non-Farm Employment Change (13:30 UTC Dec 4): forecast 92K vs previous 165K",
-      "typicalReaction": "Weak jobs data combined with quantum fears drove sharp selloff across risk assets; crypto and equities both declined significantly"
-    },
-    {
-      "event": "Upcoming: FOMC Rate Decision (19:00 UTC Dec 9)",
-      "typicalReaction": "Major policy event typically moves crypto and equities based on rate guidance"
+      "event": "FOMC Rate Decision (Wednesday, December 9, 19:00 UTC)",
+      "typicalReaction": "Federal Reserve interest-rate decisions typically drive risk-asset sentiment; a hold or rate cut could lift crypto, while a rate hike could suppress it. Watch for the Fed's forward guidance on 2027 policy."
     }
   ],
   "glossary": [
     {
+      "term": "Breadth",
+      "definition": "The percentage of a market's assets that are rising versus falling on a given day; high breadth suggests strong collective direction, low breadth suggests weakness or divergence."
+    },
+    {
+      "term": "Bullish",
+      "definition": "Expecting or predicting price increases; positive sentiment."
+    },
+    {
       "term": "Capitulation",
-      "definition": "Mass selling by weak-handed traders, typically marking exhaustion and potential market bottoms"
+      "definition": "A sudden, panic-driven market sell-off by many traders at once, often marking a temporary or long-term bottom."
     },
     {
-      "term": "Exchange inflows",
-      "definition": "Cryptocurrency transferred to exchange deposit addresses, usually preceding sales; high inflows suggest selling pressure"
+      "term": "Collateral",
+      "definition": "Assets pledged to secure a loan or leveraged position; used as insurance in case of losses."
     },
     {
-      "term": "Fear & Greed Index",
-      "definition": "Daily sentiment gauge from 0 (Extreme Fear) to 100 (Extreme Greed), based on volatility, momentum, and social signals"
+      "term": "Cryptography",
+      "definition": "Mathematical techniques used to secure digital information, such as the digital signatures that authorize Bitcoin transactions."
+    },
+    {
+      "term": "Deleveraging",
+      "definition": "Reducing or closing borrowed positions in the market, usually forced by price movements that make positions unprofitable."
     },
     {
       "term": "Funding rate",
-      "definition": "Payment between long and short traders on perpetual contracts, keeping prices aligned with spot; positive rates favor longs, negative favor shorts"
+      "definition": "A periodic payment that traders with long positions pay to traders with short positions (or vice versa) on perpetual futures contracts, based on market conditions."
     },
     {
-      "term": "Liquidations",
-      "definition": "Forced closing of leveraged positions when collateral falls below maintenance requirements, often triggering cascading losses"
+      "term": "Leverage / Leveraged",
+      "definition": "Using borrowed money to control a larger position than your capital alone would allow; amplifies both profits and losses."
     },
     {
-      "term": "Long/short ratio",
-      "definition": "Ratio of bullish (long) to bearish (short) positions; above 1.0 indicates more longs than shorts"
+      "term": "Liquidation",
+      "definition": "Forced closure of a leveraged position when the value of collateral falls below the amount required; the trader loses their initial capital."
     },
     {
-      "term": "Mark price",
-      "definition": "Price used to calculate trader P&L on perpetual contracts, often weighted across multiple exchanges to prevent manipulation"
+      "term": "Long position / Long",
+      "definition": "A bet that an asset's price will rise; owning the asset or buying a futures contract expecting appreciation."
     },
     {
-      "term": "Market breadth",
-      "definition": "Percentage of coins gaining value versus losing on a given day; breadth below 20% signals weak participation"
+      "term": "Open interest",
+      "definition": "The total number of open (unsettled) derivative contracts on an exchange at any given time; rising open interest suggests new money entering, falling open interest suggests money exiting."
     },
     {
-      "term": "Open Interest",
-      "definition": "Total unsettled futures and perpetual contracts held across all traders; rising OI indicates new capital entering, falling OI indicates capital leaving"
+      "term": "Perpetual futures / Perp",
+      "definition": "A futures contract with no expiration date, allowing traders to hold leveraged positions indefinitely as long as they maintain collateral."
     },
     {
-      "term": "Taker buy/sell ratio",
-      "definition": "Ratio of market buy to market sell orders; above 1.0 means more aggressive buying, below 1.0 means more aggressive selling"
+      "term": "Quantum computing",
+      "definition": "A type of computer using principles of quantum mechanics that can solve certain complex mathematical problems far faster than conventional computers, theoretically threatening current encryption methods."
     },
     {
-      "term": "Top-trader position ratio",
-      "definition": "Long/short ratio measured among the largest traders only, used to separate institutional or whale positioning from retail"
+      "term": "Short position / Short",
+      "definition": "A bet that an asset's price will fall; selling futures or borrowing and selling the asset expecting to repurchase it at a lower price."
+    },
+    {
+      "term": "Taker / Taker buy-to-sell ratio",
+      "definition": "A market participant who accepts an existing order (a 'taker' of liquidity); the taker buy-to-sell ratio measures how much aggressive buying versus selling is occurring, with ratios above 1 indicating more buying pressure and below 1 indicating more selling pressure."
     }
   ],
   "_source": "cli"

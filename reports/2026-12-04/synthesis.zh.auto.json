@@ -1,33 +1,245 @@
 {
-  "oneLine": "市场数据来自5个交易所；本次运行未能生成新闻分析。",
-  "caveman": "",
-  "priceVolumeSummary": "请参考下方的交易所表格。（本次运行未生成自动分析 — 数据以原始数字显示。）",
-  "positioningSummary": "请参考下方的持仓表格。",
-  "stocksSummary": "",
+  "oneLine": "比特币和山寨币因量子计算安全担忧大幅下跌14%，比特币首次跌破$50,000（自2024年2月以来），市场恐慌性抛售导致超过$10亿的清算。",
+  "caveman": "周五比特币大幅下跌了14%，因为人们担心量子计算机。量子计算机是一种超级强大的计算机，可能会破坏保护比特币安全的特殊数学原理。这种担忧始于有关人工智能快速进步的传言，让大家担心量子计算机即将出现。所有人都开始恐慌性抛售，想在价格进一步下跌前赶快卖出。比特币首次跌到$50,000以下（自2024年初以来），损失了超过一半的最高价值。很多借钱投资比特币的人都被套住了——强制性卖出造成约$10亿的损失。这是加密货币市场非常可怕的一天，完全不平静。",
+  "priceVolumeSummary": "比特币下跌13.9%至$45,474，以太坊下跌12.4%至$1,414，各交易所价格接近。币安成交量领先，比特币交易量达$41.6亿，以太坊交易量达$16亿，五大交易所均承受持续卖压。",
+  "positioningSummary": "币安未平仓头寸下跌15.3%，交易者在恐慌性抛售中平仓多头头寸。多空头寸仍保持看涨，比例为4.21:1，但吃单量（0.92买卖比）大幅向卖方侵犯性交易倾斜。顶级交易者（持仓占比2.13）也多头净额，但被卖压淹没。资金费率在交易所间分化——Bybit和OKX转为负数（年化-6.1%和-3.7%）——表明快速去杠杆化。市场广度崩溃，币安永续合约中仅6.5%上涨（93.5%下跌），创市场历史最差日子之一。",
+  "stocksSummary": "亚洲半导体因量子计算和人工智能担忧大幅下跌。韩国KRX中SK海力士下跌13.1%，三星下跌10.6%，拖累KOSPI下跌9.1%。香港半导体代理（CSOP SK海力士2倍杠杆）暴跌24%，中国宇树科技下跌4.3%。美股走弱，标普500下跌1.5%，纳斯达克下跌2.4%，半导体股大幅下跌——3倍杠杆科技ETF（SOXL）下跌24.8%，其反向产品（SOXS）飙升27.2%。金价上升1.3%，银价上升0.7%，投资者转向避险资产。",
   "movers": [
     {
       "symbol": "EVAAUSDT",
-      "explanation": "本次运行未生成分析说明。",
+      "explanation": "无明确公开原因；作为市场广泛恐慌抛售的一部分而下跌。",
       "hasCause": false
     },
     {
       "symbol": "AKEUSDT",
-      "explanation": "本次运行未生成分析说明。",
+      "explanation": "无明确公开原因；随着量子担忧中山寨币整体走弱而下跌。",
       "hasCause": false
     },
     {
       "symbol": "RIVERUSDT",
-      "explanation": "本次运行未生成分析说明。",
+      "explanation": "无明确公开原因；市场广泛恐慌抛售的一部分。",
       "hasCause": false
     }
   ],
   "news": {
-    "topThree": [],
-    "groups": {}
+    "topThree": [
+      {
+        "headline": "比特币首次跌破$49,000（自2024年2月以来），清算金额超$10亿",
+        "what": "比特币因量子计算担忧和宏观弱势跌破$49,000至$48,900，引发恐慌性抛售和超过$10亿的清算。投资者累计亏损达$40亿，分析机构称这是有史以来最大的恐慌抛售日。",
+        "coins": "Bitcoin",
+        "timeUTC": "11:16",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+      },
+      {
+        "headline": "渣打银行因人工智能和量子风险将2030年前比特币价格目标下调一半",
+        "what": "渣打银行因人工智能和量子计算进步，将2027-2030年比特币价格预测下调一半，称这是关键风险。该行现预测年底比特币价格为$60,000，低于之前预测，机构投资者因安全担忧重新评估长期持仓。",
+        "coins": "Bitcoin",
+        "timeUTC": "08:08",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+      },
+      {
+        "headline": "比特币核心开发者将后量子安全升级提案目标定在2027年1月",
+        "what": "F2Pool联合创始人及比特币开发者宣布计划在2027年1月底前提出后量子安全升级提案，提前推进时间表以应对量子计算担忧。矿业领袖支持这一努力，旨在加强比特币的长期密码学韧性。",
+        "coins": "Bitcoin",
+        "timeUTC": "06:48",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国CFTC批准事件合约新规，支持体育博彩和预测合约",
+          "what": "美国商品期货交易委员会（CFTC）敲定了对预测和事件合约的公共利益测试规则，允许对比赛结果、比分和赛季统计的投注，但禁止与恐怖主义、暗杀、战争和青年体育相关的合约。该规则获得两党支持，美国证券交易委员会（SEC）和CFTC为加密货币和预测市场的监管清晰度而努力。",
+          "coins": "Bitcoin, Ethereum (prediction market ecology)",
+          "timeUTC": "14:19",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
+        },
+        {
+          "headline": "美国FinCEN将MEXC转账禁令执行延迟至2027年1月9日",
+          "what": "美国财政部金融犯罪执法网络（FinCEN）将MEXC转账限制截止期限延长30天至2027年1月9日，给交易所时间与监管机构寻求解决。该命令的所有其他条款仍然有效。",
+          "coins": "Various",
+          "timeUTC": "10:48",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution"
+        },
+        {
+          "headline": "美国CFTC提议要求比特币衍生品交易者使用持证经纪商",
+          "what": "美国CFTC在12月3日提议中表示，希望由持证中介机构处理比特币衍生品的客户检查和订单，即使交易者完全自筹资金。保证金将由清算所或其托管人持有，将执行权转向受监管的实体。",
+          "coins": "Bitcoin",
+          "timeUTC": "09:33",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/"
+        },
+        {
+          "headline": "民主党人敦促特朗普政府撤销World Liberty Financial银行执照",
+          "what": "民主党议员致信特朗普政府的金融监管负责人，要求考虑撤销加密公司World Liberty Financial的银行执照，原因是该公司代币（WLFI）随市场动荡大幅下跌。WLFI价格崩溃引发对该公司财务稳定性的质疑。",
+          "coins": "WLFI",
+          "timeUTC": "10:04",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "富达为NEAR和Hyperliquid现货ETF向SEC提交申请",
+          "what": "华尔街巨头富达向美国证交会（SEC）提交申请，推出追踪NEAR协议和Hyperliquid代币的两只新现货ETF，扩展其不断增长的加密货币投资产品组合。这些申请表明机构对新型第一层和去中心化交易所代币仍有需求，尽管市场下跌。",
+          "coins": "NEAR, Hyperliquid",
+          "timeUTC": "10:40",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+        },
+        {
+          "headline": "方舟投资在市场崩溃时购买$3,700万加密股票和比特币ETF",
+          "what": "凯西·伍德（Cathie Wood）旗下的方舟投资在加密货币价格暴跌时增加了对Coinbase、Circle和比特币的投资，金额达$3,700万，同时开发者加快了抗量子升级计划。方舟的购买表明该基金认为这次抛售是买入机会，尽管存在更广泛的宏观担忧。",
+          "coins": "Bitcoin, Ethereum (Circle)",
+          "timeUTC": "11:46",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
+        },
+        {
+          "headline": "Metaplanet可能出售最多15%的比特币持仓以支持股票回购",
+          "what": "东京上市的比特币资管公司Metaplanet表示可能出售部分比特币以资金支持股票回购，提升股东单位持仓收益，放弃之前的10万BTC目标。此举发生在Metaplanet股价随比特币跌破$50,000而暴跌之时。",
+          "coins": "Bitcoin",
+          "timeUTC": "09:47",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
+        },
+        {
+          "headline": "特朗普传媒的比特币担保贷款接近清算价格",
+          "what": "特朗普传媒的贷款协议以比特币作为抵押品，随比特币跌破$48,000-$50,000的清算价格范围而陷入危险区域。该公司在12月初披露了这项比特币抵押融资安排，但如果比特币价格保持低迷，可能面临强制出售抵押品。",
+          "coins": "Bitcoin",
+          "timeUTC": "11:39",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+        },
+        {
+          "headline": "21Capital通过收购521枚比特币成为第二大公司比特币持有者",
+          "what": "投资公司21Capital超越Metaplanet，通过自11月中旬以来四次购买共521枚比特币成为第二大公司比特币持有者。该公司在市场下跌期间购进，而Metaplanet则面临考虑出售部分持仓的压力。",
+          "coins": "Bitcoin",
+          "timeUTC": "11:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+        },
+        {
+          "headline": "MicroStrategy（MSTR）股价创2024年来新低，比特币亏损接近$230亿",
+          "what": "MicroStrategy股价收于$64.40，周跌幅接近20%，比特币的暴跌使该公司比特币资管的未实现亏损加深至近$230亿。股价疲软反映投资者担忧，如果加密货币保持低迷，公司的比特币持仓将继续贬值。",
+          "coins": "Bitcoin",
+          "timeUTC": "11:20",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安警告Android用户Chrome存在安全漏洞",
+          "what": "币安建议Android用户立即更新Chrome浏览器以修复安全漏洞，该漏洞可能在用户访问恶意网页时暴露已保存密码。该漏洞与币安系统无关，但影响全球最流行浏览器的用户。",
+          "coins": "Various (platform security)",
+          "timeUTC": "11:38",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords"
+        },
+        {
+          "headline": "Token Terminal收购Artemis加密数据业务",
+          "what": "链上分析平台Token Terminal收购Artemis的加密数据部门，Artemis转向专注于跨所有资产类别的人工智能投资研究。Artemis的加密数据客户将在此收购下迁移至Token Terminal。",
+          "coins": "Various (data/analytics)",
+          "timeUTC": "11:00",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "量子计算安全威胁争议：炒作还是真实风险？",
+          "what": "多个信息源对量子风险提出相互矛盾的看法：埃隆·马斯克称比特币面临来自人工智能或量子进步的\"无直接风险\"；Aptos首席执行官主张人工智能威胁\"同样或更令人担忧\"；EthLabs研究人员批评不透明的量子警告，指出以太坊已准备多年。渣打银行的预测下调反映机构担忧，而开发者尽管有贬低评论仍加快防御步伐。",
+          "coins": "Bitcoin, Ethereum",
+          "timeUTC": "Variable (04:00–13:00)",
+          "source": "Multiple (Decrypt, The Block, Cointelegraph)",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668"
+        },
+        {
+          "headline": "马克·库班对加密货币转向看空，但保留百万美元投资\"以防万一\"",
+          "what": "亿万富翁投资者马克·库班表示加密货币未能实现他期望的变革性应用，引用以太坊作为\"世界计算机\"的承诺失败。尽管如此，库班保留了较小的加密货币投资\"以防万一\"他的负面展望被证明是错误的，反映了市场崩溃中的广泛怀疑。",
+          "coins": "Bitcoin, Ethereum, various",
+          "timeUTC": "10:42",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case"
+        }
+      ]
+    }
   },
   "etfFlows": null,
-  "calendarNotes": [],
-  "glossary": [],
+  "calendarNotes": [
+    {
+      "event": "FOMC Rate Decision (Wednesday, December 9, 19:00 UTC)",
+      "typicalReaction": "美联储利率决议通常会影响风险资产情绪；维持或降息可能提振加密货币，而加息可能压低。关注美联储对2027年政策的前瞻指引。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "市场广度",
+      "definition": "市场资产在某一天上升与下降的百分比；高广度表示强势的集体方向，低广度表示弱势或分化。"
+    },
+    {
+      "term": "看涨",
+      "definition": "预期或预测价格上升；积极情绪。"
+    },
+    {
+      "term": "恐慌抛售",
+      "definition": "由多个交易者同时发起的突然恐慌性抛售，通常标志短期或长期底部。"
+    },
+    {
+      "term": "抵押品",
+      "definition": "为保证贷款或杠杆头寸而质押的资产；用作损失时的担保。"
+    },
+    {
+      "term": "密码学",
+      "definition": "用于保护数字信息的数学技术，如授权比特币交易的数字签名。"
+    },
+    {
+      "term": "去杠杆",
+      "definition": "减少或平仓市场中的借入头寸，通常由使头寸无利可图的价格变动所迫。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "基于市场条件，多头交易者在永续期货合约上向空头交易者支付的定期费用（反之亦然）。"
+    },
+    {
+      "term": "杠杆",
+      "definition": "使用借入资金控制比您单独资本允许的更大头寸；放大利润和损失。"
+    },
+    {
+      "term": "清算",
+      "definition": "当抵押品价值跌破所需金额时，对杠杆头寸的强制平仓；交易者损失初始资本。"
+    },
+    {
+      "term": "多头",
+      "definition": "对资产价格上升的投注；拥有资产或购买预期升值的期货合约。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "交易所在任何给定时间未平仓（未结算）衍生品合约的总数；未平仓头寸上升表示新资金进入，下降表示资金流出。"
+    },
+    {
+      "term": "永续期货",
+      "definition": "没有到期日的期货合约，允许交易者只要维持保证金就可以无限期持有杠杆头寸。"
+    },
+    {
+      "term": "量子计算",
+      "definition": "使用量子力学原理的计算机类型，可以比传统计算机快得多地解决某些复杂数学问题，理论上威胁当前的加密方法。"
+    },
+    {
+      "term": "空头",
+      "definition": "对资产价格下降的投注；卖出期货或借入并卖出资产，期望以更低价格回购。"
+    },
+    {
+      "term": "吃单",
+      "definition": "接受现有订单的市场参与者（流动性的\"吃单者\"）；吃单买卖比衡量发生多少激进性买入对比卖出，比率高于1表示更多买入压力，低于1表示更多卖压。"
+    }
+  ],
   "_source": "cli-zh",
-  "_from": "ff02da185c019aaa"
+  "_from": "a1f0f8e8317dcdf9"
 }

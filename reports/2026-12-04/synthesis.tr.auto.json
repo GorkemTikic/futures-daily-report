@@ -1,33 +1,245 @@
 {
-  "oneLine": "Pazar verileri 5 borsadan toplanmıştır; haber sentezi bu çalıştırmada mevcut değildir.",
-  "caveman": "",
-  "priceVolumeSummary": "Aşağıdaki borsa tablosuna bakınız. (Otomatik anlatı bu çalıştırmada mevcut değildir — rakamlar doğrudan gösterilmektedir.)",
-  "positioningSummary": "Aşağıdaki pozisyonlama tablosuna bakınız.",
-  "stocksSummary": "",
+  "oneLine": "Bitcoin ve altcoinler kuantum bilişim güvenlik endişeleriyle %14 düştü; Bitcoin Şubat 2024'ten beri ilk kez $50.000'ın altına inerek panik satışı ve $1 milyardan fazla likidasyonla karşı karşıya kaldı.",
+  "caveman": "Bitcoin Cuma günü keskin şekilde düştü—%14 kadar—çünkü insanlar kuantum bilgisayarlarından korktu. Kuantum bilgisayarları, Bitcoin'i güvenli tutan özel matematik işlemlerini kırabileceği düşünülen süper güçlü bilgisayarlardır. Korku, yapay zekanın çok daha hızlı geliştirileceği söylentilerinden başladı; bu da insanları kuantum bilgisayarların daha çabuk geleceği konusunda endişelendirdi. Herkes aynı anda panik satışına başladı, fiyatlar daha da düşmeden paralarını çıkarmaya çalışıyordu. Bitcoin Şubat 2024'ten beri ilk kez $50.000'ın altına inerek zirve değerinin yarısından fazlasını kaybetti. Bitcoin üzerine borç para harcayarak bahis yapan birçok kişi yok oldu—zorla satış nedeniyle yaklaşık $1 milyar zarar. Bu kripto için çok korkutucu bir gündü, sakin hiç değildi.",
+  "priceVolumeSummary": "Bitcoin %13,9 düşerek $45.474'e, Ethereum %12,4 düşerek $1.414'e indi; mekanlar fiyatlar açısından uyumlu görüş gösterdiler. Binance BTC ticaretinde $41,6 milyar ve ETH'de $16 milyar hacimle başı çekti; tüm beş büyük borsada tutarlı satış baskısı gözlenmiştir.",
+  "positioningSummary": "Açık pozisyon Binance'de %15,3 düşerek, tüccarlar bir teslim olayında uzun pozisyonlarından çıktılar. Uzun-kısa konumlandırması 4,21:1 oranında boğun havası vermeye devam etti, ancak alıcı hacmi (0,92 alış-satış oranı) keskin biçimde satış agresyonuna doğru eğildi. En üst tüccarlar (en üst pozisyon oranı 2,13) net uzun pozisyondaydı ancak satış baskısı tarafından ezilmişlerdi. Finansman oranları mekanlar arasında farklılaştı—Bybit ve OKX negatif döndü (yıllıklandırılmış olarak -6,1% ve -3,7%)—hızlı deleverajı işaret etti. Pazar genişliği çöktü; Binance perpetuellerin sadece %6,5'i yükseldi (%93,5 düştü); pazar tarihinde en kötü günlerden birini işaretledi.",
+  "stocksSummary": "Asya yarı iletken hisseleri kuantum ve yapay zeka bilişim endişeleriyle keskin biçimde düştü. Güney Kore'nin KRX'inde SK Hynix %13,1, Samsung %10,6 düşerek KOSPI'yi %9,1 aşağı çekti. Hong Kong'un yarı iletken proxy'si (CSOP SK Hynix 2x kaldıraçlı) %24 düşüş gösterdi; Çin'in Unitree Robotics %4,3 düştü. ABD hisse senetleri zayıfladı: S&P 500 %1,5, Nasdaq %2,4 düştü. Teknoloji hisse senetleri çöktü—3x kaldıraçlı teknoloji ETF'si (SOXL) %24,8 düşerken tersi (SOXS) %27,2 yükseldi. Yatırımcılar güvenlik aradığı için altın %1,3 ve gümüş %0,7 yükseldi.",
   "movers": [
     {
       "symbol": "EVAAUSDT",
-      "explanation": "Bu çalıştırmada anlatı mevcut değildir.",
+      "explanation": "Belirli bir kamuya açık sebep yok; geniş pazar teslim olayının parçası olarak düştü.",
       "hasCause": false
     },
     {
       "symbol": "AKEUSDT",
-      "explanation": "Bu çalıştırmada anlatı mevcut değildir.",
+      "explanation": "Belirli bir kamuya açık sebep yok; kuantum endişeleri arasında geniş altcoin zayıflığıyla birlikte düştü.",
       "hasCause": false
     },
     {
       "symbol": "RIVERUSDT",
-      "explanation": "Bu çalıştırmada anlatı mevcut değildir.",
+      "explanation": "Belirli bir kamuya açık sebep yok; pazarın tamamı satış teslimi olayının parçası.",
       "hasCause": false
     }
   ],
   "news": {
-    "topThree": [],
-    "groups": {}
+    "topThree": [
+      {
+        "headline": "Bitcoin Şubat 2024'ten beri ilk kez $49.000'ın altına inerek likidasyonlar $1 milyarı aşıyor",
+        "what": "Bitcoin kuantum bilişim endişeleri ve makro zayıflık nedeniyle $49.000'ın altına inerek $48.900'e düştü ve $1 milyardan fazla likidasyona neden oldu. Yatırımcılar pazar analytics firmaları tarafından rekor kütlesel teslim günü olarak adlandırıldığında $4 milyar birikmiş zarar kaydetti.",
+        "coins": "Bitcoin",
+        "timeUTC": "11:16",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+      },
+      {
+        "headline": "Standard Chartered, yapay zeka ve kuantum riskleri nedeniyle 2030 yılına kadar uzun vadeli Bitcoin fiyat hedeflerini yarıya indirdi",
+        "what": "Standard Chartered, yapay zeka ve kuantum bilişim gelişmelerini temel riskler olarak göstererek 2027-2030 Bitcoin fiyat tahminlerini yarıya indirdi. Banka, kurumsal yatırımcılar güvenlik endişeleri arasında uzun vadeli holdingleri yeniden değerlendirdikçe Bitcoin'i 2026 yıl sonunda $60.000'da öngörmektedir.",
+        "coins": "Bitcoin",
+        "timeUTC": "08:08",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+      },
+      {
+        "headline": "Bitcoin Core geliştiricileri Ocak 2027 için kuantum sonrası güvenlik yükseltme önerilerini hedefliyor",
+        "what": "F2Pool'un kurucu ortağı ve Bitcoin geliştiricileri, kuantum bilişim endişelerine yanıt olarak zaman çizelgesini öne çekmek amacıyla Ocak 2027'nin sonunda kuantum sonrası güvenlik yükseltme önerilerine odaklanma planlarını açıkladılar. Madencilik liderliği Bitcoin'in uzun vadeli kriptografik dayanıklılığını güçlendirme çabasını destekledi.",
+        "coins": "Bitcoin",
+        "timeUTC": "06:48",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC spor bahisleri ve tahminler için yeni kural onayladı",
+          "what": "CFTC, tahmin ve olay sözleşmeleri için kamusal çıkar testi belirleyen bir kural sonuçlandırdı; oyun sonuçları, puanlar ve sezon istatistikleri üzerine bahisleri izin verirken terör, suikast, savaş ve gençlik sporu ile ilgili sözleşmeleri engelledi. SEC ve CFTC kripto ve tahmin piyasaları için düzenleyici açıklığa çalışırken kural iki taraflı destek gördü.",
+          "coins": "Bitcoin, Ethereum (tahmin piyasası ekosisteми)",
+          "timeUTC": "14:19",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651"
+        },
+        {
+          "headline": "FinCEN MEXC transfer yasağını Ocak 9, 2027'ye erteler",
+          "what": "ABD Hazinesinin Mali Suçları Yaptırım Ağı, MEXC'e karşı transfer kısıtlamalarının son tarihini 30 gün uzatarak Ocak 9, 2027'ye kaydırdı; bu da borsaya düzenleyicilerle çözüm bulma zamanı tanıdı. Talimatın diğer tüm hükümleri yürürlükte kalır.",
+          "coins": "Çeşitli",
+          "timeUTC": "10:48",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution"
+        },
+        {
+          "headline": "CFTC, Bitcoin türev yatırımcılarının kayıtlı brokerleri kullanmasını talep ediyor",
+          "what": "Aralık 3 tarihli teklifinde CFTC, kayıtlı aracıların Bitcoin türev ürünleri için müşteri kontrolleri ve siparişlerini yönetmesini istediğini söyledi; tüccarlar hesaplarını tamamen finanse etse bile. Teminat takas odası veya saklayıcısı tarafından tutulacak; yürütme düzenlenen kuruluşlara kaymacak.",
+          "coins": "Bitcoin",
+          "timeUTC": "09:33",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/"
+        },
+        {
+          "headline": "Demokratlar Trump yönetimine World Liberty Financial'ın banka ruhsatını engellemeyi talep ediyor",
+          "what": "Demokrat kanun koyucuları, kripto firmasının token'ı (WLFI) geniş pazar çalkantısıyla çöktükten sonra Trump yönetiminin en üst bankacılık düzenleyicisine World Liberty Financial'ın banka ruhsatını iptal etmeyi değerlendirmesini talep eden bir mektup gönderdiler. Hamle WLFI'nin fiyat çöküşünün firmanın finansal istikrarı hakkında sorular gündeme getirmesinden sonra geldi.",
+          "coins": "WLFI",
+          "timeUTC": "10:04",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Fidelity, SEC'e NEAR ve Hyperliquid spot ETF'leri için başvuru yapıyor",
+          "what": "Wall Street devleri Fidelity, SEC'e NEAR Protokolü ve Hyperliquid token'larını izleyen iki yeni spot ETF için başvuru yaptı; bu da artan kripto yatırım ürünleri koleksiyonuna katkı sağladı. Başvurular, pazar düşüşüne rağmen daha yeni layer-1 ve merkeziyetsiz borsa token'larına kurumsal ilgiyi işaret ediyor.",
+          "coins": "NEAR, Hyperliquid",
+          "timeUTC": "10:40",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+        },
+        {
+          "headline": "ARK Invest pazar çökerken kripto hisse senetleri ve Bitcoin ETF'inde $37 milyon satın alıyor",
+          "what": "Cathie Wood'un ARK Invest, kripto fiyatları düşerken ve geliştiriciler kuantum dirençli yükseltmelerin planlarını hızlandırırken Coinbase, Circle ve Bitcoin'e maruziyetini $37 milyon artırdı. ARK'ın satın alımları, fon geniş makro endişelere rağmen satışı bir satın alma fırsatı olarak gördüğünü gösteriyor.",
+          "coins": "Bitcoin, Ethereum (Circle)",
+          "timeUTC": "11:46",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
+        },
+        {
+          "headline": "Metaplanet hisse geri alımını finanse etmek için Bitcoin holdingininin %15'ini kadar satabilir",
+          "what": "Tokyo'da listelenmiş Bitcoin hazine şirketi Metaplanet, hisse geri alımını finanse etmek ve hissedarların token başına holdinginlerini artırmak amacıyla madeni para yığınının bir kısmını satabileceklerini söyledi; önceki 100.000 BTC hedefini terk etti. Hamle Metaplanet'in hisse fiyatı Bitcoin $50.000'ın altına inerken çöktüğü için geldi.",
+          "coins": "Bitcoin",
+          "timeUTC": "09:47",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
+        },
+        {
+          "headline": "Trump Media'nın Bitcoin destekli kredisi tahmin edilen likidation seviyelerine yaklaşıyor",
+          "what": "Bitcoin'i teminat olarak kullanan Trump Media'nın kredi sözleşmesi, Bitcoin $48.000-$50.000 aralığında tahmin edilen likidation eşiklerinin altına düşerken tehlike bölgesine girdi. Şirket Bitcoin destekli finansman düzenlemesini Aralık ayı başlarında açıklamış olmakla birlikte, Bitcoin düşük kalırsa zorla teminat satışı ile karşı karşıya kalır.",
+          "coins": "Bitcoin",
+          "timeUTC": "11:39",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+        },
+        {
+          "headline": "Twenty One Capital 521 BTC satın almından sonra ikinci en büyük Bitcoin sahibi olmuştur",
+          "what": "Yatırım şirketi Twenty One Capital, Metaplanet'i aşarak ikinci en büyük kurumsal Bitcoin sahibi oldu; Kasım ortasından bu yana dört satın alma ile 521 BTC satın aldı. Firma pazar düşüşü sırasında satın alırken Metaplanet yığınının bir kısmını satmayı düşünme baskısı yaşadı.",
+          "coins": "Bitcoin",
+          "timeUTC": "11:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750"
+        },
+        {
+          "headline": "Strategy (MSTR) hisse senetleri Bitcoin kayıpları $23 milyara yaklaşırken 2024'ten beri en düşük seviyeye indi",
+          "what": "Strategy hisseleri $64,40'ta kapandı; hafta içinde yaklaşık %20 düştü; Bitcoin'in çöküşü şirketin Bitcoin hazinesindeki gerçekleşmemiş kayıplarını yaklaşık $23 milyara derinleştirdi. Hisse'nin zayıflığı, yatırımcıların kripto depresyonda kalırsa şirketin Bitcoin holdingininin değer kaybetmeye devam edeceği endişesini yansıtır.",
+          "coins": "Bitcoin",
+          "timeUTC": "11:20",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance, Android kullanıcılarını Chrome güvenlik açığı konusunda uyarıyor",
+          "what": "Binance, Android kullanıcılarını, kötü amaçlı web sayfalarını ziyaret etmeleri durumunda kaydedilmiş şifreleri açabilecek bir güvenlik açığını yamalamak için Chrome tarayıcılarını hemen güncellemeleri konusunda uyardı. Açık Binance'nin sistemleriyle ilgisiz ancak küresel olarak en popüler tarayıcının kullanıcılarını etkiliyor.",
+          "coins": "Çeşitli (platform güvenliği)",
+          "timeUTC": "11:38",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords"
+        },
+        {
+          "headline": "Token Terminal, Artemis'in kripto veri işletmesini satın alıyor",
+          "what": "Zincir üzerinde analitik platformu Token Terminal, Artemis'in kripto veri bölümünü satın aldı; Artemis odağını tüm varlık sınıfları üzerinde yapay zeka destekli yatırım araştırmasına kaydırdı. Artemis'in kripto veri müşterileri satın alma kapsamında Token Terminal'a göç edecekler.",
+          "coins": "Çeşitli (veri/analitik)",
+          "timeUTC": "11:00",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Kuantum bilişim güvenlik tehdidi tartışması: korku oyunu mu yoksa gerçek risk mi?",
+          "what": "Birden fazla kaynak kuantum riskleri hakkında çelişkili görüşler sundu: Elon Musk Bitcoin'in yapay zeka veya kuantum ilerlemelerinden 'hiçbir acil risk' taşımadığını söyledi; Aptos CEO'su yapay zeka tehditlerinin 'en azından eşit derecede, belki de daha endişe verici' olduğunu iddia etti; EthLabs araştırmacıları opak kuantum uyarılarını eleştirerek Ethereum'un yıllardır hazırlandığını belirtti. Standard Chartered'ın tahmin kesintiği kurumsal endişeyi yansıttı; geliştiriciler reddetici yorumlara rağmen savunmaları hızlandırdı.",
+          "coins": "Bitcoin, Ethereum",
+          "timeUTC": "Variable (04:00–13:00)",
+          "source": "Multiple (Decrypt, The Block, Cointelegraph)",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668"
+        },
+        {
+          "headline": "Mark Cuban kripto hakkında kötümser oluyor ancak 'eğer yanılırsa diye' milyonluk bir hisse tutuyor",
+          "what": "Milyarder yatırımcı Mark Cuban, kripto paranın beklediği dönüştürücü uygulamaları asla sunmadığını, Ethereum'un dünya bilgisayarı vaadinin başarısızlığını göstererek söyledi. Yine de Cuban, kötümser görüşünün yanlış olabilme ihtimaline karşın kripto'da 'eğer yanılırsa diye' daha küçük bir hisse tutuyor; bu da çöküş sırasında geniş şüpheyi yansıtıyor.",
+          "coins": "Bitcoin, Ethereum, çeşitli",
+          "timeUTC": "10:42",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case"
+        }
+      ]
+    }
   },
   "etfFlows": null,
-  "calendarNotes": [],
-  "glossary": [],
+  "calendarNotes": [
+    {
+      "event": "FOMC Rate Decision (Wednesday, December 9, 19:00 UTC)",
+      "typicalReaction": "Federal Rezerv faiz kararı vermeleri tipik olarak riskli varlık duygusunu yönlendirir; bir tutma veya faiz indirimkrypto'yu kaldırabileceğini, halbuki bir faiz artışı baskılayabileceğini sağlayabilir. 2027 politikasına yönelik Fed'in ileri rehberliğini izleyin."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Pazar genişliği",
+      "definition": "Belirli bir günde pazar varlıklarının yükselen ve düşen oranı; yüksek genişlik güçlü toplu yönü, düşük genişlik zayıflık veya uyumsuzluğu gösterir."
+    },
+    {
+      "term": "Boğun havası",
+      "definition": "Fiyat artışlarını beklemek veya öngörmek; pozitif duygulanım."
+    },
+    {
+      "term": "Teslim olma",
+      "definition": "Birçok tüccarın aynı anda panik tarafından yönlendirilen ani pazar satışı; genellikle geçici veya uzun vadeli dip noktasını işaretler."
+    },
+    {
+      "term": "Teminat",
+      "definition": "Krediyi güvence almak veya kaldıraçlı pozisyonu güvence almak için rehin verilen varlıklar; kayıp durumunda sigorta olarak kullanılır."
+    },
+    {
+      "term": "Kriptografi",
+      "definition": "Bitcoin işlemlerini yetkilendiren dijital imzalar gibi dijital bilgileri güvence altına almak için kullanılan matematiksel teknikler."
+    },
+    {
+      "term": "Deleveraj",
+      "definition": "Pozisyonları kârsız hale getiren fiyat hareketleri tarafından genellikle zorlanan, pazar içinde ödünç alınan pozisyonları azaltma veya kapatma."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Pazar koşullarına dayalı olarak sürekli futures sözleşmelerinde uzun pozisyonlu tüccarlar tarafından kısa pozisyonlu tüccarlara (veya tam tersi) yapılan periyodik ödeme."
+    },
+    {
+      "term": "Kaldıraç",
+      "definition": "Tekinin başına gelen daha geniş bir pozisyonu kontrol etmek için ödünç para kullanımı; kar ve zararları amplifies eder."
+    },
+    {
+      "term": "Likidation",
+      "definition": "Teminat değeri gerekli miktarın altına düştüğünde kaldıraçlı pozisyonun zorla kapatılması; tüccar ilk sermayesini kaybeder."
+    },
+    {
+      "term": "Uzun pozisyon",
+      "definition": "Varlık fiyatının yükseleceğine yapılan bahis; varlığa sahip olma veya değer artışı beklenerek futures sözleşmesi satın alma."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Belirli bir zamanda bir borsadaki açık (çözülmemiş) türev sözleşmelerinin toplam sayısı; artan açık pozisyon yeni para girişini, düşen açık pozisyon para çıkışını gösterir."
+    },
+    {
+      "term": "Sürekli futures",
+      "definition": "Son kullanma tarihi olmayan futures sözleşmesi; tüccarların teminat sundukça kaldıraçlı pozisyonları süresiz tutmasına izin verir."
+    },
+    {
+      "term": "Kuantum bilişim",
+      "definition": "Kuantum mekaniği ilkelerini kullanan ve klasik bilgisayarlardan çok daha hızlı belirli karmaşık matematiksel problemleri çözebilen ve teorik olarak mevcut şifreleme yöntemlerini tehdit eden bir tür bilgisayar."
+    },
+    {
+      "term": "Kısa pozisyon",
+      "definition": "Varlık fiyatının düşeceğine yapılan bahis; futures satma veya varlığı ödünç alıp daha düşük bir fiyattan geri satın almayı beklenerek satma."
+    },
+    {
+      "term": "Taker (alıcı)",
+      "definition": "Mevcut bir siparişi kabul eden pazar katılımcısı (likiditenin 'alıcısı'); taker alış-satış oranı, 1'den yukarı oranlar daha fazla alış baskısını, 1'in altındaki oranlar daha fazla satış baskısını göstermek üzere ne kadar agresif alış veya satış gerçekleştiğini ölçer."
+    }
+  ],
   "_source": "cli-tr",
-  "_from": "ff02da185c019aaa"
+  "_from": "a1f0f8e8317dcdf9"
 }
