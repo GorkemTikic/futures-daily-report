@@ -1,0 +1,160 @@
+{
+  "oneLine": "Saturday Dec 5: Bitcoin crashed to $43k amid quantum-cryptography panic, liquidations topped $7 billion, and market fear hit record extremes as exchanges rushed to secure assets.",
+  "caveman": "Bitcoin and Ethereum both dropped hard on Saturday — Bitcoin fell about 5%, Ethereum about 6%. Here's why it happened: OpenAI and Anthropic (big AI companies) announced they found weaknesses in the mathematical codes that keep internet security working. Even though experts said this won't actually hurt Bitcoin soon and the government's safety rules are still safe, it scared people anyway. When people got scared, they started selling their coins, which forced traders out of risky positions — that's called liquidations — and over $7 billion worth got wiped out in two days. At the same time, one company called Trump Media had to send $25 million just to keep its Bitcoin loan safe as the price dropped. Some smaller coins actually jumped way up though: Starknet promised to make itself \"quantum-safe\" and shot up 98%. It was a very worrying day — the fear meter hit 9 out of 100, the lowest ever.",
+  "priceVolumeSummary": "Bitcoin held $43,065 mark price uniformly across all five major venues with $36.6 billion in notional volume on Binance (largest venue). Ethereum marked $1,328.74 on Binance with $16.5 billion volume, tracking closely across exchanges.",
+  "positioningSummary": "Funding rates remained positive but moderate: Bitcoin 0.33% annualized on Binance, Ethereum 3.03%. Overall positioning stayed long-biased with Bitcoin at 3.33 longs per short account and Ethereum 2.36, though top traders showed less extreme ratios (Bitcoin 1.98, Ethereum 2.18). Taker buy/sell activity turned negative on both: Bitcoin 0.91 and Ethereum 0.92, signaling aggressive selling pressure. Market breadth deteriorated to 44.8% of Binance perps rising. Fear-and-Greed index fell to 9 (Extreme Fear, up from 6 the previous day).",
+  "stocksSummary": "Saturday — no equity cash sessions in Asia (Korea, Hong Kong, China) or US (closed weekends). Commodity and stock perps show no actionable new moves outside trading hours.",
+  "movers": [
+    {
+      "symbol": "STRKUSDT",
+      "explanation": "Starknet announced it is building a quantum-resistant layer-1 blockchain; multiple projects rushed quantum-safe upgrade announcements in response to OpenAI/Anthropic cryptography warnings.",
+      "hasCause": true
+    },
+    {
+      "symbol": "CKBUSDT",
+      "explanation": "Nervos/CKB token; no clear public cause identified, likely rode broader quantum-resistant blockchain narrative.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "explanation": "No public cause identified in market news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "OpenAI, Anthropic Say Their AI Models Found Weaknesses in Internet Cryptography",
+        "what": "OpenAI and Anthropic disclosed they discovered weaknesses in internet cryptography while testing unreleased AI models. The labs confirmed the findings don't affect NIST's post-quantum standards and pose no immediate threat to the public. Binance confirmed there is no public evidence that quantum computers can break Bitcoin or Ethereum signature algorithms and moved cold-wallet assets into new addresses as a precaution; River moved approximately 32,231 BTC.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "05 Dec, 07:31 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+      },
+      {
+        "headline": "Bitcoin Drops Below $42,000 as Two Days of Crypto Liquidations Top $7 Billion",
+        "what": "Bitcoin fell below $42,000 on the report day as cascade liquidations wiped $7 billion in notional positions over two days. Alphractal data showed exchanges liquidated more than $832 million in the 24-hour period alone, forcing trapped traders to close positions at unfavorable prices.",
+        "coins": "Bitcoin, general market",
+        "timeUTC": "05 Dec, 11:00 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
+      },
+      {
+        "headline": "Bitcoin's Sharp Drop Forces Trump Media to Send $25M to Cover Blockchain.com Margin Call",
+        "what": "Trump Media transferred $25 million (575.5 BTC worth approximately $27.68 million) on December 4 to cover a margin call from Blockchain.com after Bitcoin's 8% decline triggered collateral requirements. The company had borrowed $450 million total ($200 million from Blockchain.com at 8.15% annual interest, $250 million from Coinbase) on November 29 against Bitcoin holdings.",
+        "coins": "Bitcoin",
+        "timeUTC": "05 Dec, 01:46 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Kraken Parent Payward Wins Conditional OCC Approval for National Trust Bank",
+          "what": "Payward (parent company of Kraken exchange) won conditional approval from the Office of the Comptroller of the Currency to operate as a national trust bank. The approval comes despite opposition from the Bank Policy Institute in June.",
+          "coins": "General (Kraken platform)",
+          "timeUTC": "05 Dec, 02:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance Announces Post-Quantum Upgrade for Blockchain Security",
+          "what": "Binance announced a comprehensive post-quantum security plan including migration of cold-wallet assets into new addresses whose public keys have never appeared on-chain, plus commitment of at least $10 million for blockchain security work and post-quantum support programs.",
+          "coins": "Bitcoin, Ethereum (via Binance custody)",
+          "timeUTC": "05 Dec, 14:38 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+        },
+        {
+          "headline": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "what": "Ripple CEO announced they are accelerating plans to make XRP Ledger quantum-resistant, moving the initiative to 2027 as a top priority. The acceleration comes in response to recent cryptography concerns raised by OpenAI and Anthropic.",
+          "coins": "XRP",
+          "timeUTC": "05 Dec, 00:47 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Bronx Man Charged with $6M Crypto Theft in Coinbase Impersonation Fraud",
+          "what": "Federal prosecutors charged a Bronx man who, along with co-conspirators, allegedly stole cryptocurrency from more than 50 Coinbase customers by impersonating Coinbase support staff.",
+          "coins": "General (crypto theft)",
+          "timeUTC": "05 Dec, 10:24 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "$414 Million of the Earliest Bitcoin Ever Mined Started Moving for the First Time This Week",
+          "what": "Bitcoin mined in 2009 (the earliest era) worth $414 million began moving from long-dormant addresses. Experts attributed most transfers to an early miner rather than Bitcoin creator Satoshi Nakamoto; Arkham Intelligence clarified the spend likely came from the same entity behind similar historical transfers.",
+          "coins": "Bitcoin",
+          "timeUTC": "05 Dec, 05:16 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Rate Decision (Wed 09 Dec, 19:00 UTC)",
+      "typicalReaction": "High-impact for crypto markets; Fed policy shifts typically move Bitcoin and risk sentiment sharply. Currently priced for a quarter-point rate hike."
+    },
+    {
+      "event": "US CPI Report (Thu 10 Dec, 13:30 UTC)",
+      "typicalReaction": "Medium-impact inflation data; influences near-term Fed expectations and risk asset appetite."
+    },
+    {
+      "event": "China CPI (Wed 09 Dec, 01:30 UTC)",
+      "typicalReaction": "Medium-impact China economic data; affects broader macro sentiment and emerging-market flows."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Fear-and-Greed Index",
+      "definition": "A sentiment gauge from 0 (Extreme Fear) to 100 (Extreme Greed) measuring crypto market emotion. Extreme Fear indicates panic selling; Extreme Greed indicates overheated speculation."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment perpetual-swap traders make to each other to keep prices close to the spot market. Positive rates mean long traders pay shorts (indicating bullish bias); negative rates mean shorts pay longs (bearish bias)."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "Forced closure of a leveraged position when collateral falls below the minimum required. Liquidations cascade as falling prices trigger more margin calls."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders holding long positions (betting on price up) to those holding short positions (betting on price down). Above 1 means more longs; below 1 means more shorts."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits/losses and margin requirements on a perpetual contract, usually a weighted average of recent trades and spot prices."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of coins in the market that rose on the day. Breadth below 50% indicates more coins fell than rose (a weakening market)."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all open leveraged positions (longs and shorts combined) on a contract. Rising open interest signals increasing participation; falling means traders are closing bets."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Encryption methods designed to resist attacks from hypothetical future quantum computers. Current Bitcoin and Ethereum signatures are considered vulnerable to such computers in the distant future."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market-buying volume to market-selling volume. Above 1 indicates more aggressive buying; below 1 indicates more aggressive selling."
+    },
+    {
+      "term": "Top trader ratio",
+      "definition": "The long/short ratio among the largest traders (measured by position size). Extreme ratios among top traders can signal conviction or positioning imbalance."
+    }
+  ],
+  "_source": "cli"
+}

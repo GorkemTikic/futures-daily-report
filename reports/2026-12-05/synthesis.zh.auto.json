@@ -1,0 +1,161 @@
+{
+  "oneLine": "12月5日星期六：比特币因量子密码学恐慌跌至43k，两天内清算额超过70亿美元，市场恐惧指数创历史极端水平，各交易所紧急转移资产。",
+  "caveman": "周六比特币和以太坊都大幅下跌——比特币跌了约5%，以太坊跌了约6%。这是怎么回事呢：OpenAI和Anthropic(两家大AI公司)宣布他们在测试新AI模型时发现了互联网加密代码里的漏洞。虽然专家说这个漏洞短期不会伤害比特币，政府的安全规则也还是安全的，但这吓坏了很多人。人们一害怕就开始抛售手里的币，这逼迫那些做高风险交易的人被迫平仓——这叫清算——结果两天内就有70多亿美元的交易被清算掉了。与此同时，一家叫Trump Media的公司不得不付出2500万美元来保住它在Blockchain.com的比特币贷款，因为比特币价格下跌了。不过有些小币种反而大涨：Starknet承诺要搭建一个\"抗量子\"的第一层区块链，结果币价暴涨了98%。这是很令人担心的一天——恐惧指数冲到了9/100，历史低位。",
+  "priceVolumeSummary": "比特币在五个主要交易所的价格统一保持在43,065美元，币安(最大交易所)的交易量达到366亿美元。以太坊在币安的成交价为1,328.74美元，交易量为165亿美元，在各交易所之间的价格跟踪紧密。",
+  "positioningSummary": "资金费率保持正但适中：币安比特币0.33%年化，以太坊3.03%。整体头寸继续偏多头，比特币多头与空头账户比为3.33:1，以太坊为2.36:1，但顶级交易员的比例较不极端(比特币1.98，以太坊2.18)。吃单的买卖活动在两者上都转向负面：比特币0.91，以太坊0.92，显示卖压很强。市场广度恶化至币安永续合约中44.8%上升。恐惧贪婪指数下跌至9(极度恐惧，前一天为6)。",
+  "stocksSummary": "周六——亚洲(韩国、香港、中国)和美国(周末休市)都没有股票现货交易。大宗商品和股票永续合约在交易时间外没有新的可操作动向。",
+  "movers": [
+    {
+      "symbol": "STRKUSDT",
+      "explanation": "Starknet宣布正在构建一条抗量子第一层区块链；多个项目在响应OpenAI和Anthropic的密码学警告后都推出了抗量子升级公告。",
+      "hasCause": true
+    },
+    {
+      "symbol": "CKBUSDT",
+      "explanation": "Nervos/CKB代币；市场新闻中没有发现明确的原因，可能是跟风了抗量子区块链的更大叙述。",
+      "hasCause": false
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "explanation": "市场新闻中没有发现公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "OpenAI、Anthropic称其AI模型发现互联网密码学漏洞",
+        "what": "OpenAI和Anthropic披露他们在测试未发布的AI模型时发现了互联网密码学的漏洞。两家实验室确认这些发现不会影响NIST的后量子标准，对公众没有直接威胁。币安确认公开证据表明量子计算机暂无法破解比特币或以太坊的签名算法，并已将冷钱包资产转移到新地址作为预防措施；River转移了约32,231枚BTC。",
+        "coins": "比特币、以太坊",
+        "timeUTC": "05 Dec, 07:31 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+      },
+      {
+        "headline": "比特币跌破42,000美元，两天清算额突破70亿美元",
+        "what": "比特币在报告当天跌破42,000美元，连续两天的清算浪潮共消灭了70亿美元的名义头寸。Alphractal数据显示，仅在24小时内，交易所就清算了超过8.32亿美元，迫使被困的交易员以不利的价格平仓。",
+        "coins": "比特币、整体市场",
+        "timeUTC": "05 Dec, 11:00 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
+      },
+      {
+        "headline": "比特币急跌迫使Trump Media支付2500万美元补充Blockchain.com保证金",
+        "what": "12月4日Trump Media转账2500万美元(价值约2768万美元的575.5枚BTC)给Blockchain.com补充保证金，这是在比特币下跌8%引发追加保证金要求后。该公司在11月29日以比特币作为抵押借入了4.5亿美元(其中2亿美元来自Blockchain.com，年息8.15%，另2.5亿美元来自Coinbase)。",
+        "coins": "比特币",
+        "timeUTC": "05 Dec, 01:46 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Kraken母公司Payward获得美联储条件性批准建立国家信托银行",
+          "what": "Payward(Kraken交易所的母公司)获得美国货币监理署(OCC)的条件性批准，获准作为国家信托银行运营。该批准在争议中取得，银行政策研究所曾在6月表示反对。",
+          "coins": "通用(Kraken平台)",
+          "timeUTC": "05 Dec, 02:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安宣布区块链安全后量子升级计划",
+          "what": "币安宣布了全面的后量子安全计划，包括将冷钱包资产转移到公开密钥从未在链上出现过的新地址，以及承诺至少投入1000万美元用于区块链安全工作和后量子支持计划。",
+          "coins": "比特币、以太坊(通过币安托管)",
+          "timeUTC": "05 Dec, 14:38 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+        },
+        {
+          "headline": "瑞波CEO称2028年已\"不再是足够快的时间表\"，加速XRP抗量子计划",
+          "what": "瑞波CEO宣布正在加速让XRP账本抗量子化的计划，将这一重要举措从原计划提前到2027年。这一加速是对OpenAI和Anthropic最近提出的密码学隐忧的直接回应。",
+          "coins": "XRP",
+          "timeUTC": "05 Dec, 00:47 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "布朗克斯男子因Coinbase冒充诈骗被控600万美元加密资产盗窃罪",
+          "what": "联邦检察官控告一名布朗克斯男子及其同谋者，他们假冒Coinbase客服人员从50多位Coinbase用户手中盗取加密资产。",
+          "coins": "通用(加密资产盗窃)",
+          "timeUTC": "05 Dec, 10:24 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "价值4.14亿美元的最早期比特币本周首次转账，来自长期无活动地址",
+          "what": "2009年挖出的比特币(最早期)价值4.14亿美元的部分开始从长期休眠地址转出。专家认为大部分转账来自早期矿工而非比特币创始人中本聪；Arkham Intelligence澄清这笔支出可能来自同一个在历史上进行过类似转账的实体。",
+          "coins": "比特币",
+          "timeUTC": "05 Dec, 05:16 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Rate Decision (Wed 09 Dec, 19:00 UTC)",
+      "typicalReaction": "对加密市场的影响程度很高；美联储政策调整通常会大幅波动比特币和风险偏好。市场目前定价为美联储加息一档(0.25%)。"
+    },
+    {
+      "event": "US CPI Report (Thu 10 Dec, 13:30 UTC)",
+      "typicalReaction": "影响程度中等的通胀数据；会影响近期美联储预期和风险资产吸引力。"
+    },
+    {
+      "event": "China CPI (Wed 09 Dec, 01:30 UTC)",
+      "typicalReaction": "中等影响程度的中国经济数据；影响更大范围的宏观情绪和新兴市场资金流向。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "恐惧贪婪指数",
+      "definition": "来自TheBlock的情绪衡量工具，从0(极度恐惧)到100(极度贪婪)。极度恐惧表示恐慌性抛售；极度贪婪表示市场过热。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续合约交易者相互之间的定期付款，用于维持期货价格与现货价格的接近。正费率意味着多头向空头支付(显示多头偏向)；负费率意味着空头向多头支付(显示空头偏向)。"
+    },
+    {
+      "term": "清算",
+      "definition": "当保证金不足时被迫平仓的杠杆头寸。清算会级联发生，因为价格下跌会触发更多保证金补缴。"
+    },
+    {
+      "term": "多空比",
+      "definition": "做多头的交易者与做空头的交易者的比例。高于1表示多头更多；低于1表示空头更多。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于计算永续合约上利润/损失和保证金要求的参考价格，通常是最近成交价和现货价的加权平均。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "当天上涨的币种在市场中的占比。广度低于50%表示下跌币种多于上涨币种(市场走弱)。"
+    },
+    {
+      "term": "持仓量",
+      "definition": "合约上全部未平仓杠杆头寸的总价值(多头和空头合计)。持仓量上升显示参与度增加；下降表示交易员正在平仓。"
+    },
+    {
+      "term": "后量子密码学",
+      "definition": "为抵抗假想的未来量子计算机攻击而设计的加密方法。当前的比特币和以太坊签名算法在遥远未来可能容易受到量子计算机攻击。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "市价买入成交量与市价卖出成交量的比例。高于1表示积极买盘更多；低于1表示积极卖盘更多。"
+    },
+    {
+      "term": "头部交易者比例",
+      "definition": "最大交易者(按头寸规模衡量)中的多空比。头部交易者的极端比例可能显示立场坚定或头寸不均衡。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "92d1acae07ce5c17"
+}

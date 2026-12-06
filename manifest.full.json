@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-05T01:12:06.467Z",
-  "count": 171,
+  "generatedAt": "2026-12-06T00:06:32.398Z",
+  "count": 172,
   "counts": {
-    "total": 171,
-    "market": 84,
+    "total": 172,
+    "market": 85,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-04",
+  "latest": "2026-12-05",
   "reports": [
+    {
+      "date": "2026-12-05",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -5.293060556536814,
+        "ETH": -6.016239461325182
+      },
+      "marketSummary": "Saturday Dec 5: Bitcoin crashed to $43k amid quantum-cryptography panic, liquidations topped $7 billion, and market fear hit record extremes as exchanges rushed to secure assets.",
+      "oneLine": "Saturday Dec 5: Bitcoin crashed to $43k amid quantum-cryptography panic, liquidations topped $7 billion, and market fear hit record extremes as exchanges rushed to secure assets.",
+      "newsCount": 8,
+      "topMover": {
+        "symbol": "STRKUSDT",
+        "chgPct": 97.88227966365618
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-05/summary_2026-12-05.html",
+        "pdf": "reports/2026-12-05/summary_2026-12-05.pdf",
+        "md": "reports/2026-12-05/summary_2026-12-05.md"
+      }
+    },
     {
       "date": "2026-12-04",
       "kind": "market",

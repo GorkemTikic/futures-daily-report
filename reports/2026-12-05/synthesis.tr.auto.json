@@ -1,0 +1,161 @@
+{
+  "oneLine": "5 Aralık Cumartesi: Kuantum kriptografi paniği Bitcoin'i $43 bine düşürdü, iki günde 7 milyar dolar likidasyona neden oldu ve borsa varlıklarını güvenli hale getirirken pazar korku endeksi rekor seviyelere çıktı.",
+  "caveman": "Cumartesi günü Bitcoin ve Ethereum'un fiyatı çok düştü — Bitcoin %5, Ethereum %6 kadar. Neden? OpenAI ve Anthropic adlı yapay zeka şirketleri interneti güvenli tutan kodlarda sorunlar buldu. Uzmanlar \"Bitcoin'e zarar vermez\" dedi ama halk yine de korktu. Korkunca herkes sattı, bu yatırımcıları kapatmaya zorladı — likidasyonlar denir — ve iki günde 7 milyardan fazla dolar silindi. Trump Media şirketi 25 milyon dolar göndermek zorunda kaldı. Ama Starknet %98 yükseldi. Çok korkulu bir gündü — korku endeksi 9'a düştü, bu rekor düzeyde kötüydü.",
+  "priceVolumeSummary": "Bitcoin tüm beş büyük borsada 43.065 dolar mark fiyatında stabil kaldı, Binance'de (en büyük borsa) 36,6 milyar dolar işlem hacmi görüldü. Ethereum Binance'de 1.328,74 dolar üzerinden işlem gördü, 16,5 milyar dolar hacimle, diğer borsalarla yakından takip edildi.",
+  "positioningSummary": "Finansman oranları pozitif ancak ılımlı seviyelerde kaldı: Binance'de Bitcoin yıllık %0,33, Ethereum %3,03. Genel pozisyonlama uzun yanlı kaldı — Bitcoin'de her kısa pozisyon başına 3,33 uzun pozisyon, Ethereum'da 2,36 oran vardı; ancak büyük ticcarlar daha az uç oranlar gösterdiler (Bitcoin 1,98, Ethereum 2,18). Piyasa alıcı/satıcı aktivitesi her ikisinde de negatife döndü: Bitcoin 0,91, Ethereum 0,92 — agresif satış baskısı işareti. Pazar genişliği kötüleşti: Binance perpetual'larının %44,8'i yükselmekte. Korku ve Açgözlülük Endeksi 9'a düştü (Aşırı Korku, önceki gün 6'dan yükseldi).",
+  "stocksSummary": "Cumartesi — Asya'da (Kore, Hong Kong, Çin) ve ABD'de (hafta sonları kapalı) hisse senedi spot işlemleri yok. Emtia ve hisse perpetual'larında işlem saatleri dışında dikkat çekici hamle yok.",
+  "movers": [
+    {
+      "symbol": "STRKUSDT",
+      "explanation": "Starknet kuantuma dayanıklı bir katman-1 blokzinciri inşa ettiğini duyurdu; birçok proje OpenAI/Anthropic'in kriptografi uyarılarına karşılık kuantum-güvenli güncelleme duyuruları hızlandırdı.",
+      "hasCause": true
+    },
+    {
+      "symbol": "CKBUSDT",
+      "explanation": "Nervos/CKB token; kamuya açıklanmış belirgin bir neden yok, muhtemelen daha geniş kuantuma dayanıklı blokzinciri konusuyla yükselmişti.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "explanation": "Pazar haberlerinde belirgin bir neden tanıtlanmış değil.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "OpenAI ve Anthropic: AI Modellerimiz İnterneti Güvence Altına Alan Kriptografide Zayıflıklar Buldu",
+        "what": "OpenAI ve Anthropic henüz yayınlanmamış AI modellerini test ederken internet kriptografisinde zayıflıklar keşfettiklerini açıkladı. Araştırma kuruluşları bulguların NIST'in kuantum sonrası standartlarını etkilemediğini ve halka karşı acil tehdit oluşturmadığını doğruladı. Binance, kuantum bilgisayarların Bitcoin veya Ethereum imza algoritmalarını kıramayacağına dair kamuya açık kanıt olmadığını doğruladı ve ihtiyat amaçlı soğuk cüzdan varlıklarını yeni adreslere taşıdı; River yaklaşık 32.231 BTC taşıdı.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "05 Dec, 07:31 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+      },
+      {
+        "headline": "Bitcoin $42 Binin Altına Düştü: İki Günlük Likidasyonlar 7 Milyar Doları Aştı",
+        "what": "Bitcoin rapor günü $42 binin altına düştü çünkü basamaklı likidasyonlar iki günde 7 milyar dolar pozisyonunu sildi. Alphractal verilerine göre borsalar yalnızca 24 saatlik dönemde 832 milyondan fazla dolar likide ettiler, bu da sıkışan tüccarları kötü fiyatlardan pozisyon kapatmaya zorladı.",
+        "coins": "Bitcoin, general pazar",
+        "timeUTC": "05 Dec, 11:00 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
+      },
+      {
+        "headline": "Bitcoin'in Ani Düşüşü Trump Media'yı Blockchain.com Teminat Talebi İçin 25 Milyon Dolar Göndertmesine Zorladı",
+        "what": "Trump Media, Bitcoin'in %8 düşüşü teminat gereksinimlerini tetikledikten sonra Blockchain.com'dan gelen teminat talebini karşılamak için 4 Aralık'ta 25 milyon dolar (yaklaşık 27,68 milyon dolar değerindeki 575,5 BTC) transfer etti. Şirket 29 Kasım'da Bitcoin varlıklarına karşılık toplam 450 milyon dolar (Blockchain.com'dan yıllık %8,15 faizle 200 milyon dolar, Coinbase'den 250 milyon dolar) borç almıştı.",
+        "coins": "Bitcoin",
+        "timeUTC": "05 Dec, 01:46 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+      }
+    ],
+    "groups": {
+      "Düzenleme ve Politika": [
+        {
+          "headline": "Kraken'ın Ana Şirketi Payward, Ulusal Güven Bankası İçin Koşullu OCC Onayını Kazandı",
+          "what": "Kraken borsasının ana şirketi olan Payward, Para Comptroller Ofisinden ulusal bir güven bankası olarak faaliyet göstermek için koşullu onay aldı. Onay, Haziran'daki Banka Politikası Enstitüsü'nün muhalefetine rağmen verildi.",
+          "coins": "Genel (Kraken platformu)",
+          "timeUTC": "05 Dec, 02:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+        }
+      ],
+      "Borsa ve Platform Değişiklikleri": [
+        {
+          "headline": "Binance, Blokzincir Güvenliği İçin Kuantum Sonrası Yükseltme Duyurdu",
+          "what": "Binance, soğuk cüzdan varlıklarının herkese açık anahtarları hiç zincire çıkmamış yeni adreslere taşınmasını içeren kapsamlı bir kuantum sonrası güvenlik planı duyurdu ve ayrıca blokzincir güvenliği çalışmaları ve kuantum sonrası destek programları için en az 10 milyon dolar ayıracağını taahhüt etti.",
+          "coins": "Bitcoin, Ethereum (Binance gözetimi ile)",
+          "timeUTC": "05 Dec, 14:38 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+        },
+        {
+          "headline": "Ripple CEO: Kuantum-Güvenli XRP İçin 2028 'Artık Yeterince Yakın Değil'",
+          "what": "Ripple CEO, XRP Ledger'ı kuantuma dayanıklı hale getirmek için planları hızlandırdıklarını ve girişimi 2027'ye en öncelikli olarak taşıdıklarını duyurdu. Hızlandırma, OpenAI ve Anthropic tarafından gündeme getirilen son kriptografi endişelerine yanıt olarak yapılıyor.",
+          "coins": "XRP",
+          "timeUTC": "05 Dec, 00:47 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
+        }
+      ],
+      "Saldırılar, İstismarlar ve Kesintiler": [
+        {
+          "headline": "Bronx'lu Adam, Coinbase Sahte Temsiline Dayalı Dolandırıcılıkla 6 Milyon Dolar Kripto Hırsızlığından Suçlandı",
+          "what": "Federal savcılar, Coinbase müşteri destek personelini taklit ederek 50'den fazla Coinbase müşterisinden kripto para çalan Bronx'lu bir adama ve suç ortaklarına dava açtı.",
+          "coins": "Genel (kripto hırsızlığı)",
+          "timeUTC": "05 Dec, 10:24 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
+        }
+      ],
+      "Doğrulanmamış ve İzlenecek Konular": [
+        {
+          "headline": "En Eski Dönemde Çıkarılan 414 Milyon Dolar Değerindeki Bitcoin Bu Hafta İlk Kez Hareket Etmeye Başladı",
+          "what": "2009'da çıkarılan en eski Bitcoin'ler (414 milyon dolar değerinde) bu hafta uzun süredir hareketsiz duran adreslerden taşınmaya başladı. Uzmanlar, en fazla transfer payını Bitcoin'in erken çıkartıcısına atfetti; Arkham Intelligence, harcamanın muhtemelen benzer tarihsel transferlerin arkasındaki aynı taraftan geldiğini açıklığa kavuşturdu.",
+          "coins": "Bitcoin",
+          "timeUTC": "05 Dec, 05:16 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Rate Decision (Wed 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Kripto piyasalar için yüksek etki; Fed politikası değişiklikleri Bitcoin ve risk duygusunu keskin şekilde hareket ettirir. Şu anda çeyrek puan faiz artışı fiyatlandırılmış."
+    },
+    {
+      "event": "US CPI Report (Thu 10 Dec, 13:30 UTC)",
+      "typicalReaction": "Orta düzey etki gösteren enflasyon verileri; yakın vadeli Fed beklentilerini ve riskli varlık iştahını etkiler."
+    },
+    {
+      "event": "China CPI (Wed 09 Dec, 01:30 UTC)",
+      "typicalReaction": "Orta düzey etki gösteren Çin ekonomik verileri; daha geniş makro duyguyu ve gelişmekte olan pazar akışlarını etkiler."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Korku ve Açgözlülük Endeksi",
+      "definition": "Kripto pazar duygularını 0 (Aşırı Korku) ile 100 (Aşırı Açgözlülük) arasında ölçen bir duyarlılık göstergesi. Aşırı Korku panik satışlarını, Aşırı Açgözlülük ise aşırı spekülasyonu gösterir."
+    },
+    {
+      "term": "Finansman Oranı",
+      "definition": "Perpetual swap tüccarlarının fiyatları spot piyasaya yakın tutmak için birbirlerine yaptıkları periyodik ödemeler. Pozitif oranlar uzun tüccarların kısalara ödediği anlamına gelir (boğa eğilimi gösterir); negatif oranlar kısaların uzunlara ödediği anlamına gelir (ayı eğilimi gösterir)."
+    },
+    {
+      "term": "Likidasyonu",
+      "definition": "Teminat minimum gerekliliğin altına düştüğünde kaldıraçlı bir pozisyonun zorunlu kapatılması. Fiyatlar düştükçe daha fazla teminat talebi tetiklendiğinde likidasyonlar basamak şeklinde ardı ardına gerçekleşir."
+    },
+    {
+      "term": "Uzun/Kısa Pozisyon Oranı",
+      "definition": "Uzun pozisyon tutan tüccarların (fiyat yükselişine bahis oynayan) kısa pozisyon tutanlarla (fiyat düşüşüne bahis oynayan) olan oranı. 1'den fazla uzun pozisyon daha fazla; 1'den az kısa pozisyon daha fazla demektir."
+    },
+    {
+      "term": "İşlem Fiyatı",
+      "definition": "Perpetual kontrat üzerinde kar/zararları ve teminat gereksinimlerini hesaplamak için kullanılan referans fiyat, genellikle son işlemlerin ve spot fiyatların ağırlıklı ortalaması."
+    },
+    {
+      "term": "Pazar Genişliği",
+      "definition": "Pazar içinde gün içinde yükselen coin'lerin yüzdesi. Genişlik %50'nin altında daha fazla coin'in düştüğünü gösterir (zayıflayan pazar)."
+    },
+    {
+      "term": "Açık Pozisyon",
+      "definition": "Bir kontrat üzerindeki tüm açık kaldıraçlı pozisyonların (uzun ve kısa birlikte) toplam değeri. Artan açık pozisyon katılımın arttığını; düşen açık pozisyon tüccarların bahislerini kapattığını gösterir."
+    },
+    {
+      "term": "Kuantum Sonrası Kriptografi",
+      "definition": "Hipotez kuantum bilgisayarlarından gelen saldırılara direnç göstermek için tasarlanan şifreleme yöntemleri. Mevcut Bitcoin ve Ethereum imzaları uzak gelecekte bu tür bilgisayarlara karşı savunmasız sayılır."
+    },
+    {
+      "term": "Alıcı/Satıcı Oranı",
+      "definition": "Piyasa alım hacminin piyasa satım hacmine oranı. 1'den fazla daha agresif alım; 1'den az daha agresif satım gösterir."
+    },
+    {
+      "term": "Büyük Ticcar Oranı",
+      "definition": "En büyük tüccarlar (pozisyon büyüklüğü ölçüsüne göre) arasındaki uzun/kısa oranı. Büyük tüccarlar arasında uç oranlar kuvvet gösterisi veya pozisyonlama dengesizliğini işaret edebilir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "92d1acae07ce5c17"
+}
