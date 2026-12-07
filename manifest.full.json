@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-06T00:06:32.398Z",
-  "count": 172,
+  "generatedAt": "2026-12-07T00:13:25.188Z",
+  "count": 173,
   "counts": {
-    "total": 172,
-    "market": 85,
+    "total": 173,
+    "market": 86,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-05",
+  "latest": "2026-12-06",
   "reports": [
+    {
+      "date": "2026-12-06",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 7.785777323610017,
+        "ETH": 7.715347913123314
+      },
+      "marketSummary": "Bitcoin and Ethereum surged 7.8% Sunday on broad market strength, while cryptography warnings about Tornado Cash and regulatory praise for Kraken's custody approval dominated news.",
+      "oneLine": "Bitcoin and Ethereum surged 7.8% Sunday on broad market strength, while cryptography warnings about Tornado Cash and regulatory praise for Kraken's custody approval dominated news.",
+      "newsCount": 2,
+      "topMover": {
+        "symbol": "POWERUSDT",
+        "chgPct": 163.80216383307575
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-06/summary_2026-12-06.html",
+        "pdf": "reports/2026-12-06/summary_2026-12-06.pdf",
+        "md": "reports/2026-12-06/summary_2026-12-06.md"
+      }
+    },
     {
       "date": "2026-12-05",
       "kind": "market",

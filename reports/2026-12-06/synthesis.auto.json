@@ -1,0 +1,160 @@
+{
+  "oneLine": "Bitcoin and Ethereum surged 7.8% Sunday on broad market strength, while cryptography warnings about Tornado Cash and regulatory praise for Kraken's custody approval dominated news.",
+  "caveman": "Sunday was a big up day for crypto. Bitcoin rose from about $43,000 to $46,400—almost 8% higher. Ethereum did the same, jumping from about $1,329 to $1,432. Almost every other coin went up too: 92 out of every 100 coins on Binance gained value. The Ethereum Foundation (the group that runs Ethereum) warned that Tornado Cash, a privacy tool, uses math that's no longer safe and told people to move their money out. At the same time, AI companies at OpenAI and Anthropic said they'd found weak spots in the cryptography that protects the whole internet, though they said it's not an immediate problem. Good news came from Kraken (a big crypto exchange) getting official approval from US banking regulators to offer professional custody services. It was an up day for prices, but a confusing and concerning day for security.",
+  "priceVolumeSummary": "Bitcoin and Ethereum each gained 7.76–7.78% across all five major venues with tight price agreement. Binance led trading volume with $18.4 billion in BTC and $8.3 billion in ETH; OKX was second with $9.4 billion in BTC and $6.5 billion in ETH.",
+  "positioningSummary": "Traders heavily favored long (bullish) positions: Bitcoin showed 3.1× more long than short, Ethereum 2.3×, with the largest traders even more bullish at 2.1× and 2.0× respectively. Positive funding rates—1.18% annualized on BTC, 1.31% on ETH—indicate longs were paying shorts, typical during rallies. Market breadth was extreme at 92% of altcoins gaining value. However, the taker buy/sell ratio slightly favored selling (0.95 on both), suggesting some aggressive traders were taking profits despite the rally.",
+  "stocksSummary": "Asian equity markets were closed (Sunday weekend). Perpetual futures for Korean chip stocks (SK Hynix +2.1%, Samsung +1.9%, LG +3.2%) and Hong Kong tech names (Zhipu AI +4.5%, Innolight +2.8%) traded while cash markets were shut. Commodity perps were mixed: precious metals (gold +0.6%, silver +1.8%, platinum +1.5%) and industrial metals (copper +0.5%) slightly up; energy (WTI crude −0.1%, natural gas −1.5%) slightly down.",
+  "movers": [
+    {
+      "symbol": "POWERUSDT",
+      "explanation": "No clear public cause found in news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ESPORTSUSDT",
+      "explanation": "No clear public cause found in news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "1000XECUSDT",
+      "explanation": "No clear public cause found in news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [],
+    "groups": {
+      "Regulation and policy": [],
+      "Exchange and platform changes": [],
+      "Hacks, exploits and outages": [],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "OpenAI and Anthropic: AI-found cryptography weaknesses pose no immediate threat",
+          "what": "OpenAI and Anthropic responded to their AI models' discovery of cryptographic weaknesses, stating the findings pose no immediate public threat and do not affect post-quantum standards. Both firms backed accelerated transition to post-quantum cryptography and said mathematical weaknesses have always existed in cryptographic assumptions.",
+          "coins": "N/A",
+          "timeUTC": "06 Dec 04:44 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+        },
+        {
+          "headline": "Bitcoin's $8.6B Christmas options expiry carries downside premium",
+          "what": "Bitcoin's Dec 25 options expiry (worth $8.6 billion in open interest) shows puts (bearish bets) carrying 32 percentage points more implied volatility than comparable calls. Option market data implies a potential $12,000 trading range ($38,848–$50,512) by Friday's post-Fed expiry, suggesting traders expect elevated volatility into year-end.",
+          "coins": "BTC",
+          "timeUTC": "06 Dec 09:30 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Japan GDP December 2026 — Mon 07 Dec, 23:50 UTC",
+      "typicalReaction": "High-impact economic release; expect volatility in traditional markets that may ripple into crypto risk appetite."
+    },
+    {
+      "event": "FOMC Rate Decision and Economic Projections — Wed 09 Dec, 19:00 UTC",
+      "typicalReaction": "Major crypto driver; Fed rate signals typically cause sharp moves in risk-on sentiment and altcoin strength."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized",
+      "definition": "Expressed as a yearly percentage rate. Example: a funding rate of 0.00001 paid every 8 hours, annualized, equals ~1.3% per year."
+    },
+    {
+      "term": "Basis",
+      "definition": "The day's trading range, usually UTC calendar day (00:00–23:59 UTC)."
+    },
+    {
+      "term": "BN254",
+      "definition": "A specific elliptic curve algorithm used by Tornado Cash for privacy. The Ethereum Foundation warned it is no longer secure."
+    },
+    {
+      "term": "Breadth",
+      "definition": "The percentage of coins that moved up vs down in a trading period. 92% breadth means 92 out of 100 coins gained value."
+    },
+    {
+      "term": "Cryptography",
+      "definition": "Mathematical methods for securing and verifying digital transactions and data. Bitcoin and Ethereum use elliptic curve cryptography to sign transactions."
+    },
+    {
+      "term": "DeFi",
+      "definition": "Decentralized Finance—financial services (lending, trading, staking) built on blockchain without a middleman."
+    },
+    {
+      "term": "ETF",
+      "definition": "Exchange-Traded Fund—a fund that tracks an asset (like Bitcoin or Ethereum) and trades like a stock on traditional exchanges."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long (bullish) and short (bearish) traders in perpetual futures. Positive rate means longs pay shorts. Positive rates typically signal bullish sentiment."
+    },
+    {
+      "term": "Long",
+      "definition": "A bullish position betting that an asset's price will go up."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of long (bullish) to short (bearish) positions. A 3:1 ratio means 3 long positions for every 1 short, indicating strong bullish sentiment."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "Forced closing of a leveraged position when losses exceed the trader's margin (deposit). Liquidations can cascade if falling prices trigger more liquidations."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The settlement price used to calculate funding payments and losses in perpetual futures. Differs from spot price to prevent manipulation."
+    },
+    {
+      "term": "OCC",
+      "definition": "Office of the Comptroller of the Currency—a US banking regulator under the Treasury Department. OCC approval allows companies to operate as banks."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all open long and short positions in a futures market. Rising OI signals increasing trader conviction; falling OI signals closing positions."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "How much open interest increased or decreased during a trading period. Positive change means new positions; negative means positions closed."
+    },
+    {
+      "term": "Options",
+      "definition": "Derivative contracts giving the right (but not the obligation) to buy (call) or sell (put) an asset at a set price by a future date. Used to hedge or speculate."
+    },
+    {
+      "term": "Perp (perpetual)",
+      "definition": "A perpetual futures contract with no expiry date, allowing indefinite leverage trading. Funded by periodic payments (funding rates) between long and short traders."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Cryptographic methods designed to resist attack from future quantum computers. Different from today's elliptic curve and RSA methods."
+    },
+    {
+      "term": "Proof of reserves",
+      "definition": "A verification showing that an exchange controls the cryptocurrency it claims to hold on behalf of customers. Addresses custody and solvency concerns."
+    },
+    {
+      "term": "Short",
+      "definition": "A bearish position betting that an asset's price will go down."
+    },
+    {
+      "term": "Staking",
+      "definition": "Locking up cryptocurrency in a protocol or platform to earn rewards. Staked tokens cannot be traded until unstaked."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of aggressive buy orders (takers) to aggressive sell orders. Above 1.0 = more buying pressure; below 1.0 = more selling pressure. 0.95 = slightly more selling."
+    },
+    {
+      "term": "Top-trader long/short ratio",
+      "definition": "The long/short ratio among the largest traders (whales), not all accounts. Often more extreme than the overall market ratio, showing what smart money believes."
+    },
+    {
+      "term": "Volatility",
+      "definition": "How much and how fast prices fluctuate. High volatility means sharp, rapid price swings; low volatility means stable prices."
+    }
+  ],
+  "_source": "cli"
+}
