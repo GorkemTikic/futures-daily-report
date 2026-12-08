@@ -1,0 +1,220 @@
+{
+  "oneLine": "Bitcoin recovered 2% on Monday as quantum-scare selling pressure eased, though market fear hit record extremes and Fed rate decision looms.",
+  "caveman": "Bitcoin went up about 2% on Monday after falling hard last week because people got scared that artificial intelligence could break Bitcoin's secret math. That worry is settling down now, but the fear is still at the highest level ever. Big companies that own Bitcoin (like Strategy, a public company) are actually buying more right now, even though they lost lots of money. Some tiny coins jumped up almost 30%, but most other coins went down or stayed flat. The Federal Reserve (the US central bank) is making a big decision on interest rates this week, so everyone is watching and waiting. It was a recovery day, but people are still very nervous.",
+  "priceVolumeSummary": "Bitcoin venues converged around $47,380–$47,413, with Binance taking the volume lead at $21.1 billion, followed by OKX at $11.2 billion; Ethereum venues converged around $1,441–$1,442, with Binance again dominating at $8.6 billion.",
+  "positioningSummary": "Binance Bitcoin showed unusual funding—negative 0.456% annually, suggesting shorts were defending against further upside—yet long/short account ratios remained very bullish at 2.78:1, and large traders favored longs 1.85:1. Taker buy/sell ratio of 1.035 showed slightly more aggressive buying than selling. Ethereum mirrored the pattern: negative funding at 0.602%, bullish long/short at 2.05:1, and top traders bullish at 1.90:1. Market breadth of 49.4% up was nearly even, with altcoins mixed (XRP and ADA slightly up; SOL, BNB, LINK down).",
+  "stocksSummary": "Asian equities had broad selloffs: Korea's SK Hynix and Samsung Electronics fell 7.4% and 6.3% respectively on semiconductor weakness; Zhipu AI in Hong Kong fell 10%; Chinese robotics and chip stocks drifted lower. US equities closed down (S&P −0.95%, Nasdaq −1.43%), and commodities declined (Brent crude −2.69%, WTI −2.42%), mirroring crypto losses. Gold spot gained 0.31% as a hedge trade.",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI surged 29.8% on no clear public cause; retail flows and low liquidity in emerging tokens can amplify moves without fundamental news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "AZTECUSDT",
+      "explanation": "AZTEC jumped 28.4% with no announced news; similar pattern to other low-cap tokens gaining on broad risk-on positioning after the quantum panic eased.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "explanation": "ZETA rose 28.2% alongside similar-cap peers, likely benefiting from the same recovery momentum but with no specific event disclosed.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "MicroStrategy and Strive buy Bitcoin aggressively despite market losses as quantum fears ease",
+        "what": "MicroStrategy (Strategy) purchased 500 BTC for ~$24.1 million and Strive bought 758 BTC for ~$35 million on Monday, both via SEC filings. Strategy's Bitcoin holdings now carry $24.4 billion in unrealized losses—the largest paper losses of any public company—yet both firms continued accumulating. This institutional buying came as crypto market fear reached an all-time extreme.",
+        "coins": "BTC",
+        "timeUTC": "08:09 and 11:30 EST, 2026-12-07",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+      },
+      {
+        "headline": "BlackRock, Coinbase, and Galaxy back Bitcoin developers' post-quantum cryptography upgrade plan",
+        "what": "The Bitcoin Security Consortium—including BlackRock, Coinbase, Strategy, and Galaxy—pledged to fund, review, and test quantum-resistant signature upgrades for Bitcoin. This institutional backing came after last week's AI-quantum scare sent Bitcoin below $41,000. The consortium committed to respecting Bitcoin's decentralized development process while accelerating readiness for future threats.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-07",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
+      },
+      {
+        "headline": "Binance moves $15 billion in Bitcoin to new wallets amid security review",
+        "what": "Binance transferred over 340,000 BTC (approximately $15 billion) into fresh addresses and committed at least $10 million to help the crypto industry prepare for quantum and AI-related security threats. The exchange did not disclose whether this was a routine security rotation or a response to the recent quantum-cryptography concerns.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-07",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+      }
+    ],
+    "groups": {
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Tesla-SpaceX merger talks collapse as Musk separates companies; crypto holdings split between firms",
+          "what": "Elon Musk's failed merger between Tesla and SpaceX leaves more than 30,000 Bitcoin split between the two companies. Tesla holds a known BTC position from 2021; SpaceX holdings remain largely opaque. The separation removes a major event risk in crypto markets that traders had been watching.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin"
+        },
+        {
+          "headline": "Empery Digital sells remaining Bitcoin to fund AI data center investments",
+          "what": "Bitcoin treasury firm Empery Digital liquidated its entire Bitcoin position to pivot toward AI infrastructure. This contrasts sharply with the buying spree by Strategy and Strive, showing divergent corporate strategies amid market turmoil.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
+        },
+        {
+          "headline": "DeFi Development extends Solana buying streak to 13 weeks despite 60% year-to-date losses",
+          "what": "Public company DeFi Development (DFDV) bought roughly 4,918 SOL to reach 2.63 million SOL total holdings, continuing a 13-week buying streak even as DFDV shares have fallen 60% this year. This mirrors the Bitcoin treasury pattern of averaging down into weakness.",
+          "coins": "SOL",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Kalshi betting-market platform asks Supreme Court to hold off on state sports-betting challenge",
+          "what": "Prediction-market operator Kalshi urged the Supreme Court to pause a New Jersey case challenging states' ability to regulate event contracts. Kalshi argued that new CFTC rulemaking could resolve the split between lower courts, reducing the need for immediate Supreme Court intervention.",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152"
+        },
+        {
+          "headline": "CZ urges clear quantum security deadlines; warns that pausing AI research buys limited time",
+          "what": "Binance co-founder CZ called for industry-wide quantum security timelines, arguing that pausing AI cryptography research would only provide a narrow window for upgrades before AI development resumes. He backed the Bitcoin Security Consortium's efforts to implement post-quantum signatures.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "headline": "TD Cowen: crypto slump unlikely to pressure Congress to pass Clarity Act despite market turmoil",
+          "what": "Investment bank TD Cowen assessed that the recent crypto crash—unlike the 2008 financial crisis—poses no systemic risk to the broader financial system and therefore unlikely to spur Congressional action on crypto regulation clarity.",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159"
+        },
+        {
+          "headline": "NYSE parent ICE allows USDC stablecoin as collateral for crypto futures starting December 21",
+          "what": "Intercontinental Exchange (NYSE's parent) will permit USDC as margin collateral for crypto derivatives, taking effect December 21. The rule enables near-real-time margin calls outside traditional banking hours, including overnight and eventually weekends.",
+          "coins": "USDC",
+          "timeUTC": "2026-12-07",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "DTCC and Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+          "what": "The Depository Trust & Clearing Corporation and Broadridge will enable shareholder voting for tokenized equities via blockchain, moving digital securities closer to functional parity with traditional stocks. The UK Treasury also expects tax guidance on tokenized funds by year-end.",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Nestlé probed for breach; hackers demand $80 million in Bitcoin or Monero",
+          "what": "Threat actors demanded $80 million in cryptocurrency from food giant Nestlé, threatening to leak internal data. Security researchers attributed the attack to the same group behind last month's Holcim breach, indicating a targeted campaign against large corporates.",
+          "coins": "BTC, XMR",
+          "timeUTC": "2026-12-07",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "Nvidia shares plunge on secret China chip-sales deal; board sued over Huang reinstatement",
+          "what": "Nvidia stock fell sharply after disclosure of undisclosed accounting practices and exports to China. A shareholder lawsuit challenges CEO Jensen Huang's reinstatement. Nvidia has lost nearly half its value since October amid AI chip demand uncertainty.",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "[Context] Vitalik Buterin: AI doesn't need to break cryptography to put crypto at risk",
+          "what": "Ethereum co-founder noted that security-margin erosion from AI advances could justify defensive action even before practical cryptographic breaks occur. The Ethereum Foundation issued an advisory on BN254 curve safety as a preemptive measure.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-07 (prior period context)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/vitalik-buterin-says-ai-doesnt-need-to-break-cryptography-to-put-crypto-at-risk/"
+        },
+        {
+          "headline": "[Context] Nearly $1 trillion in Bitcoin holdings now underwater after quantum crash",
+          "what": "Analysis of coins moved during the December 3–5 sell-off shows accumulated losses on positions purchased at higher prices. The figure encompasses historical buys now showing paper losses, not necessarily new distress.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07 (reflects Dec 3–5 event)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Japan GDP (Medium impact, 23:50 UTC on report day) — scheduled release near end of Monday's session",
+      "typicalReaction": "Data weakness could weigh on risk sentiment if Japan's economic growth slowed, but typically moves minor assets like JPY more than crypto. Watch for spillover if it signals broader global slowdown."
+    },
+    {
+      "event": "Federal Reserve rate decision, economic projections, and press conference (Wednesday 09 Dec, 19:00–19:30 UTC) — High impact, historically the most market-moving event of the week ahead",
+      "typicalReaction": "Market pricing shows expectations of a quarter-point rate cut; crypto is sensitive to rate-cut or rate-hold surprises. This is the final FOMC decision of 2026. Aggressive tightening could force liquidations; dovish cuts often bid up risk assets."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The difference between the futures mark price and the spot price. When positive, futures trade above spot; when negative, they trade below."
+    },
+    {
+      "term": "Breadth",
+      "definition": "The percentage of coins traded on an exchange that went up, down, or flat during the day. High upside breadth (above 50%) means more coins gained than lost."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A sentiment metric that rates market emotion from 0 (Extreme Fear) to 100 (Extreme Greed). Lower scores indicate panic selling; higher scores indicate euphoric buying."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long and short traders in perpetual futures. Positive funding means longs pay shorts (market is bullish); negative funding means shorts pay longs (market is bearish or overbought). Rates are annualized percentages."
+    },
+    {
+      "term": "Long/short account ratio",
+      "definition": "The ratio of trading accounts holding long positions to those holding short positions. Above 1 means more traders bet on price going up; below 1 means more bet on price going down."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate liquidations in perpetual futures, designed to prevent manipulation. It typically averages the spot price with the futures price."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total number of unfilled futures contracts or the equivalent dollar value. Rising OI signals new money entering the market; falling OI signals traders are exiting positions."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying vs. selling pressure. Above 1 means more coins were bought at the market ask price (bullish urgency); below 1 means more were sold at the bid price (bearish urgency)."
+    },
+    {
+      "term": "Top position ratio",
+      "definition": "The long-to-short ratio among the largest, most sophisticated traders. Differs from the overall long/short ratio because it focuses only on the top accounts by size, often seen as more predictive."
+    },
+    {
+      "term": "Venue",
+      "definition": "A cryptocurrency exchange platform (e.g., Binance, Bybit, OKX, Bitget, Gate). The report compares prices and trading volumes across multiple venues to show market consensus."
+    },
+    {
+      "term": "Volume (USD)",
+      "definition": "The total dollar value of all trades executed during the day, measured in US dollars. Higher volume indicates more liquidity and participation."
+    }
+  ],
+  "_source": "cli"
+}

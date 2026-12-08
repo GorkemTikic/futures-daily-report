@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-07T00:13:25.188Z",
-  "count": 173,
+  "generatedAt": "2026-12-08T00:05:48.644Z",
+  "count": 174,
   "counts": {
-    "total": 173,
-    "market": 86,
+    "total": 174,
+    "market": 87,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-06",
+  "latest": "2026-12-07",
   "reports": [
+    {
+      "date": "2026-12-07",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 2.363356975523757,
+        "ETH": 0.7741214280723926
+      },
+      "marketSummary": "Bitcoin recovered 2% on Monday as quantum-scare selling pressure eased, though market fear hit record extremes and Fed rate decision looms.",
+      "oneLine": "Bitcoin recovered 2% on Monday as quantum-scare selling pressure eased, though market fear hit record extremes and Fed rate decision looms.",
+      "newsCount": 15,
+      "topMover": {
+        "symbol": "SKYAIUSDT",
+        "chgPct": 29.77099236641223
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-07/summary_2026-12-07.html",
+        "pdf": "reports/2026-12-07/summary_2026-12-07.pdf",
+        "md": "reports/2026-12-07/summary_2026-12-07.md"
+      }
+    },
     {
       "date": "2026-12-06",
       "kind": "market",

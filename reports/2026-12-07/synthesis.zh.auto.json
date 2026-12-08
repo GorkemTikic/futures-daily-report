@@ -1,0 +1,221 @@
+{
+  "oneLine": "比特币周一反弹2%,量子危机引发的抛售压力减缓,但市场恐慌指数仍处历史高位,美联储降息决议即将公布。",
+  "caveman": "比特币周一上涨约2%,之前一周下跌很多是因为人们害怕人工智能会破坏比特币的密码学原理。这种担忧现在正在消退,但恐慌指数仍处于历史最高水平。拥有比特币的大公司(比如上市公司MicroStrategy)现在还在继续买入,即使他们已经亏了很多钱。一些小币种涨了近30%,但大多数其他币种要么下跌要么没有变化。美联储(美国中央银行)这周要做出关于利率的重大决定,所以每个人都在看着等待。这是恢复性的一天,但人们仍然很紧张。",
+  "priceVolumeSummary": "比特币在各交易所的价格集中在47380–47413美元,币安的交易量领先,达21.1亿美元,其次是欧易,为11.2亿美元;以太坊在各交易所的价格集中在1441–1442美元,币安再次占据主导地位,交易量为8.6亿美元。",
+  "positioningSummary": "币安比特币显示异常的资金费率——年化负0.456%,表明空头在防守进一步上涨的可能——但多空账户比仍然非常看多,为2.78:1,大户偏向多头1.85:1。主动吃单的买卖比为1.035,显示买盘略微强于卖盘。以太坊呈现相同模式:资金费率为负0.602%,多空比看多为2.05:1,头部交易员看多1.90:1。市场涨跌比为49.4%上升接近平衡,山寨币表现混合(XRP和ADA略有上升;SOL、BNB、LINK下跌)。",
+  "stocksSummary": "亚洲股市普遍下跌:韩国SK海力士和三星电子分别因芯片行业疲软而下跌7.4%和6.3%;香港智谱AI下跌10%;中国机器人和芯片股走低。美国股市收盘下跌(标普500指数−0.95%,纳斯达克−1.43%),商品下跌(布伦特原油−2.69%,WTI−2.42%),与加密货币跌幅相呼应。现货黄金上涨0.31%,作为避险交易。",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI在没有明确公开原因的情况下飙升29.8%;散户流量和新兴代币的低流动性可以在没有基本面新闻的情况下放大波动。",
+      "hasCause": false
+    },
+    {
+      "symbol": "AZTECUSDT",
+      "explanation": "AZTEC在没有公告新闻的情况下跳升28.4%;与其他低市值代币在量子恐慌缓解后因风险偏好上升而上涨的模式类似。",
+      "hasCause": false
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "explanation": "ZETA与同等市值代币同步上升28.2%,可能受益于相同的恢复动力,但没有披露具体事件。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "MicroStrategy和Strive在量子恐慌缓解后继续激进买入比特币,尽管蒙受巨额亏损",
+        "what": "MicroStrategy(Strategy)周一通过美国证券交易委员会备案购入500枚比特币,价值约2410万美元,Strive购入758枚比特币,价值约3500万美元。Strategy持有的比特币现在浮亏24.4亿美元——任何上市公司中最大的浮亏——但两家公司仍在持续积累。这种机构买入发生在加密货币市场恐慌指数达到历史极端的时刻。",
+        "coins": "BTC",
+        "timeUTC": "08:09 and 11:30 EST, 2026-12-07",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+      },
+      {
+        "headline": "贝莱德、Coinbase和Galaxy支持比特币开发者的后量子密码学升级计划",
+        "what": "包括贝莱德、Coinbase、Strategy和Galaxy在内的比特币安全联盟承诺为比特币的抗量子签名升级提供资金、审查和测试。这种机构支持出现在上周的AI-量子恐慌之后,当时比特币跌破41000美元。该联盟承诺尊重比特币的去中心化开发流程,同时加快对未来威胁的防备。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-07",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
+      },
+      {
+        "headline": "币安在安全审查期间将150亿美元比特币转入新钱包",
+        "what": "币安将超过340,000枚比特币(约150亿美元)转入新地址,并承诺至少投入1000万美元帮助加密行业防备量子和AI相关的安全威胁。交易所没有披露这是例行安全轮换还是对最近量子密码学问题的回应。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-07",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+      }
+    ],
+    "groups": {
+      "Institutional flows and ETFs": [
+        {
+          "headline": "马斯克分离公司,特斯拉-SpaceX合并谈判破裂;加密货币资产在两家公司间分割",
+          "what": "马斯克特斯拉和SpaceX的合并失败,导致超过30,000枚比特币在两家公司间分割。特斯拉持有自2021年以来已知的比特币头寸;SpaceX的持仓大多不透明。这次分离消除了加密市场一直在关注的重大事件风险。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin"
+        },
+        {
+          "headline": "Empery Digital出售剩余比特币以资金AI数据中心投资",
+          "what": "比特币金库公司Empery Digital清算其全部比特币头寸,转向AI基础设施。这与MicroStrategy和Strive的买入热潮形成鲜明对比,显示在市场混乱中公司策略不同。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
+        },
+        {
+          "headline": "DeFi Development延续13周Solana买入纪录,尽管年初至今亏损60%",
+          "what": "上市公司DeFi Development(DFDV)购入约4,918枚Solana,使其总持仓达263万枚SOL,继续13周的连续买入纪录,尽管DFDV股价今年已跌60%。这反映了比特币金库资产平均成本下移抄底的模式。",
+          "coins": "SOL",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Kalshi预测市场平台要求最高法院暂缓州体育博彩挑战",
+          "what": "预测市场运营商Kalshi敦促最高法院暂停一起新泽西州案件,该案件挑战各州监管事件合约的权力。Kalshi辩称,新的商品期货交易委员会规则制定可以解决下级法院的分歧,减少最高法院立即干预的必要。",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152"
+        },
+        {
+          "headline": "赵长鹏敦促明确量子安全截止期;警告暂停AI研究只能争取有限时间",
+          "what": "币安联合创始人赵长鹏呼吁业界确定量子安全时间表,辩称暂停AI密码学研究只能在AI发展恢复前提供有限窗口用于升级。他支持比特币安全联盟实施后量子签名的努力。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "headline": "TD Cowen:尽管市场混乱,加密货币下跌不太可能压迫国会通过《清晰法案》",
+          "what": "投资银行TD Cowen评估认为,最近的加密货币崩盘——不同于2008年金融危机——对更广泛的金融体系不构成系统性风险,因此不太可能促使国会采取行动明确加密货币监管。",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159"
+        },
+        {
+          "headline": "纽约证交所母公司ICE允许USDC稳定币作为加密期货保证金,自12月21日起生效",
+          "what": "洲际交易所(纽约证交所母公司)将允许USDC作为加密衍生品保证金,自12月21日生效。该规则在传统银行营业时间外实现近实时保证金催缴,包括隔夜交易,最终还包括周末。",
+          "coins": "USDC",
+          "timeUTC": "2026-12-07",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "DTCC和Broadridge将在2027年为代币化股票引入链上代理投票",
+          "what": "存管结算公司和Broadridge将通过区块链为代币化股票启用股东投票,使数字证券更接近与传统股票功能奇偶。英国财政部还预计在年底前发布代币化基金的税收指导。",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "雀巢公司遭黑客入侵调查;黑客要求8000万美元比特币或门罗币赎金",
+          "what": "威胁行为者从食品巨头雀巢公司索要8000万美元加密货币,威胁泄露内部数据。安全研究人员将该攻击归属于上月Holcim漏洞事件的同一黑客组织,表明这是针对大型企业的有针对性的活动。",
+          "coins": "BTC, XMR",
+          "timeUTC": "2026-12-07",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "英伟达股价因秘密中国芯片销售交易大跌;董事会因黄仁勋复职遭起诉",
+          "what": "英伟达股价在披露未披露的会计实践和向中国出口后急剧下跌。股东诉讼质疑首席执行官黄仁勋的复职。由于AI芯片需求不确定,英伟达自10月以来已失去近一半的价值。",
+          "coins": "",
+          "timeUTC": "2026-12-07",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "[背景] Vitalik Buterin:AI不需要破坏密码学就能威胁加密货币",
+          "what": "以太坊联合创始人指出,AI进步导致的安全边际侵蚀可能在实际密码学破裂发生之前证明防御行动是正当的。以太坊基金会发布了关于BN254曲线安全的公告作为预防措施。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-07 (prior period context)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/vitalik-buterin-says-ai-doesnt-need-to-break-cryptography-to-put-crypto-at-risk/"
+        },
+        {
+          "headline": "[背景] 量子危机后近1万亿美元比特币持仓出现浮亏",
+          "what": "对12月3–5日抛售期间移动的币进行分析显示,以更高价格购买的头寸的累计亏损。该数据包括现在显示浮亏的历史买入,不一定反映新的困境。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-07 (reflects Dec 3–5 event)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Japan GDP (Medium impact, 23:50 UTC on report day) — scheduled release near end of Monday's session",
+      "typicalReaction": "数据疲软如果日本经济增长放缓可能会抑制风险偏好,但通常对日元等次要资产的影响大于对加密货币的影响。如果数据信号显示更广泛的全球放缓,要注意溢出效应。"
+    },
+    {
+      "event": "Federal Reserve rate decision, economic projections, and press conference (Wednesday 09 Dec, 19:00–19:30 UTC) — High impact, historically the most market-moving event of the week ahead",
+      "typicalReaction": "市场定价显示预期美联储降息25个基点;加密货币对降息或按兵不动的意外变动很敏感。这是2026年最后一次美联储议息会议。积极的收紧政策可能会引发强制平仓;鸽派降息通常会推高风险资产。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "期货标记价格与现货价格之间的差异。当为正时,期货交易价格高于现货;当为负时,交易价格低于现货。"
+    },
+    {
+      "term": "Breadth",
+      "definition": "交易所上交易的币种在一天中上涨、下跌或持平的百分比。高涨幅广度(超过50%)意味着上升的币种多于下降的币种。"
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "衡量市场情绪的指标,范围从0(极度恐慌)到100(极度贪婪)。较低的分数表示恐慌性抛售;较高的分数表示极度乐观的买入。"
+    },
+    {
+      "term": "Funding rate",
+      "definition": "永续期货中多头和空头交易者之间的周期性支付。正资金费率意味着多头支付空头(市场看涨);负资金费率意味着空头支付多头(市场看空或超买)。费率以年化百分比表示。"
+    },
+    {
+      "term": "Long/short account ratio",
+      "definition": "持有多头头寸的交易账户与持有空头头寸的账户之间的比率。超过1意味着更多交易者押注价格上升;低于1意味着更多交易者押注价格下降。"
+    },
+    {
+      "term": "Mark price",
+      "definition": "用于计算永续期货平仓价格的参考价格,旨在防止操纵。它通常是现货价格与期货价格的平均值。"
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "未平仓期货合约的总数或相当的美元价值。上升的未平仓头寸信号新资金进入市场;下降的未平仓头寸信号交易者正在平仓。"
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "激进买盘与卖盘压力的衡量指标。超过1意味着更多币种以市场卖价成交(看涨紧迫性);低于1意味着更多币种以买价成交(看空紧迫性)。"
+    },
+    {
+      "term": "Top position ratio",
+      "definition": "最大的、最复杂的交易者之间的多空比例。不同于整体多空比例,因为它仅关注最大账户,通常被认为更具预测性。"
+    },
+    {
+      "term": "Venue",
+      "definition": "加密货币交易所平台(例如币安、Bybit、欧易、Bitget、Gate)。报告比较多个交易所的价格和交易量以显示市场共识。"
+    },
+    {
+      "term": "Volume (USD)",
+      "definition": "一天内执行的所有交易的总美元价值,以美元计量。较高的交易量表示更多的流动性和参与度。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "5626be509cbc2177"
+}
