@@ -1,6 +1,6 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-09T00:01:18.332Z",
+  "generatedAt": "2026-12-09T01:00:26.533Z",
   "count": 175,
   "counts": {
     "total": 175,
@@ -18,7 +18,7 @@
       "dangerCount": null,
       "widest": null,
       "macro": {
-        "BTC": -0.18799689414782875,
+        "BTC": -0.1808230508245792,
         "ETH": -0.9574453334072971
       },
       "marketSummary": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
@@ -40,7 +40,6 @@
       ],
       "status": "degraded",
       "degradedReasons": [
-        "2 news feeds failed",
         "narrative fell back to data-only (CLI-only backend)",
         "tr report unavailable",
         "zh report unavailable"

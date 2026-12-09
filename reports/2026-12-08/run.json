@@ -1,0 +1,112 @@
+{
+  "runId": "2026-12-09T00:00:01.475Z",
+  "dateOverride": null,
+  "reuseSynthesis": false,
+  "startedAt": "2026-12-09T00:00:01.475Z",
+  "status": "degraded",
+  "finishedAt": "2026-12-09T00:01:23.070Z",
+  "durationSec": 81,
+  "date": "2026-12-08",
+  "live": true,
+  "window": {
+    "label": "2026-12-08 00:00 → 24:00 UTC",
+    "startMs": 1796688000000,
+    "endMs": 1796774399999,
+    "dayAligned": true,
+    "rolling": false,
+    "asOfUTC": "00:00 UTC"
+  },
+  "sources": {
+    "exchanges": {
+      "online": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "count": 5,
+      "bySymbol": {
+        "BTC": [
+          "Binance",
+          "Bybit",
+          "OKX",
+          "Bitget",
+          "Gate"
+        ],
+        "ETH": [
+          "Binance",
+          "Bybit",
+          "OKX",
+          "Bitget",
+          "Gate"
+        ]
+      }
+    },
+    "calendar": {
+      "ok": true,
+      "reason": null
+    },
+    "news": {
+      "ok": true,
+      "sourcesOnline": [
+        "The Block",
+        "Cointelegraph",
+        "CryptoSlate",
+        "SEC",
+        "Federal Reserve",
+        "CFTC"
+      ],
+      "failed": [
+        {
+          "source": "CoinDesk",
+          "err": "Error: HTTP 429"
+        },
+        {
+          "source": "Decrypt",
+          "err": "AbortError: This operation was aborted"
+        }
+      ],
+      "count": 33,
+      "backfill": false
+    },
+    "tradfi": {
+      "ok": true,
+      "reason": null,
+      "requested": true,
+      "backfill": false
+    },
+    "stocks": {
+      "ok": true,
+      "reason": null
+    },
+    "market": {
+      "ok": true,
+      "failed": []
+    },
+    "etfFlows": "pending-synthesis",
+    "backfill": null
+  },
+  "synthesis": {
+    "source": "data-only",
+    "fellBack": true,
+    "cliOnly": true,
+    "errorKind": "cli-error"
+  },
+  "languages": [
+    "en"
+  ],
+  "pdf": {
+    "en": true
+  },
+  "publish": {
+    "pushed": true,
+    "branch": "main"
+  },
+  "reasons": [
+    "2 news feeds failed",
+    "narrative fell back to data-only (CLI-only backend)",
+    "tr report unavailable",
+    "zh report unavailable"
+  ]
+}
