@@ -1,0 +1,211 @@
+{
+  "oneLine": "比特币和以太坊周二跌幅均不足0.2%，加密市场因量子安全顾虑和新的监管提案影响，陷入了极度恐慌。",
+  "caveman": "比特币和以太坊周二小幅下跌——比特币跌幅不足1%，以太坊跌幅约1%。市场情绪非常害怕和担忧，比平时更糟。一些小币种大幅上涨，比如叫EDEN的币种飙升117%，但大多数其他币种都下跌了。最主要的话题是人们在争论比特币是否能抵御未来超级计算机的攻击，以及政府是否应该为加密交易公司制定新规则。GameStop等一些公司把所有比特币都卖了，这表明人们很担忧。总体来说这是令人担忧的一天，因为市场充满了恐慌。",
+  "priceVolumeSummary": "五大交易所（币安、Bybit、OKX、Bitget、Gate）对比特币收盘价接近47,307、以太坊收盘价接近1,429达成共识，各交易所偏差不超0.2%。币安在两个币种的交易量领先：比特币交易量146亿美元，以太坊交易量66亿美元。",
+  "positioningSummary": "大多数比特币交易所的资金费率为负（币安年化费率为-0.43%），这意味着空头在向多头支付费用——市场呈看空格局。币安比特币未平仓头寸日内下跌2.57%，交易者平仓了部分头寸。多头头寸仍然以2.13:1的比例超过空头，但大户（最大的账户）只是1.53:1的多头状态，显示出大户的谨慎态度。以太坊资金费率更负（币安年化费率-5.14%），整体而言Taker激进买方略多于卖方（比特币买卖比1.04），但以太坊看到更多激进卖盘。币安永续合约中仅有42.74%的品种上涨——市场广度呈看空态势。",
+  "stocksSummary": "亚洲股票永续合约在当地交易时段交易。韩国芯片股下跌（SK Hynix-0.95%，Samsung-2.26%），中国机器人公司Unitree Robotics下跌0.76%。香港半导体公司Zhongji Innolight领跌-6.12%。涨幅较小：韩国半导体公司Hanmi semiconductor上涨3.34%，中国AI公司Zhipu AI在香港上涨2.58%。科技股疲软反映了美股市场对半导体的顾虑。",
+  "movers": [
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "未发现该币种单日上涨117%的明确公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "explanation": "未发现该币种单日上涨58%的明确公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "explanation": "未发现该币种单日上涨49%的明确公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "比特币开发者推进后量子安全，主要区块链竞相达成抗量子截止期",
+        "what": "比特币开发者提议为后量子时代建立备用支出机制，让钱包在主要抗量子签名方案失效时能够通过次要方式解锁币。Solana开发者表示将如期达成2027年抗量子截止期，Zcash持有者近乎一致投票支持后量子升级。这些都是具体的基础设施举措，而非讨论。",
+        "coins": "BTC, SOL, ZEC",
+        "timeUTC": "2026-12-08 05:00–18:00 UTC",
+        "source": "Decrypt, The Block, Cointelegraph",
+        "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
+      },
+      {
+        "headline": "美国证券交易委员会提议加密资产托管和资本标准的完整经纪商规则",
+        "what": "美国证交会发布了传统经纪商必须如何处理加密资产的框架——这是该监管机构首次针对数字资产提出托管和资本要求。该规则对加密商品适用20%的风险折扣，对稳定币适用2%，将现有经纪商财务责任规则扩展到加密资产。",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-08 09:45 UTC",
+        "source": "SEC",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+      },
+      {
+        "headline": "GameStop在采纳不到18个月后清空剩余比特币金库资产",
+        "what": "GameStop在宣布采纳比特币对冲全球印钞策略不到18个月后就已全部退出其比特币头寸。首席执行官Ryan Cohen曾将比特币定位为通胀对冲工具。这一举措表明要么是财务策略的转变，要么是融资压力，与一些机构采纳的长期持有叙述相悖。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-08 19:15 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国劳工部为401(k)退休计划中的加密资产清除监管障碍",
+          "what": "美国劳工部发布了退休计划受信人应如何评估包括数字资产在内的替代投资的规则。该规则不要求雇主提供加密资产，但为选择提供的雇主提供了框架，涉及受信责任和风险评估。",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-08 09:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "比特币现货ETF资金流入达到10月21日以来最大规模，机构支持抗量子安全计划",
+          "what": "比特币现货ETF的资金流入达到数周来最强水平，主要机构表示支持比特币开发者的后量子防御策略。这个时间点与行业范围内的抗量子安全公告相吻合。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 08:58 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+        }
+      ],
+      "Protocol upgrades and quantum security": [
+        {
+          "headline": "比特币抗量子升级时间表可能延至2027年中期，沉睡代币造成迁移挑战",
+          "what": "Strategy首席执行官告诉瑞穗银行，就比特币抗量子签名方案达成共识可能需要几周，但真正的瓶颈是迁移沉睡钱包和旧币——这个过程可能延伸到2027年Q2。早期从未移动过的比特币持仓使安全升级更加复杂。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 17:57 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-upgrade-migration-2027-mizuho-451618"
+        },
+        {
+          "headline": "Solana开发者报告后量子安全进展，2027年截止期临近",
+          "what": "Anza首席执行官Brennan Watt表示，Solana的2027年抗量子升级截止期可能被证明过于保守——该网络在防御未来量子计算机所需的技术工作上已经超前。",
+          "coins": "SOL",
+          "timeUTC": "2026-12-08 07:43 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564"
+        },
+        {
+          "headline": "Zcash持有者投票推进后量子安全措施和隐池保护",
+          "what": "在一场近乎一致的链上投票中，Zcash持有者支持了三项措施来缓解未来量子计算机带来的密码学威胁，强化了该网络的隐私优先的抗量子防御方法。",
+          "coins": "ZEC",
+          "timeUTC": "2026-12-08 05:02 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502"
+        },
+        {
+          "headline": "Anthropic限制Claude AI模型用于密码破解研究以加强密码学保护",
+          "what": "Anthropic禁止使用其Claude模型开发破解广泛使用的密码学的新方法或改进方法。该限制适用于经审查的网络安全专业人士和商业用户，是Anthropic和OpenAI加强防范密码学破解技术保护的承诺之后的举措。",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-08 09:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+        },
+        {
+          "headline": "Cloudflare首席执行官量子安全警告遭行业反击，指其模糊且缺乏证据",
+          "what": "Matthew Prince用新的警告重新引发了对比特币密码安全性的辩论，招致行业人士批评其声明模糊且缺乏支持。原帖上的\"社区备注\"质疑了这些警告背后的证据。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 17:26 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "加密安全漏洞激增，11月出现37个关键问题，AI加速漏洞发现",
+          "what": "Immunefi报告称11月在区块链项目中发现37个关键安全漏洞，较上年同期的6个大幅增加。其中19个漏洞直接威胁用户资金安全。这一增加在一定程度上归因于AI工具被用来发现智能合约和协议中的安全弱点。",
+          "coins": "BTC, ETH, multi",
+          "timeUTC": "2026-12-08 02:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi"
+        }
+      ],
+      "Business and treasury": [
+        {
+          "headline": "Tether计划投资Ethena Labs以扩展DeFi借贷和稳定币效用",
+          "what": "Tether宣布将投资Ethena Labs，该DeFi协议正在为2027年初推出以USDT支持的机构借贷业务做准备。这个合作伙伴关系将把Tether的稳定币（USDT）扩展到新的借贷和收益策略。",
+          "coins": "USDT",
+          "timeUTC": "2026-12-08 09:43 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Federal Funds Rate decision (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "强力推动比特币和山寨币走势。市场预期基准利率从4.00%上升至4.25%。"
+    },
+    {
+      "event": "FOMC Economic Projections (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "强力推动加密市场。对利率前景的前瞻指引驱动比特币和山寨币的波动。"
+    },
+    {
+      "event": "FOMC Statement (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "强力推动比特币和山寨币走势。市场关注通胀、就业或政策立场的措辞变化。"
+    },
+    {
+      "event": "FOMC Press Conference (Wednesday 09 Dec, 19:30 UTC)",
+      "typicalReaction": "强力推动比特币和山寨币走势。美联储主席的语气和答问环节可以放大或缓和对初始决定的反应。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "融资费率",
+      "definition": "永续期货中多头和空头交易者之间定期支付的费用。当融资费率为负时，空头向多头支付，表示市场看空。年化融资费率显示当前费率的年等价值。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "所有交易者当前未平仓期货合约（已买入但未平仓）的总价值。未平仓头寸下降时，交易者在平仓；上升时，交易者在开立新头寸。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "未平仓头寸在一段时间内（通常为一天）增加或减少的百分比。未平仓头寸下降通常表示交易者减少风险或信念。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头头寸（看涨价格）的交易者数量与持有空头头寸（看跌价格）的交易者数量的比率。比率高于1.0表示多头更多；低于1.0表示空头更多。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所中仅最大交易者之间的多空比。它显示最大账户是看涨还是看跌，通常领先于较小交易者的举动。"
+    },
+    {
+      "term": "Taker买卖比",
+      "definition": "衡量激进买方与激进卖方的指标。在卖价买入或在买价卖出的交易者是\"Taker\"。比率高于1.0表示更多激进买方；低于1.0表示更多激进卖方。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于结算期货合约的指数价格。它与最后交易价格不同，用以防止闪崩和操纵。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "一段时间内上涨币种与下跌币种的百分比。高广度（高于50%）表示广泛看涨情绪；低广度表示广泛看空情绪。"
+    },
+    {
+      "term": "后量子密码学",
+      "definition": "旨在抵抗未来量子计算机攻击的密码学算法。因为量子计算机理论上可能破解当前的RSA和椭圆曲线加密，区块链正在开发新的签名方案来保持安全。"
+    },
+    {
+      "term": "爆仓",
+      "definition": "当交易者的杠杆头寸因账户保证金低于所需水平而被交易所强制平仓。大规模爆仓可能导致价格急剧波动。"
+    },
+    {
+      "term": "经纪商",
+      "definition": "获得许可代表客户买卖证券或资产的传统金融公司。美国证交会的新规则将现有资本和托管要求扩展到加密资产。"
+    },
+    {
+      "term": "金库资产",
+      "definition": "公司资产负债表上的现金或资产（如比特币）持有，通常作为价值存储或通胀对冲。"
+    },
+    {
+      "term": "账面亏损",
+      "definition": "你仍然持有的资产上的未实现亏损。例如，如果你以$60,000买入比特币，现在跌至$47,000，你有$13,000的账面亏损——但只有在卖出时才成为真实亏损。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "5079d9e99e010446"
+}

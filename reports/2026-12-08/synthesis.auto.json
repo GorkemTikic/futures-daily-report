@@ -1,0 +1,210 @@
+{
+  "oneLine": "Bitcoin and Ethereum both fell under -0.2% on Tuesday as crypto markets sank into extreme fear amid quantum security concerns and new regulatory proposals.",
+  "caveman": "Bitcoin and Ethereum both dropped a little bit on Tuesday—less than 1% for Bitcoin, about 1% for Ethereum. Everyone was scared and worried, more than usual. Some smaller coins jumped up a lot, like a coin called EDEN jumping 117%, but most other coins went down. The big story was people arguing about whether Bitcoin is safe from future super-computers and whether the government should make new rules for crypto trading companies. Some companies like GameStop sold all their Bitcoin, which shows people are worried. It was a worrying day overall because the market was full of fear.",
+  "priceVolumeSummary": "All five venues (Binance, Bybit, OKX, Bitget, Gate) agreed on Bitcoin's close near 47,307 and Ethereum's close near 1,429, within 0.2% across venues. Binance led volume in both coins: 14.6 billion USD in BTC and 6.6 billion USD in ETH.",
+  "positioningSummary": "Funding rates were negative on most Bitcoin venues (Binance annualized at -0.43%), meaning short sellers are paying long holders—the market leans bearish. Bitcoin open interest on Binance fell 2.57% over the day as traders closed positions. Long positions still outnumbered shorts 2.13-to-1, but the top traders (largest accounts) were only 1.53-to-1 long, showing caution at the top. Ethereum funding was more negative (Binance -5.14% annualized), and taker aggressive buying slightly outpaced selling overall (BTC 1.04 buy/sell ratio), though Ethereum saw more aggressive selling. Only 42.74% of Binance perps traded higher—a bearish breadth day.",
+  "stocksSummary": "Asian stock perps traded during their local sessions. Korean chip stocks fell (SK Hynix -0.95%, Samsung -2.26%), while Chinese Unitree Robotics dropped 0.76%. Hong Kong's semiconductor play Zhongji Innolight led the decliners at -6.12%. Gains were small: Hanmi semiconductor in Korea rose 3.34%, and Chinese AI play Zhipu AI rose 2.58% in Hong Kong. The tech weakness mirrors semiconductor concerns from US markets.",
+  "movers": [
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "No clear public cause found for a 117% single-day jump.",
+      "hasCause": false
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "explanation": "No clear public cause found for a 58% single-day jump.",
+      "hasCause": false
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "explanation": "No clear public cause found for a 49% single-day jump.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin developers advance post-quantum security as major blockchains race to meet quantum-resistant deadlines",
+        "what": "Bitcoin developers proposed a backup spending mechanism for the post-quantum era, giving wallets a secondary way to unlock coins if the primary quantum-resistant signature scheme fails. Solana's developers say they are on track to meet 2027 quantum deadlines, and Zcash holders voted near-unanimously to back post-quantum upgrades. These are concrete infrastructure moves, not discussions.",
+        "coins": "BTC, SOL, ZEC",
+        "timeUTC": "2026-12-08 05:00–18:00 UTC",
+        "source": "Decrypt, The Block, Cointelegraph",
+        "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
+      },
+      {
+        "headline": "SEC proposes comprehensive broker-dealer rules for crypto custody and capital standards",
+        "what": "The SEC released a framework for how traditional broker-dealers must handle crypto assets—the first time the regulator has proposed custody and capital requirements specifically for digital assets. The rule applies a 20% haircut test for crypto commodities and 2% for stablecoins, extending existing broker financial responsibility rules to crypto.",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-08 09:45 UTC",
+        "source": "SEC",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+      },
+      {
+        "headline": "GameStop liquidates remaining Bitcoin treasury less than 18 months after adoption",
+        "what": "GameStop has exited its entire Bitcoin position less than 18 months after first announcing a Bitcoin hedge strategy against global money printing. CEO Ryan Cohen previously framed Bitcoin as an inflation hedge. The move signals either a shift in treasury strategy or pressure to raise capital, contradicting the long-term holdings narrative some institutions adopted.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-08 19:15 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Department of Labor clears regulatory path for crypto in 401(k) retirement plans",
+          "what": "The DOL published rules for how retirement plan fiduciaries should evaluate alternative investments including digital assets. The rule does not require employers to offer crypto but provides a framework for those who choose to, addressing fiduciary duty and risk evaluation.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-08 09:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin ETF inflows hit largest levels since October 21 as institutions back quantum security plan",
+          "what": "Bitcoin spot ETFs are seeing their strongest inflows in weeks, with major institutions showing support for Bitcoin developers' post-quantum defense strategies. The timing coincides with industry-wide quantum security announcements.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 08:58 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+        }
+      ],
+      "Protocol upgrades and quantum security": [
+        {
+          "headline": "Bitcoin quantum upgrade timeline could extend to mid-2027 as dormant coins pose migration challenge",
+          "what": "Strategy CEO told Mizuho that agreeing on a Bitcoin quantum-resistant signature scheme may take weeks, but the real bottleneck is migrating dormant wallets and old coins—a process that could stretch to Q2 2027. Early Bitcoin holdings that have never moved complicate the security upgrade.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 17:57 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-upgrade-migration-2027-mizuho-451618"
+        },
+        {
+          "headline": "Solana developers report progress on post-quantum security as 2027 deadline approaches",
+          "what": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may prove conservative—the network is ahead of schedule on the technical work needed to defend against future quantum computers.",
+          "coins": "SOL",
+          "timeUTC": "2026-12-08 07:43 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564"
+        },
+        {
+          "headline": "Zcash holders vote to advance post-quantum security measures and shielded pool safeguards",
+          "what": "In a near-unanimous on-chain vote, Zcash holders backed three measures to mitigate cryptographic threats from future quantum computers, reinforcing the network's privacy-first approach to quantum defense.",
+          "coins": "ZEC",
+          "timeUTC": "2026-12-08 05:02 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502"
+        },
+        {
+          "headline": "Anthropic restricts Claude AI models from code-breaking research to strengthen cryptographic safeguards",
+          "what": "Anthropic banned the use of its Claude models for developing new or improved methods to break widely used cryptography. The restriction applies to both vetted cybersecurity professionals and commercial users, following pledges by Anthropic and OpenAI to strengthen safeguards against cryptography-breaking techniques.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-08 09:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+        },
+        {
+          "headline": "Cloudflare CEO's quantum warnings draw industry backlash over vague claims and lack of evidence",
+          "what": "Matthew Prince reignited debate over Bitcoin's cryptographic security with new warnings, drawing criticism from industry figures who called the claims vague and unsupported. A Community Note on the original post questioned the evidence behind the warnings.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 17:26 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Crypto security flaws spike to 37 critical issues in November as AI accelerates vulnerability discovery",
+          "what": "Immunefi reported 37 critical security vulnerabilities discovered in November across blockchain projects, up from six a year earlier. Nineteen of these flaws put user funds directly at risk. The increase is partly attributed to AI tools being used to hunt for security weaknesses in smart contracts and protocols.",
+          "coins": "BTC, ETH, multi",
+          "timeUTC": "2026-12-08 02:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi"
+        }
+      ],
+      "Business and treasury": [
+        {
+          "headline": "Tether plans investment in Ethena Labs to expand DeFi lending and stablecoin utility",
+          "what": "Tether announced it will invest in Ethena Labs as the DeFi protocol prepares to launch a USDT-backed institutional lending business in early 2027. The partnership will expand Tether's gold-backed token (USDT) into new lending and yield strategies.",
+          "coins": "USDT",
+          "timeUTC": "2026-12-08 09:43 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Federal Funds Rate decision (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Strongly moves Bitcoin and altcoins. Market is pricing in a rate increase from 4.00% to 4.25%."
+    },
+    {
+      "event": "FOMC Economic Projections (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Strongly moves crypto. Forward guidance on rate outlook drives volatility in Bitcoin and altcoins."
+    },
+    {
+      "event": "FOMC Statement (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Strongly moves Bitcoin and altcoins. Market watches for language shifts on inflation, employment, or policy stance."
+    },
+    {
+      "event": "FOMC Press Conference (Wednesday 09 Dec, 19:30 UTC)",
+      "typicalReaction": "Strongly moves Bitcoin and altcoins. Fed Chair's tone and Q&A can amplify or soften the initial decision reaction."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long and short positions on perpetual futures. When the funding rate is negative, short sellers pay long holders, signaling a bearish market. Annualized funding rates show the yearly equivalent of the current rate."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of futures contracts that are currently open (bought but not yet closed) across all traders. When open interest falls, traders are closing positions; when it rises, traders are opening new bets."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage by which open interest increased or decreased over a time period, usually one day. A declining open interest often signals traders reducing risk or conviction."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio comparing the number of traders holding long positions (betting price will rise) to those holding short positions (betting price will fall). A ratio above 1.0 means more longs; below 1.0 means more shorts."
+    },
+    {
+      "term": "Top trader position ratio",
+      "definition": "The long/short ratio among only the largest traders on an exchange. It shows whether the biggest accounts are bullish or bearish and often leads smaller traders' moves."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying versus aggressive selling. Traders who buy at the ask price or sell at the bid price are 'takers.' A ratio above 1.0 means more aggressive buying; below 1.0 means more aggressive selling."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The index price used to settle futures contracts. It differs from the last trade price to prevent flash crashes and manipulation."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of coins trading higher versus lower over a period. High breadth (above 50%) signals broad bullish sentiment; low breadth signals broad bearish sentiment."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Cryptographic algorithms designed to resist attacks from future quantum computers. Because quantum computers could theoretically break current RSA and elliptic-curve encryption, blockchains are developing new signature schemes to stay secure."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "When a trader's leveraged position is forcibly closed by the exchange because the account margin falls below the required level. Large liquidations can trigger sharp price moves."
+    },
+    {
+      "term": "Broker-dealer",
+      "definition": "A traditional financial firm licensed to buy and sell securities or assets on behalf of clients. The SEC's new rules extend existing capital and custody requirements to crypto."
+    },
+    {
+      "term": "Treasury",
+      "definition": "A company's holdings of cash or assets (like Bitcoin) on its balance sheet, usually held as a store of value or hedge against inflation."
+    },
+    {
+      "term": "Paper loss",
+      "definition": "An unrealized loss on an asset you still own. For example, if you bought Bitcoin at $60,000 and it falls to $47,000, you have a $13,000 paper loss—but only if you sell does it become a real loss."
+    }
+  ],
+  "_source": "cli"
+}

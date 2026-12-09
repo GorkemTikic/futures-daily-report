@@ -1,0 +1,211 @@
+{
+  "oneLine": "Bitcoin ve Ethereum, kuantum güvenliği endişeleri ve yeni düzenleyici öneriler nedeniyle kripto piyasaları aşırı korkuya sürüklerken Salı günü %0,2'nin altına düştü.",
+  "caveman": "Bitcoin ve Ethereum'un ikisi de Salı günü biraz düştü—Bitcoin %1'den az, Ethereum yaklaşık %1. Herkesi korku sardı, her zamankinden daha çok. Bazı küçük paralar çok yükselerek sıçradı; EDEN adlı bir coin %117 fırladı, ama diğer coinlerin çoğu aşağı gitti. Asıl olay, Bitcoin'in gelecekteki süper bilgisayarlardan güvende olup olmadığı konusunda tartışmalar ve hükümetin kripto ticaret şirketleri için yeni kurallar yapması gerekip gerekmediğiydi. GameStop gibi bazı şirketler tüm Bitcoin'lerini sattılar, bu da insanların endişeli olduğunu gösterir. Piyasa korkuyla doluydu, o yüzden genel olarak endişeli bir gündü.",
+  "priceVolumeSummary": "Beş borsanın tamamı (Binance, Bybit, OKX, Bitget, Gate) Bitcoin'in kapanışı 47.307'de ve Ethereum'un kapanışı 1.429'da anlaştı, borsalar arasında %0,2'nin altında sapma vardı. Binance her iki coinde de hacim liderliğini yaptı: BTC'de 14,6 milyar dolar ve ETH'de 6,6 milyar dolar.",
+  "positioningSummary": "Çoğu Bitcoin borsasında finansman oranları negatifti (Binance yıllıklandırılmış olarak -%0,43), bu kısa satıcıların uzun pozisyon sahiplerine ödeme yaptığı anlamına geliyor—piyasa aşağı yönlüdür. Binance'da Bitcoin açık pozisyonu gün içinde %2,57 düştü ve yatırımcılar pozisyonlarını kapattılar. Uzun pozisyonlar yine de kısa pozisyonlardan 2,13'e 1 oranında daha fazla olmasına rağmen, en büyük yatırımcılar (en geniş hesaplar) yalnızca 1,53'e 1 oranında uzun pozisyondaydı ve dikkat gösteriyorlardı. Ethereum finansmanı daha negatifti (Binance yıllıklandırılmış olarak -%5,14), ve alıcı agresif alımları satışları hafifçe aştı (BTC 1,04 alım/satım oranı), ancak Ethereum daha agresif satış gördü. Binance perpetual'larının yalnızca %42,74'ü yükseliş yaptı—aşağı yönlü bir geniş tabanlı gün.",
+  "stocksSummary": "Asya hisse perpetual'ları yerel seanslar sırasında işlem gördü. Koreli çip hisse senetleri düştü (SK Hynix -%0,95, Samsung -%2,26), Çin Unitree Robotics -%0,76 düştü. Hong Kong'un yarı iletken oyuncu Zhongji Innolight düşüşte %6,12 ile lider oldu. Kazançlar küçüktü: Koreli Hanmi yarı iletken %3,34 arttı ve Çin yapay zeka oyuncu Zhipu AI Hong Kong'da %2,58 arttı. Teknoloji zayıflığı ABD piyasalarından yarı iletken endişelerini yansıtıyor.",
+  "movers": [
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "%117'lik tek günlük sıçrama için net bir kamu nedeni bulunamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "explanation": "%58'lik tek günlük sıçrama için net bir kamu nedeni bulunamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "explanation": "%49'luk tek günlük sıçrama için net bir kamu nedeni bulunamadı.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin geliştiricileri kuantum sonrası güvenlik konusunda ilerleme kaydediyor; ana blokzincirler kuantum dirençli son tarihlerini karşılamak için yarışıyor",
+        "what": "Bitcoin geliştiricileri kuantum sonrası dönem için bir yedek harcama mekanizması önerdi; bu, birincil kuantum dirençli imza şeması başarısız olursa cüzdanları para açmanın ikinci bir yolunu sağlıyor. Solana'nın geliştiricileri 2027 kuantum son tarihlerini karşılamak üzere yolda olduklarını söylüyor ve Zcash sahipleri kuantum sonrası yükseltmeleri desteklemek için neredeyse oy birliğiyle oy verdiler. Bunlar tartışmalar değil, somut altyapı hamleleridır.",
+        "coins": "BTC, SOL, ZEC",
+        "timeUTC": "2026-12-08 05:00–18:00 UTC",
+        "source": "Decrypt, The Block, Cointelegraph",
+        "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
+      },
+      {
+        "headline": "SEC kripto saklama ve sermaye standartları için kapsamlı aracı-satıcı kuralları önerdi",
+        "what": "SEC, geleneksel aracı-satıcıların kripto varlıkları nasıl işleteceğine ilişkin bir çerçeve yayımladı—düzenleyicinin dijital varlıklar için özel olarak saklama ve sermaye gereklilikleri önerdiği ilk kez. Kural, kripto emtialar için %20 indirim testi ve stablecoinler için %2 uyguluyarak, mevcut aracı finansal sorumluluk kurallarını kripto'ya genişletiyor.",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-08 09:45 UTC",
+        "source": "SEC",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+      },
+      {
+        "headline": "GameStop, kabulünün 18 ayından kısa bir süre sonra kalan Bitcoin hazinesini tasfiye ediyor",
+        "what": "GameStop, dünya çapında para baskısına karşı korunma olarak Bitcoin'i ilk kez duyurduktan 18 aydan daha kısa bir süre sonra tüm Bitcoin konumundan çıktı. CEO Ryan Cohen daha önce Bitcoin'i enflasyon koruması olarak çerçevelendirmişti. Hamle, ya hazine stratejisinde bir değişimi ya da sermaye artırma baskısını işaret ediyor, bazı kurumların benimsediği uzun vadeli holdingler anlatısıyla çelişiyor.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-08 19:15 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Çalışma Bakanlığı 401(k) emeklilik planlarında kripto için düzenleyici yolu açtı",
+          "what": "Çalışma Bakanlığı, emeklilik planı mütevellilerinin dijital varlıklar dahil olmak üzere alternatif yatırımları nasıl değerlendirmesi gerektiği konusundaki kuralları yayımladı. Kural, işverenlerin kripto sunmasını gerektirmez, ancak seçen kişiler için bir çerçeve sağlar; mütevelli sorumluluğu ve risk değerlendirmesini ele alır.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-08 09:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin ETF girişleri, kurumlar kuantum güvenlik planını desteklerken Ekim 21'den bu yana en yüksek seviyelere çıktı",
+          "what": "Bitcoin spot ETF'leri haftalar içinde en güçlü girişleri görüyor; büyük kurumlar Bitcoin geliştiricilerinin kuantum sonrası savunma stratejilerini destekliyor. Zamanlama, endüstri çapında kuantum güvenliği duyurularıyla çakışıyor.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 08:58 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+        }
+      ],
+      "Protocol upgrades and quantum security": [
+        {
+          "headline": "Bitcoin kuantum yükseltme zaman çizelgesi, hareketsiz paralar göçün zorlukları ortaya koyarken orta 2027'ye kadar uzayabilir",
+          "what": "Strategy CEO, Mizuho'ya Bitcoin kuantum dirençli imza şemasında anlaşmaya varmanın hafta alabilir dediği, ancak gerçek darboğaz hareketsiz cüzdanları ve eski paraları taşımak—bu işlem Q2 2027'ye kadar uzayabilir. Bitcoin'in asla hareket etmemiş erken holdingleri güvenlik yükseltmesini karmaşıklaştırıyor.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 17:57 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-upgrade-migration-2027-mizuho-451618"
+        },
+        {
+          "headline": "Solana geliştiricileri 2027 son tarihine yaklaşırken kuantum sonrası güvenlikte ilerlemeyi raporluyor",
+          "what": "Anza CEO'su Brennan Watt, Solana'nın kuantum dirençli yükseltmeler için 2027 son tarihlerinin muhafazakar olabileceğini söyledi—ağ, gelecek kuantum bilgisayarlarına karşı korunmak için gereken teknik işlerde öncüdür.",
+          "coins": "SOL",
+          "timeUTC": "2026-12-08 07:43 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564"
+        },
+        {
+          "headline": "Zcash sahipleri, kuantum sonrası güvenlik önlemleri ve gizli havuz korumalarını ilerletmek için oy verdi",
+          "what": "Neredeyse oy birliğiyle yapılan bir zincirleme oy sonucunda Zcash sahipleri, gelecek kuantum bilgisayarlarından kripto tehditleri azaltmak için üç önlemi destekledi; ağın gizlilik öncelikli kuantum savunması yaklaşımını güçlendirdi.",
+          "coins": "ZEC",
+          "timeUTC": "2026-12-08 05:02 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502"
+        },
+        {
+          "headline": "Anthropic, Claude AI modellerini kripto kırma araştırmasında kısıtlandırdı; kripto korumalarını güçlendirdi",
+          "what": "Anthropic, Claude modellerinin yaygın olarak kullanılan şifrelemeyi kırmak için yeni veya geliştirilmiş yöntemler geliştirmek için kullanılmasını yasakladı. Kısıtlama, onaylı siber güvenlik uzmanları ve ticari kullanıcılar için geçerlidir; Anthropic ve OpenAI'nin şifrelemeyi kırma tekniklerine karşı korumayı güçlendirme taahhütlerinin ardından.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-08 09:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+        },
+        {
+          "headline": "Cloudflare CEO'nun kuantum uyarıları, muğlak iddialar ve kanıt eksikliği nedeniyle endüstri tepkisini çekiyor",
+          "what": "Matthew Prince, Bitcoin'in kripto güvenliğiyle ilgili yeni uyarılar yaparak tartışmayı yeniden başlattı; iddialar muğlak ve kanıtsız olduğu söyleyen endüstri figürleri tarafından eleştirildi. Orijinal gönderiye yapılan bir Topluluk Notu, uyarıların arkasındaki kanıt sorguladı.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-08 17:26 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Kripto güvenlik kusurları Kasım'da 37 kritik soruna çıktı; yapay zeka güvenlik açığı keşfini hızlandırdı",
+          "what": "Immunefi, Kasım ayında blokzincir projelerinde bulunan 37 kritik güvenlik açığını, bir yıl öncesinin altısından raporladı. Bu kusurlardaki on dokuz doğrudan kullanıcı fonlarını tehlikeye koydu. Artış, kısmen akıllı sözleşmelerde ve protokollerde güvenlik zayıflıkları aramak için yapay zeka araçlarının kullanılmasından kaynaklanmaktadır.",
+          "coins": "BTC, ETH, multi",
+          "timeUTC": "2026-12-08 02:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi"
+        }
+      ],
+      "Business and treasury": [
+        {
+          "headline": "Tether, DeFi borç verme ve stablecoin ticaretini genişletmek için Ethena Labs'a yatırım yapacak",
+          "what": "Tether, DeFi protokolü 2027 başlarında USDT destekli kurumsal borç verme işini başlatmaya hazırlanırken Ethena Labs'a yatırım yapacağını duyurdu. Ortaklık, Tether'in altın destekli token'ını (USDT) yeni borç verme ve getiri stratejilerine genişletecek.",
+          "coins": "USDT",
+          "timeUTC": "2026-12-08 09:43 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Federal Funds Rate decision (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Bitcoin ve altcoin'leri güçlü şekilde hareket ettiriyor. Piyasa %4,00'den %4,25'e oranında bir artış fiyatlandırıyor."
+    },
+    {
+      "event": "FOMC Economic Projections (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Kripto'yu güçlü şekilde hareket ettiriyor. Oran görünümü üzerine ileri rehberlik Bitcoin ve altcoin'lerde oynaklık sürüyor."
+    },
+    {
+      "event": "FOMC Statement (Wednesday 09 Dec, 19:00 UTC)",
+      "typicalReaction": "Bitcoin ve altcoin'leri güçlü şekilde hareket ettiriyor. Piyasa, enflasyon, istihdam veya politika pozisyonunda dilsel değişimleri izliyor."
+    },
+    {
+      "event": "FOMC Press Conference (Wednesday 09 Dec, 19:30 UTC)",
+      "typicalReaction": "Bitcoin ve altcoin'leri güçlü şekilde hareket ettiriyor. Fed Başkanı'nın tonu ve Soru-Cevap, ilk karar tepkisini güçlendirebilir veya yumuşatabiliyor."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Finansman oranı",
+      "definition": "Perpétüel vadeli işlemlerde uzun ve kısa pozisyon tutan yatırımcılar arasında periyodik ödeme. Finansman oranı negatif olduğunda, kısa satıcılar uzun posisyon sahiplerine ödeme yapar; bu aşağı yönlü piyasayı işaret eder. Yıllıklandırılmış finansman oranları, mevcut oranın yıllık eşdeğerini gösterir."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Tüm yatırımcılar arasında henüz kapatılmamış (alınan ama kapatılmamış) vadeli işlem sözleşmelerinin toplam değeri. Açık pozisyon düştüğünde, yatırımcılar pozisyonlarını kapatıyor; yükseldiğinde, yeni bahisler açıyor."
+    },
+    {
+      "term": "Açık pozisyon değişimi",
+      "definition": "Belirli bir zaman diliminde (genellikle bir gün) açık pozisyonun artış veya düşüş yüzdesi. Düşen açık pozisyon, genellikle yatırımcıların riski veya inancını azalttığını işaret eder."
+    },
+    {
+      "term": "Uzun/kısa oranı",
+      "definition": "Uzun pozisyon tutan (fiyatın yükseleceğine bahis yapan) yatırımcıların sayısını kısa pozisyon tutanlarla (fiyatın düşeceğine bahis yapan) karşılaştıran oran. 1,0'dan büyük bir oran daha fazla uzun pozisyon anlamına gelir; 1,0'dan küçük, daha fazla kısa pozisyon anlamına gelir."
+    },
+    {
+      "term": "En büyük yatırımcı konumu oranı",
+      "definition": "Sadece bir borsadaki en büyük yatırımcılar arasında uzun/kısa oranı. En büyük hesapların yükselişçü mi yoksa düşüşçü mü olduğunu gösterir ve genellikle küçük yatırımcıların hareketlerine öncülük eder."
+    },
+    {
+      "term": "Alıcı alım/satış oranı",
+      "definition": "Agresif alımın agresif satışa karşı ölçüsü. Talep fiyatından alım yapan veya teklif fiyatından satım yapan yatırımcılar 'alıcıdır'. 1,0'dan büyük bir oran daha agresif alımı anlamına gelir; 1,0'dan küçük, daha agresif satışı anlamına gelir."
+    },
+    {
+      "term": "İşaretleme fiyatı",
+      "definition": "Vadeli işlem sözleşmelerini uzlaştırmak için kullanılan endeks fiyatı. Son ticaret fiyatından farklıdır; ani çöküşleri ve manipülasyonu önlemek için."
+    },
+    {
+      "term": "Piyasa genişliği",
+      "definition": "Belirli bir dönemde daha yüksek işlem gören coinler ve daha düşük işlem gören coinlerin yüzdesi. Yüksek genişlik (%50'nin üzerinde) geniş yükselişçü duygu işaret eder; düşük genişlik geniş düşüşçü duygu işaret eder."
+    },
+    {
+      "term": "Kuantum sonrası kriptografi",
+      "definition": "Gelecek kuantum bilgisayarlarından saldırılara karşı dirençli olmak için tasarlanan kriptografik algoritmalar. Kuantum bilgisayarlar teorik olarak mevcut RSA ve eliptik eğri şifrelemesini kırabileceğinden, blokzincirler güvenli kalabilmek için yeni imza şemaları geliştiriyor."
+    },
+    {
+      "term": "Tasfiye",
+      "definition": "Hesap marjı gerekli seviyenin altına düştüğü için borsa tarafından zorunlu şekilde kapatılan kaldıraçlı pozisyon. Büyük tasfiyeler keskin fiyat hareketleri tetikleyebilir."
+    },
+    {
+      "term": "Aracı-satıcı",
+      "definition": "Müşteriler adına menkul kıymetler veya varlıklar almak ve satmak için lisanslı geleneksel finansal firma. SEC'nin yeni kuralları mevcut sermaye ve saklama gerekliliklerini kripto'ya genişletiyor."
+    },
+    {
+      "term": "Hazine",
+      "definition": "Bir şirketin bilançosundaki nakit veya varlıkların (Bitcoin gibi) holdingleri; genellikle değer deposu veya enflasyondan korunma olarak tutuluyor."
+    },
+    {
+      "term": "Kâğıt kayıp",
+      "definition": "Hala sahip olduğunuz bir varlık üzerindeki gerçekleşmemiş kayıp. Örneğin, Bitcoin'i 60.000 dolardan aldıysanız ve 47.000 dolara düşerse, 13.000 dolarlık bir kâğıt kaybınız var—ancak sattıktan sonra gerçek bir kayıp olur."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "5079d9e99e010446"
+}
