@@ -1,15 +1,57 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-08T00:05:48.644Z",
-  "count": 174,
+  "generatedAt": "2026-12-09T00:01:18.332Z",
+  "count": 175,
   "counts": {
-    "total": 174,
-    "market": 87,
+    "total": 175,
+    "market": 88,
     "divergence": 87,
-    "degraded": 0
+    "degraded": 1
   },
-  "latest": "2026-12-07",
+  "latest": "2026-12-08",
   "reports": [
+    {
+      "date": "2026-12-08",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -0.18799689414782875,
+        "ETH": -0.9574453334072971
+      },
+      "marketSummary": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
+      "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
+      "newsCount": 0,
+      "topMover": {
+        "symbol": "EDENUSDT",
+        "chgPct": 117.31943031536115
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en"
+      ],
+      "status": "degraded",
+      "degradedReasons": [
+        "2 news feeds failed",
+        "narrative fell back to data-only (CLI-only backend)",
+        "tr report unavailable",
+        "zh report unavailable"
+      ],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-08/summary_2026-12-08.html",
+        "pdf": "reports/2026-12-08/summary_2026-12-08.pdf",
+        "md": "reports/2026-12-08/summary_2026-12-08.md"
+      }
+    },
     {
       "date": "2026-12-07",
       "kind": "market",
