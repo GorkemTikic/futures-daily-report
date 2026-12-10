@@ -1,0 +1,212 @@
+{
+  "oneLine": "Bitcoin and Ethereum recovered above key levels as the Federal Reserve raised rates as expected at 19:00 UTC, while quantum-security concerns receded and the crypto industry pledged mass security upgrades, drawing institutional buyers back into the market.",
+  "caveman": "The Federal Reserve, which is the US central bank, raised the interest rate on Wednesday to 4.25%, which is what everyone expected. Bitcoin went up 6.5% to around $50,400, and Ethereum went up 5.7% to around $1,509. This happened because people were very scared last weekend that artificial intelligence could break the security codes protecting Bitcoin — but on Tuesday and Wednesday, that fear calmed down. More than 80 big crypto companies promised to fix their security against future quantum computers, and experts said the actual threat is not coming right away. Big investment funds also put $632 million into Bitcoin investments this week. Regular stocks went up too: the S&P 500 and Nasdaq both gained a little, and gold went up 1%. It was a good recovery day, not a scary one.",
+  "priceVolumeSummary": "Bitcoin closed near $50,404 across all major venues with tight price agreement. Binance led trading volume at $20.8 billion in Bitcoin futures contracts, roughly double any other exchange.",
+  "positioningSummary": "On Binance, the largest traders favored bullish positions (betting on higher prices) by 1.58 times more than bearish positions, showing confidence despite the Fed rate increase. The aggressive buyer-to-seller ratio was 1.03, meaning buyers slightly outnumbered sellers. Total open interest in Bitcoin futures grew to $5.6 billion at Binance alone. Funding rates stayed small or slightly negative (at Binance, −0.0043% annualized), indicating traders were not over-leveraged or dangerously exposed. Market breadth was solid: 66% of all Binance perpetual contracts rose on the day.",
+  "stocksSummary": "Asian stock markets recorded strong gains on 09 Dec. South Korean semiconductor makers led: SK Hynix +4.6%, Samsung Electronics +3.5%. Hong Kong markets surged with MiniMax up 11%, while AI and chip stocks gained 5–8%. US equities rose modestly: S&P 500 +0.05%, Nasdaq +0.19%. Gold rose 1.0%, reflecting demand for safety assets during market uncertainty. The 10-year Treasury bond fund (IEF) gained 0.43%.",
+  "movers": [
+    {
+      "symbol": "IOTXUSDT",
+      "explanation": "IoTeX token jumped 116%, climbing from $0.0019 to $0.0041. No major news announcement or public cause found explaining the surge.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "explanation": "Allocate token rallied 45% from $0.107 to $0.157. No specific announcement or news event identified on the day.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "explanation": "Zeta Markets token fell 37% from $0.073 to $0.033. No public announcement or news found explaining the sharp decline.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Federal Reserve raises rates to 4.25%, projects further hikes in 2027",
+        "what": "The Federal Reserve voted unanimously to raise its benchmark interest rate by 25 basis points to a range of 4%–4.25% at its final meeting of 2026. Officials also signaled that additional rate hikes may be needed in 2027 if inflation remains elevated above the central bank's 2% target.",
+        "coins": "BTC, ETH, all risk assets",
+        "timeUTC": "19:00 UTC",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "headline": "Crypto industry pledges: 83+ firms commit to post-quantum security roadmaps",
+        "what": "More than 83 cryptocurrency exchanges, custodians, and service providers signed a Blockchain Association letter publicly committing to publish post-quantum security plans. Signatories include Coinbase, Ripple, Solana, and many others. The coordinated pledge signals industry-wide commitment to protect against future quantum-computing threats.",
+        "coins": "BTC, ETH, SOL, XRP, and multiple others",
+        "timeUTC": "~20:07 UTC",
+        "source": "The Block / Blockchain Association",
+        "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+      },
+      {
+        "headline": "Bitcoin ETF inflows return: $632 million in two days as institutional confidence rebuilds",
+        "what": "US spot Bitcoin ETFs recorded approximately $632 million in net inflows on Monday and Tuesday (Dec 8–9) as institutional investors returned after several days of outflows. The buying signals renewed confidence in Bitcoin after quantum-security fears that had depressed prices earlier in the week.",
+        "coins": "BTC",
+        "timeUTC": "Published early Dec 09 (reporting Dec 8–9 activity)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Sen. Lummis introduces quantum-security protections for crypto ETFs",
+          "what": "Outgoing Senator Cynthia Lummis introduced legislation to protect customers' assets in cryptocurrency ETFs amid concerns about future quantum-computing threats. The bill complements the industry-wide security pledges announced the same day.",
+          "coins": "BTC, ETH, broad crypto",
+          "timeUTC": "13:40 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+        },
+        {
+          "headline": "Senate defense bill extends CBDC ban and sets quantum-security deadlines",
+          "what": "New US defense legislation would extend the ban on a federal central bank digital currency to 2031 and establish quantum-security deadlines for government systems. The bill also restricts insider trading by military and intelligence personnel using digital assets.",
+          "coins": "USDC, broad regulation",
+          "timeUTC": "09 Dec",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill"
+        },
+        {
+          "headline": "French lawmakers propose jail terms for privacy coins and crypto mixers",
+          "what": "French legislators proposed new legislation that would criminalize transactions using privacy-enhancing cryptocurrencies and mixing services, and require self-custody wallet holders to declare holdings over €50,000.",
+          "coins": "ZEC (Zcash), Monero, privacy tokens",
+          "timeUTC": "09 Dec",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+        },
+        {
+          "headline": "SEC approves no-action letter for Fiat Chain's utility token (WIT)",
+          "what": "The SEC declined to recommend enforcement action against the Fiat Chain Foundation's Work and Influence token (WIT) following a no-action letter request. The token allows holders to vote on governance issues without registering as a security.",
+          "coins": "WIT (Fiat Chain token)",
+          "timeUTC": "12:04 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance patches security flaw exposing users' real-time trades and positions",
+          "what": "Binance disclosed and immediately fixed a security vulnerability that allowed unauthorized users to view other traders' open positions and transactions in real time. The exchange confirmed no customer funds were compromised and that the flaw was patched immediately upon discovery.",
+          "coins": "All",
+          "timeUTC": "11:00 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665"
+        },
+        {
+          "headline": "Coinbase expands credit-card rewards program to include stocks and crypto",
+          "what": "Coinbase extended its Coinbase One credit card rewards beyond Bitcoin, allowing cardholders to earn points redeemable for stocks, cash, or other supported cryptocurrencies. This marks the first time equities have been included in the platform's rewards universe.",
+          "coins": "BTC and all supported crypto",
+          "timeUTC": "10:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656"
+        },
+        {
+          "headline": "Broadridge pilots tokenized stock ownership for employee shareholders",
+          "what": "The fintech company announced a pilot program allowing registered shareholders to hold tokenized versions of company shares on a blockchain while retaining full ownership and voting rights. The company plans to expand the pilot to all shareholders.",
+          "coins": "Tokenized equities",
+          "timeUTC": "16:04 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Cloudflare FUD incident: service issues conflated with security breach in crypto Twitter",
+          "what": "Cloudflare logged three minor service incidents on 09 Dec, while a parody social-media profile falsely claimed insider knowledge of a security breach. Crypto Twitter amplified unverified breach rumors, driving the company's stock down 5% before markets opened. Cloudflare clarified no security breach occurred.",
+          "coins": "None specific (affects infrastructure)",
+          "timeUTC": "09 Dec",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "CryptoQuant: Bitcoin price direction depends on quantum-resistance adoption speed",
+          "what": "Analysis firm CryptoQuant released commentary stating that Bitcoin's price outlook will largely depend on how quickly the development community and users adopt quantum-resistant cryptography. The statement reflects ongoing market concern about quantum-computing threats despite industry-wide security pledges.",
+          "coins": "BTC",
+          "timeUTC": "09 Dec afternoon",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Consumer Price Index (CPI) report on Thu 10 Dec at 13:30 UTC — includes Core CPI m/m, Core CPI y/y, CPI m/m, and CPI y/y",
+      "typicalReaction": "HIGH-IMPACT economic data. CPI measures inflation in consumer prices. Beats (higher than forecast) or misses (lower than forecast) often trigger sharp moves in stocks, bonds, the US dollar, and cryptocurrencies, as markets reprice expectations for central bank policy."
+    },
+    {
+      "event": "US Initial Jobless Claims on Thu 10 Dec at 13:30 UTC",
+      "typicalReaction": "HIGH-IMPACT employment data. Weekly job-loss figures signal economic health. Unexpected spikes or drops trigger repricing of economic growth expectations and can move stocks and crypto."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis points",
+      "definition": "A unit equal to 1/100th of one percentage point. Used to describe small interest-rate changes: a 25-basis-point rate hike means a 0.25% increase."
+    },
+    {
+      "term": "Central Bank",
+      "definition": "A country's main bank, responsible for managing interest rates and the money supply. The Federal Reserve is the US central bank."
+    },
+    {
+      "term": "CPI (Consumer Price Index)",
+      "definition": "A measure of how much prices for everyday goods and services (food, rent, gas, etc.) have risen or fallen. Central banks watch CPI closely to decide whether to raise or lower interest rates."
+    },
+    {
+      "term": "ETF (Exchange-Traded Fund)",
+      "definition": "A fund that holds an asset (like Bitcoin, stocks, or gold) and trades on an exchange like a stock. Investors can buy or sell shares of the ETF throughout the trading day."
+    },
+    {
+      "term": "FOMC (Federal Open Market Committee)",
+      "definition": "The group within the Federal Reserve that decides US interest rates and monetary policy. The FOMC meets eight times a year and votes on rate changes."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long positions (bets on higher prices) and those holding short positions (bets on lower prices) on a futures exchange. High funding rates suggest traders are overconfident in one direction."
+    },
+    {
+      "term": "Futures contract",
+      "definition": "An agreement to buy or sell an asset at a fixed price on a future date. Bitcoin futures let traders bet on price movements without owning actual Bitcoin. Also called perpetual contracts or perps."
+    },
+    {
+      "term": "Long position",
+      "definition": "A bet that an asset's price will go up. A trader with a long position on Bitcoin profits if the price rises."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "A measure comparing the total number of traders holding long positions (betting on higher prices) to those holding short positions (betting on lower prices). A ratio above 1 means more traders are bullish; below 1 means more are bearish."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price an exchange uses to calculate profits, losses, and funding payments on futures. It prevents price manipulation by using a formula based on multiple venue prices."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total value of all open futures contracts on an exchange, measured in coins or dollars. Rising OI often signals growing trader activity and confidence; falling OI signals reduced positioning."
+    },
+    {
+      "term": "Quantum computer",
+      "definition": "A type of computer that uses quantum physics to perform calculations far faster than conventional computers. If built to sufficient scale, quantum computers could potentially break the cryptographic codes that currently protect Bitcoin and other blockchains."
+    },
+    {
+      "term": "Short position",
+      "definition": "A bet that an asset's price will go down. A trader with a short position on Bitcoin profits if the price falls."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying versus selling pressure on an exchange. A ratio above 1 means more traders are aggressively buying; below 1 means more are aggressively selling. Aggressive traders are those accepting existing prices rather than waiting for better deals."
+    },
+    {
+      "term": "Top-trader long/short ratio",
+      "definition": "The ratio of long to short positions held by the largest traders on an exchange, rather than all traders combined. It signals whether the biggest money is bullish or bearish."
+    },
+    {
+      "term": "Volatility",
+      "definition": "The rate at which an asset's price moves up or down. High volatility means large, rapid price swings; low volatility means steady, gradual changes."
+    }
+  ],
+  "_source": "cli"
+}

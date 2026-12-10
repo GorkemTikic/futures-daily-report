@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-09T03:06:38.847Z",
-  "count": 175,
+  "generatedAt": "2026-12-10T00:09:59.855Z",
+  "count": 176,
   "counts": {
-    "total": 175,
-    "market": 88,
+    "total": 176,
+    "market": 89,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-08",
+  "latest": "2026-12-09",
   "reports": [
+    {
+      "date": "2026-12-09",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 6.576591620568739,
+        "ETH": 5.655305655305653
+      },
+      "marketSummary": "Bitcoin and Ethereum recovered above key levels as the Federal Reserve raised rates as expected at 19:00 UTC, while quantum-security concerns receded and the crypto industry pledged mass security upgrades, drawing institutional buyers back into the market.",
+      "oneLine": "Bitcoin and Ethereum recovered above key levels as the Federal Reserve raised rates as expected at 19:00 UTC, while quantum-security concerns receded and the crypto industry pledged mass security upgrades, drawing institutional buyers back into the market.",
+      "newsCount": 12,
+      "topMover": {
+        "symbol": "IOTXUSDT",
+        "chgPct": 116.282722513089
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-09/summary_2026-12-09.html",
+        "pdf": "reports/2026-12-09/summary_2026-12-09.pdf",
+        "md": "reports/2026-12-09/summary_2026-12-09.md"
+      }
+    },
     {
       "date": "2026-12-08",
       "kind": "market",

@@ -1,0 +1,212 @@
+{
+  "oneLine": "比特币和以太坊在美联储如期在世界标准时间19:00调升利率后反弹突破关键水平,同时量子计算安全威胁消退,加密产业承诺进行大规模安全升级,吸引机构投资者重新进场。",
+  "caveman": "美国中央银行美联储在周三将利率上调至4.25%,这是大家都预料到的。比特币上涨了6.5%,约为5万400美元,以太坊上涨了5.7%,约为1509美元。这是因为上个周末人们非常害怕人工智能会破坏保护比特币的安全代码——但在周二和周三,这种恐惧平静了下来。超过80家大型加密公司承诺修复他们的安全系统来抵御未来的量子计算机,专家们说真正的威胁不会立即来临。大型投资基金本周也向比特币投资投入了6.32亿美元。常规股票也上涨了:标普500和纳斯达克都小幅上升,黄金上涨了1%。这是美好的反弹日,不是可怕的日子。",
+  "priceVolumeSummary": "比特币在所有主要交易所收盘价接近5万404美元,价格一致性很高。币安以208亿美元的比特币期货合约交易量领先,约为其他任何交易所的两倍。",
+  "positioningSummary": "在币安上,最大的交易者看涨头寸(押注价格上升)是看跌头寸(押注价格下降)的1.58倍,尽管美联储上调了利率,但这显示了信心。激进买家与卖家的比率是1.03,意味着买家略多于卖家。比特币期货的总未平仓头寸在币安单独增长到56亿美元。资金费率保持较小或略微为负(在币安为−0.0043%年化),表明交易者没有过度杠杆化或危险敞口。市场广度良好:币安所有永续合约中66%在当天上升。",
+  "movers": [
+    {
+      "symbol": "IOTXUSDT",
+      "explanation": "IoTeX代币飙升116%,从0.0019美元升至0.0041美元。未发现主要新闻公告或公开原因解释这一涨幅。",
+      "hasCause": false
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "explanation": "Allocate代币上涨45%,从0.107美元升至0.157美元。当天未发现具体公告或新闻事件。",
+      "hasCause": false
+    },
+    {
+      "symbol": "ZETAUSDT",
+      "explanation": "Zeta Markets代币下跌37%,从0.073美元跌至0.033美元。未发现公开公告或新闻解释这一急剧下跌。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "美联储将利率提至4.25%,预计2027年进一步加息",
+        "what": "美联储在2026年最后一次会议上一致投票将基准利率上调25个基点至4%-4.25%。官员们还表示,如果通胀仍高于中央银行2%的目标,2027年可能需要进一步加息。",
+        "coins": "BTC, ETH, all risk assets",
+        "timeUTC": "19:00 UTC",
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "headline": "加密产业承诺:83家以上公司承诺发布后量子计算安全路线图",
+        "what": "超过83家加密货币交易所、托管人和服务提供商签署了区块链协会的信函,公开承诺发布后量子计算安全计划。签署者包括Coinbase、Ripple、Solana等众多其他公司。这一协调一致的承诺表明了整个行业对保护抵御未来量子计算威胁的承诺。",
+        "coins": "BTC, ETH, SOL, XRP, and multiple others",
+        "timeUTC": "~20:07 UTC",
+        "source": "The Block / Blockchain Association",
+        "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+      },
+      {
+        "headline": "比特币ETF流入回升:随着机构信心重建,两天内流入6.32亿美元",
+        "what": "美国现货比特币ETF在周一和周二(12月8-9日)录得约6.32亿美元的净流入,机构投资者在数日流出后重新回归。这种买入信号在本周早些时候因量子安全恐惧而压低价格后,重新恢复了对比特币的信心。",
+        "coins": "BTC",
+        "timeUTC": "Published early Dec 09 (reporting Dec 8–9 activity)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "卢米斯参议员推出加密ETF的量子安全保护",
+          "what": "即将离任的参议员辛西娅·卢米斯在对未来量子计算威胁的担忧中提出了立法,以保护加密货币ETF中客户的资产。该法案补充了同日公布的行业范围的安全承诺。",
+          "coins": "BTC, ETH, broad crypto",
+          "timeUTC": "13:40 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+        },
+        {
+          "headline": "参议院国防法案延长CBDC禁令并设定量子安全期限",
+          "what": "新的美国国防立法将联邦中央银行数字货币禁令延长至2031年,并为政府系统建立量子安全期限。该法案还限制军方和情报人员使用数字资产进行内幕交易。",
+          "coins": "USDC, broad regulation",
+          "timeUTC": "09 Dec",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill"
+        },
+        {
+          "headline": "法国议员提议对隐私币和加密混合器处以监禁",
+          "what": "法国立法者提议了新的立法,将对使用隐私增强型加密货币和混合服务的交易进行刑事处罚,并要求自我托管钱包持有者申报超过5万欧元的持仓。",
+          "coins": "ZEC (Zcash), Monero, privacy tokens",
+          "timeUTC": "09 Dec",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+        },
+        {
+          "headline": "美国证券交易委员会批准Fiat Chain实用代币(WIT)的不诉书",
+          "what": "美国证券交易委员会在收到不诉函申请后,拒绝对Fiat Chain基金会的工作和影响代币(WIT)建议采取执法行动。该代币允许持有者对治理问题进行投票,无需注册为证券。",
+          "coins": "WIT (Fiat Chain token)",
+          "timeUTC": "12:04 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安修补安全漏洞,该漏洞暴露用户实时交易和头寸",
+          "what": "币安披露并立即修复了一个安全漏洞,该漏洞允许未授权用户实时查看其他交易者的未平仓头寸和交易。交易所确认没有客户资金受到损害,该漏洞在发现时立即得到了修补。",
+          "coins": "All",
+          "timeUTC": "11:00 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665"
+        },
+        {
+          "headline": "Coinbase扩展信用卡奖励计划,包括股票和加密货币",
+          "what": "Coinbase将其Coinbase One信用卡奖励扩展到比特币以外,允许持卡人赚取可用于股票、现金或其他支持的加密货币的积分。这是首次将股票纳入平台奖励范围。",
+          "coins": "BTC and all supported crypto",
+          "timeUTC": "10:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656"
+        },
+        {
+          "headline": "Broadridge试点员工股东的代币化股票所有权",
+          "what": "这家金融科技公司宣布了一个试点计划,允许注册股东在区块链上持有公司股份的代币化版本,同时保留完全的所有权和投票权。该公司计划将试点扩展到所有股东。",
+          "coins": "Tokenized equities",
+          "timeUTC": "16:04 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Cloudflare恐慌事件:服务问题与加密Twitter中的安全漏洞混淆",
+          "what": "Cloudflare在12月9日记录了三起轻微服务事件,而一个模仿社交媒体账户虚假声称拥有安全漏洞的内部信息。加密Twitter放大了未经证实的漏洞谣言,在市场开盘前将公司股票下跌5%。Cloudflare澄清未发生安全漏洞。",
+          "coins": "None specific (affects infrastructure)",
+          "timeUTC": "09 Dec",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "CryptoQuant:比特币价格方向取决于量子抗性采用速度",
+          "what": "分析公司CryptoQuant发布了评论,指出比特币的价格前景将在很大程度上取决于开发社区和用户采用抗量子计算密码学的速度。尽管有行业范围的安全承诺,但该声明反映了市场对量子计算威胁的持续关注。",
+          "coins": "BTC",
+          "timeUTC": "09 Dec afternoon",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Consumer Price Index (CPI) report on Thu 10 Dec at 13:30 UTC — includes Core CPI m/m, Core CPI y/y, CPI m/m, and CPI y/y",
+      "typicalReaction": "高影响经济数据。消费者价格指数衡量消费价格中的通货膨胀。好于预期(高于预测)或差于预期(低于预测)通常会导致股票、债券、美元和加密货币的剧烈波动,因为市场重新定价对中央银行政策的预期。"
+    },
+    {
+      "event": "US Initial Jobless Claims on Thu 10 Dec at 13:30 UTC",
+      "typicalReaction": "高影响就业数据。每周失业人数变化反映经济健康状况。意外的大幅增加或下降会触发经济增长预期的重新定价,并可能影响股票和加密货币。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基点",
+      "definition": "等于百分点的百分之一的单位。用于描述小的利率变化:25个基点的加息意味着增加0.25%。"
+    },
+    {
+      "term": "中央银行",
+      "definition": "国家的主要银行,负责管理利率和货币供应量。美联储是美国中央银行。"
+    },
+    {
+      "term": "消费者价格指数(CPI)",
+      "definition": "衡量日常商品和服务(食物、房租、汽油等)价格上升或下跌的指标。中央银行密切关注消费者价格指数,以决定是否提高或降低利率。"
+    },
+    {
+      "term": "交易所交易基金(ETF)",
+      "definition": "持有资产(如比特币、股票或黄金)并在交易所像股票一样交易的基金。投资者可以在整个交易日买卖ETF份额。"
+    },
+    {
+      "term": "联邦公开市场委员会(FOMC)",
+      "definition": "美联储内部决定美国利率和货币政策的小组。联邦公开市场委员会每年召开八次会议,对利率变化进行投票。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "期货交易所中持有做多头寸(押注价格上升)的交易者与持有做空头寸(押注价格下降)的交易者之间的定期付款。高资金费率表明交易者在某个方向过度自信。"
+    },
+    {
+      "term": "期货合约",
+      "definition": "在未来日期以固定价格买入或卖出资产的协议。比特币期货让交易者可以押注价格走势,而无需拥有实际的比特币。也称为永续合约。"
+    },
+    {
+      "term": "做多头寸",
+      "definition": "押注资产价格会上升。如果价格上升,拥有比特币做多头寸的交易者会获利。"
+    },
+    {
+      "term": "多空比",
+      "definition": "衡量持有做多头寸(押注价格上升)的交易者总数与持有做空头寸(押注价格下降)的交易者的比较。比率高于1表示更多交易者看涨;低于1表示更多交易者看跌。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "交易所用来计算期货利润、损失和资金支付的参考价格。它通过使用基于多个交易场所价格的公式来防止价格操纵。"
+    },
+    {
+      "term": "未平仓头寸(OI)",
+      "definition": "交易所上所有未平仓期货合约的总价值,以硬币或美元计量。上升的未平仓头寸通常表明交易者活动和信心增加;下降的未平仓头寸表示头寸减少。"
+    },
+    {
+      "term": "量子计算机",
+      "definition": "一种使用量子物理进行计算的计算机,其计算速度远快于传统计算机。如果建立足够规模,量子计算机可能会破坏目前保护比特币和其他区块链的密码代码。"
+    },
+    {
+      "term": "做空头寸",
+      "definition": "押注资产价格会下降。如果价格下降,拥有比特币做空头寸的交易者会获利。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "交易所上激进买入与卖出压力的衡量。比率高于1表示更多交易者积极买入;低于1表示更多交易者积极卖出。激进交易者是指接受现有价格而不是等待更好交易的交易者。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所上最大交易者持有的做多头寸与做空头寸的比率,而不是所有交易者合并。它表明最大的资金是看涨还是看跌。"
+    },
+    {
+      "term": "波动率",
+      "definition": "资产价格上升或下降的速率。高波动率意味着价格大幅快速波动;低波动率意味着稳定的渐进变化。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "4b2f26af31f9f606"
+}
