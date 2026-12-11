@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-10T00:09:59.855Z",
-  "count": 176,
+  "generatedAt": "2026-12-11T02:47:39.611Z",
+  "count": 177,
   "counts": {
-    "total": 176,
-    "market": 89,
+    "total": 177,
+    "market": 90,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-09",
+  "latest": "2026-12-10",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-10",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -6.942273048322724,
+        "ETH": -4.026872316743519
+      },
+      "marketSummary": "Bitcoin crashed 6.94% and Ethereum dropped 4.02% on December 10 as sticky US inflation data and quantum-security worries triggered a broad selloff across crypto and traditional markets.",
+      "oneLine": "Bitcoin crashed 6.94% and Ethereum dropped 4.02% on December 10 as sticky US inflation data and quantum-security worries triggered a broad selloff across crypto and traditional markets.",
+      "newsCount": 24,
+      "topMover": {
+        "symbol": "SHELLUSDT",
+        "chgPct": 56.958450988301735
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-10/summary_2026-12-10.html",
+        "pdf": "reports/2026-12-10/summary_2026-12-10.pdf",
+        "md": "reports/2026-12-10/summary_2026-12-10.md"
+      }
+    },
     {
       "date": "2026-12-09",
       "kind": "market",

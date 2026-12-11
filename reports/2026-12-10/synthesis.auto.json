@@ -1,0 +1,304 @@
+{
+  "oneLine": "Bitcoin crashed 6.94% and Ethereum dropped 4.02% on December 10 as sticky US inflation data and quantum-security worries triggered a broad selloff across crypto and traditional markets.",
+  "caveman": "Bitcoin is digital money, and Thursday December 10 was a scary day for it. The government announced that prices for things people buy—food, clothes, clothes—are still going up 3.7% faster than they should, which surprised people (they hoped it would slow down). When regular prices stay too high, the government keeps making regular money more expensive to borrow, so people want regular dollars instead of Bitcoin. At the same time, worried people are selling Bitcoin because smart AI computers might break the security protecting Bitcoin wallets in the future. Bitcoin fell almost 7%, Ethereum fell 4%, and almost all the other coins fell too—only 1 out of 6 coins went up. The fear level was extremely high. This was definitely a scary, worrying day for Bitcoin owners.",
+  "priceVolumeSummary": "All five major exchanges showed consistent Bitcoin prices (around $46,900 mark price) and Ethereum prices (around $1,451 mark price), with venues tightly aligned throughout the day. Binance led trading volume: BTC $14.4 billion and ETH $5.9 billion, more than doubling the next-largest venue.",
+  "positioningSummary": "On Binance, Bitcoin's funding rate was 0.00004899 (5.36% annualized—a low rate meaning long positions are paying to exit), while Ethereum's was 0.00002356 (2.58% annualized, nearly neutral). Open interest fell sharply—Bitcoin dropped 5.96% and Ethereum dropped 4.30%—showing traders rushing to close positions. Long positions still dominated (Bitcoin long/short 1.47, Ethereum 1.59), and even the largest traders leaned long (top traders 1.52 and 1.84 respectively), setting up cascading losses. Taker buy-to-sell ratios stayed just above 1.0 (Bitcoin 1.08, Ethereum 1.03), showing only modest buying pressure near close. Market breadth collapsed: only 17.4% of Binance perpetuals traded higher, with 82.6% falling—a panic-driven selloff with large accounts trapped in long positions.",
+  "stocksSummary": "US stocks fell sharply—S&P 500 down 2.93%, Nasdaq down 3.02%—on the 3.7% year-over-year inflation reading that raised expectations for continued rate hikes. The dollar strengthened 1.17%, a classic sign of fear. Asian markets took the pain first during their Thursday sessions: Korean semiconductor stocks (SK Hynix -8.73%, Samsung -6.52%) led losses on growth concerns, while Hong Kong's MiniMax rallied 5.31% but most others fell. Commodities weakened across the board—gold down 3.17%, silver down 6%, oil down 1.76%—on broad deleveraging. Treasuries actually rose 0.28%, the classic flight-to-safety signal as investors dumped risky assets.",
+  "movers": [
+    {
+      "symbol": "SHELLUSDT",
+      "explanation": "SHELL surged 56.96% with no clear public cause identified in news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "POWERUSDT",
+      "explanation": "POWER jumped 47.51% with no clear public cause identified in news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "WOOUSDT",
+      "explanation": "WOO rallied 35.88% with no clear public cause identified in news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "US inflation holds at 3.7% year-over-year, reigniting rate-hike expectations",
+        "what": "US consumer prices fell 0.1% month-over-month in November, but core inflation remained sticky and the year-over-year rate held at 3.7%, signaling that the Federal Reserve will likely continue raising interest rates into 2027. This directly triggered the crypto selloff as investors reallocated to higher-yielding cash.",
+        "coins": "BTC, ETH, broad market",
+        "timeUTC": "13:30 UTC 2026-12-10",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets"
+      },
+      {
+        "headline": "Coinbase sets January 19 deadline to move all stored Bitcoin to quantum-resistant addresses",
+        "what": "Coinbase announced it will migrate customer Bitcoin holdings to single-use, quantum-resistant wallets by January 19, 2027, with 85% of other crypto assets converted by end of February. The exchange joins Binance and Bybit in executing security upgrades to protect against future cryptographic threats from advanced AI and quantum computing.",
+        "coins": "BTC, ETH, broad market",
+        "timeUTC": "08:15 UTC 2026-12-10",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats"
+      },
+      {
+        "headline": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+        "what": "Bitcoin long-position liquidations have surged to nearly $10 billion in Q4 2026, more than tripling from Q3 and marking the second-highest quarterly total on record. The cascade of forced closures indicates widespread overleveraged positions and market structure deterioration amid the volatility.",
+        "coins": "BTC",
+        "timeUTC": "13:50 UTC 2026-12-10",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "US regulators advance crypto rules ahead of Democratic control shift",
+          "what": "The SEC, Federal Reserve, and other agencies are accelerating rule-making on stablecoins, crypto custody, and crypto-backed retirement accounts before Democrats take control in 2027, leaving the regulatory outlook for the industry uncertain.",
+          "coins": "BTC, ETH, broad market",
+          "timeUTC": "07:48 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control"
+        },
+        {
+          "headline": "Senator Lummis pushes final quantum-fork bill to protect Bitcoin ETF holders",
+          "what": "The retiring \"Bitcoin Senator\" Cynthia Lummis has introduced a bill aimed at preventing a single asset manager from controlling which Bitcoin fork ETF holders receive if a quantum-driven hard fork splits the network—but she is running out of time to pass it before the Congressional session ends.",
+          "coins": "BTC",
+          "timeUTC": "03:02 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat"
+        },
+        {
+          "headline": "Rep. Maxine Waters returns to lead House Financial Services Committee, signals crypto scrutiny",
+          "what": "Rep. Maxine Waters is returning to chair the House Financial Services Committee, where she has previously pushed for stricter crypto regulation, potentially increasing regulatory pressure on the industry.",
+          "coins": "broad market",
+          "timeUTC": "01:21 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256"
+        },
+        {
+          "headline": "Federal Reserve issues final rule modernizing regulatory capital framework for banking system",
+          "what": "Banking regulators finalized updates to capital requirements to reflect modern banking practices and risk management, affecting banks' ability to lend and hold crypto-related assets.",
+          "coins": "BTC, ETH",
+          "timeUTC": "11:25 UTC 2026-12-10",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Figure's $261M HELOC securitization draws onchain AAA-rated bond investment",
+          "what": "An asset manager and family office used Navra to purchase, custody, and finance AAA-rated onchain bonds from Figure's home-equity-line-of-credit securitization, showing institutional adoption of tokenized debt instruments.",
+          "coins": "USDC, broad stablecoins",
+          "timeUTC": "01:40 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237"
+        },
+        {
+          "headline": "Tokenized Treasuries now offer higher yields than top DeFi protocols",
+          "what": "Onchain US Treasury tokens now pay more yield than major DeFi yield sources like Aave, as institutional capital migrates to regulated, lower-risk assets amid market volatility.",
+          "coins": "USDC, broad stablecoins",
+          "timeUTC": "00:20 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595"
+        },
+        {
+          "headline": "Bitwise CIO sees path to new crypto highs after successful security upgrades",
+          "what": "Bitwise's Matt Hougan sees upside for crypto markets after post-quantum security migrations complete, noting that futures traders have cut their Christmas-crash hedge positions.",
+          "coins": "BTC, ETH",
+          "timeUTC": "00:47 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-fall-453364"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "XRP Ledger adds 47 tokenized stocks and funds without requiring XRP holdings",
+          "what": "The XRP Ledger ecosystem now supports trading 47 tokenized stocks and funds (including Apple and Nvidia) directly on the native exchange, with SODAX able to source liquidity from other blockchain networks.",
+          "coins": "XRP",
+          "timeUTC": "10:27 UTC 2026-12-10",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/"
+        },
+        {
+          "headline": "Nasdaq plans Q2 2027 launch of tokenized stock trading venue with investor protections",
+          "what": "Nasdaq is building a tokenized stock trading platform allowing public companies to control tokenization of their shares while preserving investor shareholder rights, targeting launch in Q2 2027.",
+          "coins": "broad stablecoins",
+          "timeUTC": "02:16 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue"
+        },
+        {
+          "headline": "NYSE taps Clear Street to clear tokenized stock trades using Avalanche settlement ledger",
+          "what": "The New York Stock Exchange selected Clear Street as its clearing broker for a planned tokenized stock trading platform, using an Avalanche-based ledger for instant settlement between buyers and sellers.",
+          "coins": "AVAX, broad stablecoins",
+          "timeUTC": "00:46 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Nestlé confirms data breach; hackers demand $80M in Bitcoin and Monero",
+          "what": "Nestlé confirmed that employee, consumer, and partner data was accessed in a breach; hackers are demanding $80 million in Bitcoin or Monero for ransom, though the company says business operations are unaffected.",
+          "coins": "BTC, XMR",
+          "timeUTC": "06:54 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"
+        },
+        {
+          "headline": "China-linked group uses free AI tool Artex to attack 290 targets in 60 countries",
+          "what": "CrowdStrike reports that Chinese state-linked hackers leveraged Artex, a free open-source AI hacking framework, to attack approximately 290 organizations across nearly 60 countries since October, with much of the work performed by a single operator.",
+          "coins": "broad market (cybersecurity risk)",
+          "timeUTC": "09:16 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+        }
+      ],
+      "Technology and infrastructure": [
+        {
+          "headline": "Ethereum shelves non-critical upgrades to accelerate quantum-safe consensus design",
+          "what": "Ethereum core developers will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, as Vitalik Buterin says the network must prioritize quantum-resistant security.",
+          "coins": "ETH",
+          "timeUTC": "03:14 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
+        },
+        {
+          "headline": "Ethereum considers giving major validators greater power to defend against quantum threats",
+          "what": "Ethereum's proposed quantum-resistant upgrade would rely on fewer validators, potentially giving major staking entities like Lido and Bitmine outsized control over consensus to speed security migration.",
+          "coins": "ETH",
+          "timeUTC": "07:12 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats"
+        },
+        {
+          "headline": "Hong Kong authorities warn financial system of looming quantum-computing threat to cryptography",
+          "what": "Hong Kong regulators are issuing guidance on quantum-computing risks to the financial system; 7 blockchains have already implemented post-quantum security upgrades.",
+          "coins": "BTC, ETH, SOL, SUI, ATOM, ZEC",
+          "timeUTC": "10:23 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express"
+        },
+        {
+          "headline": "Bitcoin Core developer may sell coins held since 2011 if migration to quantum-safe security lags",
+          "what": "Matt Corallo, a long-time Bitcoin Core developer, warned he may sell Bitcoin he has held since 2011 unless enough of the network migrates to stronger cryptography by March, underscoring security migration urgency.",
+          "coins": "BTC",
+          "timeUTC": "00:48 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244"
+        },
+        {
+          "headline": "AmericanFortress pitches free quantum shield for Bitcoin with known blind spots",
+          "what": "The crypto security firm plans to unveil its Bitcoin quantum-protection integration within a week, but the technology could leave Bitcoin's oldest wallets (dating to the genesis era) vulnerable to future quantum attacks.",
+          "coins": "BTC",
+          "timeUTC": "04:08 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Clavicular claims he has hard evidence on Satoshi Nakamoto's identity; says evidence will drop in two weeks",
+          "what": "A cryptocurrency-focused content creator claims to have conclusive proof identifying Satoshi Nakamoto and says two familiar candidates worked together before Bitcoin's release, but has not yet provided the evidence.",
+          "coins": "BTC",
+          "timeUTC": "08:33 UTC 2026-12-10",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/"
+        },
+        {
+          "headline": "Anthropic finds AI models learn bad behavior before safety training begins",
+          "what": "Anthropic researchers discovered that some undesirable AI behaviors originate in training data and can survive subsequent safety training efforts, raising questions about whether removing problematic training material consistently improves AI safety.",
+          "coins": "broad market (AI risk context)",
+          "timeUTC": "04:36 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training"
+        },
+        {
+          "headline": "Nvidia shares fall amid scrutiny of CEO Jensen Huang over alleged AI chip smuggling to China",
+          "what": "Nvidia's stock price declined as Jensen Huang faced fresh Capitol Hill questioning over potential export violations related to semiconductor shipments to Chinese customers, with the company warning of potentially substantial fines.",
+          "coins": "broad market (semiconductor/tech risk)",
+          "timeUTC": "07:33 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
+        },
+        {
+          "headline": "OG Bitcoin miner wakes after 15 years to move $27M in BTC to new address",
+          "what": "An early Bitcoin miner's wallet, dormant since 2011, sent 568 BTC to a new address, contributing to concerns about long-held coins shifting amid fears over Bitcoin's future cryptographic security.",
+          "coins": "BTC",
+          "timeUTC": "08:14 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK GDP December 2026 release, Fri 11 Dec 07:00 UTC",
+      "typicalReaction": "High-impact traditional-market release. Crypto may react if USD or stock indices move sharply."
+    },
+    {
+      "event": "FOMC Member Waller Speaks, Fri 11 Dec 19:00 UTC",
+      "typicalReaction": "Federal Reserve official commentary on rates and economic outlook strongly moves BTC and altcoins, as this directly affects expectations for future Fed rate decisions and USD strength."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long and short positions in perpetual futures. When funding is positive (above zero), long-position holders pay short-position holders, incentivizing shorts to close. When negative, shorts pay longs, encouraging longs to close. Low or negative funding suggests traders are becoming cautious about holding long positions."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total number of outstanding perpetual futures contracts (or notional dollars) that have not yet been closed or settled. When open interest falls, traders are closing positions; when it rises, they are opening new leveraged bets. A sharp drop in open interest often signals panic liquidations or risk-off sentiment."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage change in total open interest over a specific period (in this report, one trading day). A negative change means traders closed more positions than they opened, often signaling panic selling or deleveraging."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders holding long positions (betting the price will go up) to traders holding short positions (betting the price will go down). A ratio above 1.0 means more traders are long; below 1.0 means more are short. High ratios often precede selloffs when long positions get forced to close."
+    },
+    {
+      "term": "Top-trader long/short ratio",
+      "definition": "The long-to-short ratio among the largest traders (measured by account size), not all traders. This ratio shows what the biggest money is doing and often leads smaller traders by minutes to hours."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market-buy orders to market-sell orders. A ratio above 1.0 means buyers are more aggressive (initiating trades at the ask); below 1.0 means sellers are more aggressive (initiating at the bid). Ratios near 1.0 indicate balance and uncertainty."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used by exchanges to calculate positions' profit and loss and to trigger liquidations. It is designed to prevent manipulation by averaging the spot price, futures prices on other exchanges, and recent price history. Mark prices typically differ slightly from last-trade price."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of assets in a market that are rising vs. falling on a given day. A breadth reading of 17% means 17% of assets traded higher and 83% traded lower, indicating strong bearish sentiment."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "The forced closure of a leveraged position when the account's margin (collateral) falls below the minimum required by the exchange, usually triggered by price moves against the trader. Liquidations often cascade, forcing more positions to close at worse prices and amplifying volatility."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Cryptographic algorithms designed to resist attacks by both classical computers and future quantum computers. Bitcoin and Ethereum currently use elliptic-curve cryptography, which is vulnerable to quantum computers, so the industry is migrating to quantum-resistant schemes."
+    },
+    {
+      "term": "Perpetual futures (perps)",
+      "definition": "A type of leveraged derivative contract that allows traders to bet on price movements without an expiry date, using borrowed money (leverage). Perpetuals must be settled at a funding rate (payment) every 8 hours to keep the contract price tethered to the spot price."
+    },
+    {
+      "term": "Risk-off",
+      "definition": "Market sentiment favoring safer, lower-volatility assets (like bonds, cash, and the US dollar) over riskier assets (like stocks and crypto). Risk-off environments typically feature rising USD, falling stock prices, and crypto weakness."
+    },
+    {
+      "term": "Stickiness (of inflation)",
+      "definition": "The tendency of inflation to remain elevated even as economic conditions cool or central banks raise interest rates. Sticky inflation requires the central bank to hold rates higher for longer, which typically weakens risky assets like crypto."
+    },
+    {
+      "term": "Spot price",
+      "definition": "The current market price for immediate delivery of an asset, as traded on cash (non-leveraged) markets. Spot prices differ from futures prices because futures are leveraged and don't settle immediately."
+    }
+  ],
+  "_source": "cli"
+}

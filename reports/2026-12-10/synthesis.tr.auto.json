@@ -1,0 +1,305 @@
+{
+  "oneLine": "Bitcoin %6.94 düştü, Ethereum %4.02 düştü 10 Aralık'ta ABD enflasyon verileri ve kuantum güvenliği endişeleri geniş bir satış gerçekleştirerek kripto ve geleneksel piyasalarda tetikledi.",
+  "caveman": "Bitcoin dijital paradır ve 10 Aralık Perşembe günü Bitcoin için korkutucu bir gündü. Hükümet duyurdu ki insanların satın aldığı şeyler (yemek, elbise) hala gerekenden %3,7 daha hızlı pahalılaşıyor ve insanlar bunu yavaşlayacağını umuyorlardı ama böyle olmadı. Fiyatlar yüksek kaldığında, hükümet normal parayı (doları) ödünç almayı daha pahalı hale getiriyor, o zaman insanlar Bitcoin yerine dolar istiyor. Aynı zamanda gelecekte akıllı yapay zeka bilgisayarları Bitcoin cüzdanlarını koruyan güvenliği kırabileceği endişesiyle insanlar Bitcoin satıyor. Bitcoin neredeyse %7 düştü, Ethereum %4 düştü, hemen hemen tüm diğer paralar da düştü ve sadece 6 paranın 1 tanesi yükseldi. Korku çok çok yüksekti. Bu kesinlikle Bitcoin sahipleri için korkutucu ve endişeli bir gündü.",
+  "priceVolumeSummary": "Beş büyük borsanın tümü Bitcoin için tutarlı fiyatlar (mark fiyatı yaklaşık 46.900 dolar) ve Ethereum için tutarlı fiyatlar (mark fiyatı yaklaşık 1.451 dolar) gösterdi, tüm borsalar gün boyunca sıkı uyum içinde kaldı. Binance ticaret hacminde öncü konumdaydı: BTC 14.4 milyar dolar ve ETH 5.9 milyar dolar, ikinci sıradaki borsanın iki katından fazla hacim.",
+  "positioningSummary": "Binance'de Bitcoin'in finansman oranı 0.00004899 idi (yıllıklandırılmış %5.36 - uzun pozisyonlar çıkmak için para ödeyip ayrıldığını gösteren düşük bir oran), Ethereum'unki 0.00002356 idi (yıllıklandırılmış %2.58, neredeyse nötr). Açık faiz keskin düştü - Bitcoin %5.96 ve Ethereum %4.30 düştü - tüccarların pozisyonlarını kapatmak için acele ettiğini gösteriyor. Uzun pozisyonlar yine de baskın kalmıştı (Bitcoin long/short 1.47, Ethereum 1.59), en büyük tüccarlar bile long taraftaydı (en büyük tüccarlar 1.52 ve 1.84), bu da basamaklı kayıpları ayarlı hale getirdi. Taker alış-satış oranları 1.0'ın biraz üstünde kaldı (Bitcoin 1.08, Ethereum 1.03), kapanışa yakın sadece mütevazı alış basıncı gösteriyor. Pazar genişliği çökmüştü: Binance perpetual işlemlerinin sadece %17.4'ü yükselmişti, %82.6'sı düşmüştü - panik tarafından yönlendirilen satış, büyük hesaplar uzun pozisyonlarda sıkışmış.",
+  "stocksSummary": "ABD hisse senetleri keskin düştü - S&P 500 %2.93 aşağı, Nasdaq %3.02 aşağı - devam eden faiz artışı beklentilerini yükselten %3.7 yıllık enflasyon okumasında. Dolar %1.17 güçlendi, bu klasik bir korku işareti. Asya pazarları Perşembe oturumlarında baskıyı başta hissetti: Kore yariiletken hisseleri (SK Hynix -%8.73, Samsung -%6.52) büyüme endişeleri nedeniyle kayıplara liderlik etti, Hong Kong'un MiniMax %5.31 yükselmişken diğer çoğu düştü. Emtialar her yönde zayıfladı - altın -%3.17, gümüş -%6, petrol -%1.76 - geniş kaldıraç azalması nedeniyle. Hazine tahvilleri aslında %0.28 yükseldi, yatırımcılar riskli varlıkları satarken klasik güvenç göstergesi olarak.",
+  "movers": [
+    {
+      "symbol": "SHELLUSDT",
+      "explanation": "SHELL %56.96 sıçradı, haberlerde açık ve belirli bir kamu nedeni saptanamamıştır.",
+      "hasCause": false
+    },
+    {
+      "symbol": "POWERUSDT",
+      "explanation": "POWER %47.51 yükseldi, haberlerde açık ve belirli bir kamu nedeni saptanamamıştır.",
+      "hasCause": false
+    },
+    {
+      "symbol": "WOOUSDT",
+      "explanation": "WOO %35.88 ralli yaptı, haberlerde açık ve belirli bir kamu nedeni saptanamamıştır.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "ABD enflasyonu %3.7'de sabit kaldı, faiz artışı beklentilerini canlandırdı",
+        "what": "ABD tüketici fiyatları Kasım'da aylık %0.1 düştü ama çekirdek enflasyon yüksek kaldı ve yıllık oran %3.7'de sabit, Federal Rezerv'in 2027'ye kadar faiz artışına devam edeceğini gösteriyor. Bu doğrudan kripto satışını tetikledi çünkü yatırımcılar daha yüksek getiri veren nakite yöneldiler.",
+        "coins": "BTC, ETH, broad market",
+        "timeUTC": "13:30 UTC 2026-12-10",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets"
+      },
+      {
+        "headline": "Coinbase, tüm depolanmış Bitcoin'i kuantum dirençli adreslere taşımak için 19 Ocak tarihini belirledi",
+        "what": "Coinbase, müşteri Bitcoin holdinglerini 19 Ocak 2027'ye kadar tek kullanımlı, kuantum dirençli cüzdanlara taşıyacağını, diğer kripto varlıkların %85'ini şubat sonuna kadar dönüştüreceğini duyurdu. Borsa, Binance ve Bybit'le birlikte ileri yapay zeka ve kuantum bilgisayarlarının gelecekteki şifreli tehditlerinden korunmak için güvenlik yükseltmeleri uygulayan borsalar arasında yer aldı.",
+        "coins": "BTC, ETH, broad market",
+        "timeUTC": "08:15 UTC 2026-12-10",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats"
+      },
+      {
+        "headline": "Bitcoin uzun pozisyon tasfiyesi 4. çeyrekte 10 milyar dolara yaklaştı, kayıt kıran ikinci en yüksek çeyrektedir",
+        "what": "Bitcoin uzun pozisyon tasfiyesi 2026'nın 4. çeyreğinde 10 milyara yaklaştı ve 3. çeyrekten üç kattan fazla arttı, kayıt kıran ikinci en yüksek çeyrek toplamı oldu. Zorunlu kapanışların kaskadı geniş kaldıraçlı pozisyonları ve pazar yapısının kötüleşmesini gösteriyor.",
+        "coins": "BTC",
+        "timeUTC": "13:50 UTC 2026-12-10",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "ABD düzenleyicileri Demokratik kontrol değişikliğinden önce kripto kurallarını hızlandırıyor",
+          "what": "SEC, Federal Rezerv ve diğer kurumlar Demokratlar 2027'de kontrol aldığında stablecoin'ler, kripto saklama ve kripto-destekli emeklilik hesapları hakkında kural belirleme işini hızlandırıyor ve sektör için düzenleyici görünüm belirsiz kalıyor.",
+          "coins": "BTC, ETH, broad market",
+          "timeUTC": "07:48 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control"
+        },
+        {
+          "headline": "Senatör Lummis, Bitcoin ETF sahiplerini korumak için son kuantum fork tasarısını gündeme getiriyor",
+          "what": "Emekli 'Bitcoin Senatörü' Cynthia Lummis, kuantum-güçlü bir hard fork ağı bölerse tek bir varlık yöneticisinin Bitcoin fork ETF sahiplerinin hangi varlığı alacağını kontrol etmesini önlemek için tasarılmış bir tasarı sundu ama Kongre oturumu sona ermeden onu geçmek için zamanı kalmıyor.",
+          "coins": "BTC",
+          "timeUTC": "03:02 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat"
+        },
+        {
+          "headline": "Temsilci Maxine Waters, Meclis Mali Hizmetler Komitesi başkanlığına dönüyor, kripto denetimini ima ediyor",
+          "what": "Temsilci Maxine Waters, daha önce daha sıkı kripto düzenlemesi için baskı yaptığı Meclis Mali Hizmetler Komitesi'nin başkanlığını alarak döndü ve sektöre karşı düzenleyici baskıyı artırabilir.",
+          "coins": "broad market",
+          "timeUTC": "01:21 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256"
+        },
+        {
+          "headline": "Federal Rezerv, bankacılık sistemi için düzenleyici sermaye çerçevesini modernize etme nihai kuralını yayınlıyor",
+          "what": "Bankacılık düzenleyicileri modern bankacılık uygulamalarını ve risk yönetimini yansıtmak için sermaye gerekliliklerinde güncelleme finalize etti, bankaların borç verme ve kripto ilişkili varlıkları tutma kabiliyetini etkiledi.",
+          "coins": "BTC, ETH",
+          "timeUTC": "11:25 UTC 2026-12-10",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Figure'ın 261M $ HELOC menkul kıymetleştirmesi zincir üstü AAA-derecelendirilmiş tahvil yatırımı çekiyor",
+          "what": "Bir varlık yöneticisi ve aile ofisi, Figure'ın ev sermayesi kredi menkul kıymetleştirmesinden AAA-derecelendirilmiş zincir üstü tahvilleri satın almak, saklamak ve finansman sağlamak için Navra'yı kullandı ve token leştirilmiş borç enstrümanlarının kurumsal benimsemesini gösterdi.",
+          "coins": "USDC, broad stablecoins",
+          "timeUTC": "01:40 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237"
+        },
+        {
+          "headline": "Token leştirilmiş Hazine Tahvilleri artık en iyi DeFi protokollerinden daha yüksek getiri sunuyor",
+          "what": "Zincir üstü ABD Hazine Token'leri artık Aave gibi başlıca DeFi getiri kaynakları daha fazla getiri sağlıyor, çünkü kurumsal sermaye pazar oynaklığının ortasında düzenlenmiş ve daha düşük risk varlıklara göç ediyor.",
+          "coins": "USDC, broad stablecoins",
+          "timeUTC": "00:20 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595"
+        },
+        {
+          "headline": "Bitwise CIO, başarılı güvenlik yükseltmelerinden sonra yeni kripto yüksekliklerine giden yolu görüyor",
+          "what": "Bitwise'ın Matt Hougan, kuantum sonrası güvenlik göçleri tamamlandıktan sonra kripto pazarları için yükseliş görüyor ve türev tüccarlarının Noel çöküş korunma pozisyonlarını kestiğini belirtiyor.",
+          "coins": "BTC, ETH",
+          "timeUTC": "00:47 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-fall-453364"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "XRP Ledger, XRP tutma gerektirmeden 47 token leştirilmiş hisse senetleri ve fondları ekliyor",
+          "what": "XRP Ledger ekosistemi artık native borsada 47 token leştirilmiş hisse senedi ve fonu (Apple ve Nvidia dahil) işlem görmesini destekliyor ve SODAX diğer blockchain ağlarından likidite kaynağı yapabiliyor.",
+          "coins": "XRP",
+          "timeUTC": "10:27 UTC 2026-12-10",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/"
+        },
+        {
+          "headline": "Nasdaq, 2027 Q2'de yatırımcı korumalarıyla token leştirilmiş hisse senedi ticaret mekanı başlatmayı planlıyor",
+          "what": "Nasdaq, açık şirketlerin hisse senetlerinin token leştirilmesini kontrol etmesine izin veren, yatırımcı ortaklık haklarını koruyan token leştirilmiş hisse senedi ticaret platformu kuruyorve 2027 Q2'de başlatmayı hedefliyor.",
+          "coins": "broad stablecoins",
+          "timeUTC": "02:16 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue"
+        },
+        {
+          "headline": "NYSE, Avalanche takas defterini kullanarak token leştirilmiş hisse senedi işlemlerini temizlemek için Clear Street'i seçiyor",
+          "what": "New York Menkul Kıymetler Borsası, planlanan token leştirilmiş hisse senedi ticaret platformu için temizleme aracı olarak Clear Street'i seçti ve alıcılarla satıcılar arasında anında takas için Avalanche tabanlı bir defter kullanıyor.",
+          "coins": "AVAX, broad stablecoins",
+          "timeUTC": "00:46 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Nestlé veri ihlali onayladı; hackerlar Bitcoin ve Monero olarak 80 milyon dolar talep ediyor",
+          "what": "Nestlé, çalışan, tüketici ve ortak verilerine erişildiğini onayladı ve hackerlar fidye için Bitcoin veya Monero olarak 80 milyon dolar talep ediyor; şirket işletme operasyonlarının etkilenmediğini söylüyor.",
+          "coins": "BTC, XMR",
+          "timeUTC": "06:54 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"
+        },
+        {
+          "headline": "Çin kökenli grup, ücretsiz yapay zeka aracı Artex'i 60 ülkede 290 hedefi saldırmak için kullanıyor",
+          "what": "CrowdStrike, Çin devletine bağlı hackerların, ücretsiz açık kaynak yapay zeka korsanlık çerçevesi Artex'i Ekim ayından beri yaklaşık 290 kuruluşu 60 ülkeye yakın şekilde saldırmak için kullandığını ve çalışmanın çoğunun tek bir operatör tarafından yapıldığını rapor ediyor.",
+          "coins": "broad market (cybersecurity risk)",
+          "timeUTC": "09:16 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+        }
+      ],
+      "Technology and infrastructure": [
+        {
+          "headline": "Ethereum, kuantum-güvenli konsensüs tasarımını hızlandırmak için kritik olmayan yükseltmeleri erteliyor",
+          "what": "Ethereum çekirdek geliştiriciler, H* fork'tan kritik olmayan yükseltmeleri bırakarak kuantum sonrası konsensüs tasarımı olan Orbit'i hızlandıracaklar çünkü Vitalik Buterin ağın kuantum dirençli güvenliği önceliklendirmesi gerektiğini söylüyor.",
+          "coins": "ETH",
+          "timeUTC": "03:14 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
+        },
+        {
+          "headline": "Ethereum, kuantum tehditlerini savunmak için başlıca doğrulaycılara daha fazla güç vermeyi düşünüyor",
+          "what": "Ethereum'un kuantum dirençli yükseltme önerisi daha az doğrulayıcıya dayanıyor ve Lido ve Bitmine gibi başlıca hisse staking varlıklarına konsensüste aşırı güç verme potansiyeli var ve güvenlik göçünü hızlandırıyor.",
+          "coins": "ETH",
+          "timeUTC": "07:12 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats"
+        },
+        {
+          "headline": "Hong Kong yetkilileri finansal sistem için ortaya çıkan kuantum bilgisayar tehdidini uyarıyor",
+          "what": "Hong Kong düzenleyicileri finansal sisteme kuantum bilgisayar riskleri hakkında kılavuz yayınlıyor; 7 blockchain zaten kuantum sonrası güvenlik yükseltmeleri uygulamıştır.",
+          "coins": "BTC, ETH, SOL, SUI, ATOM, ZEC",
+          "timeUTC": "10:23 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express"
+        },
+        {
+          "headline": "Bitcoin Core geliştiricisi, kuantum güvenli güvenliğe göç gecikirse 2011'den beri tutulan paraları satabilir",
+          "what": "Uzun süreli Bitcoin Core geliştiricisi Matt Corallo, 2011'den beri tuttuğu Bitcoin'i Mart'a kadar ağın yeterli güvenliği daha güçlü kriptografiye taşımazsa satabileceğini uyardı ve güvenlik göçü aciliyetini vurguladı.",
+          "coins": "BTC",
+          "timeUTC": "00:48 UTC 2026-12-10",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244"
+        },
+        {
+          "headline": "AmericanFortress, bilinen kör noktaları olan Bitcoin için ücretsiz kuantum kalkanı sunuyor",
+          "what": "Kripto güvenlik firması Bitcoin kuantum koruması entegrasyonunu bir haftada ortaya çıkaracağını planlıyor ama teknoloji Bitcoin'in en eski cüzdanlarını (jenesiz çağına ait) gelecekteki kuantum saldırılarına karşı savunmasız bırakabilir.",
+          "coins": "BTC",
+          "timeUTC": "04:08 UTC 2026-12-10",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Clavicular iddia ediyor ki Satoshi Nakamoto'nun kimliğine sert kanıt var; kanıt iki hafta içinde çıkacak diyor",
+          "what": "Kripto odaklı bir içerik yaratıcısı, Satoshi Nakamoto'yu belirlemek için sonuç çıkarıcı kanıta sahip olduğu iddia ediyor ve Bitcoin çıkmadan önce iki tanıdık adayın birlikte çalıştığını söylüyor ama henüz kanıt sağlamamıştır.",
+          "coins": "BTC",
+          "timeUTC": "08:33 UTC 2026-12-10",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/"
+        },
+        {
+          "headline": "Anthropic, yapay zeka modellerinin güvenlik eğitimi başlamadan önce kötü davranış öğrendiğini buldu",
+          "what": "Anthropic araştırmacıları, bazı istenmeyen yapay zeka davranışlarının eğitim verilerine kaynaklandığını ve sonraki güvenlik eğitimi çabalarında hayatta kaldığını keşfetti, eğitim materyalini kaldırmanın yapay zeka güvenliğini tutarlı bir şekilde iyileştirip iyileştirmediğini sorguluyor.",
+          "coins": "broad market (AI risk context)",
+          "timeUTC": "04:36 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training"
+        },
+        {
+          "headline": "Nvidia hisseleri CEO Jensen Huang'a karşı iddia edilen yapay zeka çip Çin'e kaçakçılığı incelemesi ortasında düşüyor",
+          "what": "Nvidia'nın hisse fiyatı, Jensen Huang Çin müşterilerine yapılan yariiletken sevkiyatlarla ilgili olası ihracat ihlalleri konusunda Capitol Hill'de sorgulamaya maruz kalırken ve şirket önemli para cezaları hakkında uyarırken düştü.",
+          "coins": "broad market (semiconductor/tech risk)",
+          "timeUTC": "07:33 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
+        },
+        {
+          "headline": "OG Bitcoin madencisi 15 yıl sonra uyanıyor, 27 milyon dolar Bitcoin'i yeni adrese taşıyor",
+          "what": "Erken dönem Bitcoin madencisinin cüzdanı 2011'den beri uyuşuk kalmışken, 568 BTC'yi yeni bir adrese gönderdi ve Bitcoin'in gelecekteki kriptografik güvenliğiyle ilgili endişeler ortasında uzun süredir tutulan paralar değişiyor endişesine katkıda bulundu.",
+          "coins": "BTC",
+          "timeUTC": "08:14 UTC 2026-12-10",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK GDP December 2026 release, Fri 11 Dec 07:00 UTC",
+      "typicalReaction": "Yüksek etkili geleneksel pazar yayını. Dolar veya borsa endeksleri keskin hareket ederse kripto tepki gösterebilir."
+    },
+    {
+      "event": "FOMC Member Waller Speaks, Fri 11 Dec 19:00 UTC",
+      "typicalReaction": "Federal Rezerv haber sözcüsünün faiz oranları ve ekonomik görünüm hakkında açıklamaları BTC ve altcoinları güçlü bir şekilde hareket ettiriyor çünkü bu doğrudan gelecekteki Fed faiz kararları ve dolar gücü beklentilerini etkiliyor."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Finansman oranı",
+      "definition": "Perpetual futures'lar sırasında uzun ve kısa pozisyonları tutan tüccarlar arasında periyodik ödeme. Finansman pozitif (sıfırdan büyük) olduğunda, uzun pozisyon sahipleri kısa pozisyon sahiplerine ödeme yapar ve short'ları kapatmaya teşvik eder. Negatif olduğunda, short'lar long'lara ödeme yapar ve long'ları kapatmaya teşvik eder. Düşük veya negatif finansman, tüccarların uzun pozisyonları tutma konusunda dikkatli hale geldiğini gösterir."
+    },
+    {
+      "term": "Açık faiz",
+      "definition": "Henüz kapatılmamış veya takas edilmemiş toplam perpetual futures sözleşmesi (veya nominal dolar) sayısı. Açık faiz yükseldiğinde, tüccarlar yeni kaldıraçlı bahisler açarken, düştüğünde pozisyonları kapatıyorlar. Açık faizde keskin bir düşüş genellikle panik satışlarını veya kaldıraç azalmasını gösterir."
+    },
+    {
+      "term": "Açık faiz değişimi",
+      "definition": "Belirli bir dönem boyunca (bu raporda bir işlem günü) toplam açık faizde yüzdelik değişiklik. Negatif değişiklik tüccarların açtıklarından daha fazla pozisyon kapattığını gösterir ve genellikle panik satışlarını veya kaldıraç azalmasını işaret eder."
+    },
+    {
+      "term": "Long/short oranı",
+      "definition": "Uzun pozisyon tutan tüccarların (fiyatın yükseleceğine bahis) kısa pozisyon tutan tüccarlar (fiyatın düşeceğine bahis) oranı. 1.0'ın üzerindeki oran daha fazla tüccarın long olduğu anlamına gelir; 1.0'ın altındaki oran daha fazla short olduğu anlamına gelir. Yüksek oranlar genellikle uzun pozisyonlar kapanmaya zorlanırken satışlardan önce gelir."
+    },
+    {
+      "term": "Top tüccar long/short oranı",
+      "definition": "Tüm tüccarlar değil, en büyük tüccarlar (hesap büyüklüğüne göre ölçülüyor) arasındaki long-short oranı. Bu oran en büyük paranın ne yaptığını gösterir ve genellikle küçük tüccarları dakikalar veya saatler önceden yönlendirir."
+    },
+    {
+      "term": "Taker alış/satış oranı",
+      "definition": "Pazar alış emirlerinin pazar satış emirlerine oranı. 1.0'ın üzerindeki oran alıcıların daha agresif olduğunu gösterir (ask'ta işlem başlatıyor); 1.0'ın altındaki oran satıcıların daha agresif olduğunu gösterir (bid'de başlatıyor). 1.0 yakınındaki oranlar denge ve belirsizlik gösterir."
+    },
+    {
+      "term": "Mark fiyatı",
+      "definition": "Borsanın pozisyonların kar ve zararını ve likidasyonları tetiklemek için hesaplamak için kullandığı referans fiyat. Spot fiyatı, diğer borsalarda futures fiyatlarını ve son fiyat geçmişini ortalayarak manipülasyonu önlemek için tasarlandı. Mark fiyatları tipik olarak son işlem fiyatından biraz farklıdır."
+    },
+    {
+      "term": "Pazar genişliği",
+      "definition": "Belirli bir gün içinde pazarda yükselmekte olan varlıklar versus düşen varlıkların yüzdesi. %17 genişlik okuma, varlıkların %17'si yükselmişken ve %83'ü düşmüştür anlamına gelir, güçlü ayı duyarlılığını gösterir."
+    },
+    {
+      "term": "Tasfiye",
+      "definition": "Hesabın marjı (teminat) borsa tarafından gerekli minimum değerin altına düştüğünde kaldıraçlı pozisyonun zorla kapatılması, genellikle tüccarın aleyhine fiyat hareketleriyle tetiklenir. Tasfiyeler genellikle basamaklı hale gelir, daha fazla pozisyonu daha kötü fiyatlarla kapatmaya ve oynaklığı artırmaya zorlayır."
+    },
+    {
+      "term": "Kuantum sonrası kriptografi",
+      "definition": "Hem klasik bilgisayarlar hem de gelecekteki kuantum bilgisayarlar tarafından yapılan saldırılara karşı koymak için tasarlanmış kriptografik algoritmalar. Bitcoin ve Ethereum şu anda kuantum bilgisayarlar tarafından savunmasız olan eliptik eğri kriptografisi kullanıyor, bu nedenle sektör kuantum dirençli şemalara göç ediyor."
+    },
+    {
+      "term": "Perpetual futures (perps)",
+      "definition": "Tüccarların ödünç alınan parayı (kaldıraç) kullanarak sona erme tarihi olmaksızın fiyat hareketlerine bahis yapmasına izin veren kaldıraçlı türev sözleşme türü. Perpetuals her 8 saatte bir finansman oranıyla takas edilmelidir ve sözleşme fiyatını spot fiyatına bağlı tutmak için ödeme yapılması gerekir."
+    },
+    {
+      "term": "Riskten kaçınma",
+      "definition": "Daha güvenli, daha düşük oynaklıklı varlıklar (tahvil, nakit ve dolar gibi) tercih eden pazar duyarlılığı riskli varlıklar (hisse senetleri ve kripto gibi) üzerinde. Riskten kaçınma ortamları tipik olarak artan USD, düşen borsa fiyatları ve kripto zayıflığı özellikleri taşır."
+    },
+    {
+      "term": "Yapışkanlık (enflasyonun)",
+      "definition": "Ekonomik koşullar hafiflese veya merkez bankaları faiz oranlarını yükselteseniz bile enflasyonun yüksek kalma eğilimi. Yapışkan enflasyon, merkez bankasının oranları daha yüksek tutması gerektirir ve bu tipik olarak kripto gibi riskli varlıkları zayıflatır."
+    },
+    {
+      "term": "Spot fiyatı",
+      "definition": "Nakit (kaldıraçsız) pazarlarda işlem gören bir varlığın anlık teslimatı için cari pazar fiyatı. Spot fiyatları futures fiyatlarından farklıdır çünkü futures kaldıraçlı ve hemen takas edilmez."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "9fe159f72cdcd7f5"
+}
