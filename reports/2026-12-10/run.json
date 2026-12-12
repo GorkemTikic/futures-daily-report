@@ -1,0 +1,108 @@
+{
+  "runId": "2026-12-11T02:35:56.763Z",
+  "dateOverride": null,
+  "reuseSynthesis": false,
+  "startedAt": "2026-12-11T02:35:56.763Z",
+  "status": "ok",
+  "finishedAt": "2026-12-11T02:47:47.282Z",
+  "durationSec": 709,
+  "date": "2026-12-10",
+  "live": true,
+  "window": {
+    "label": "2026-12-10 00:00 → 24:00 UTC",
+    "startMs": 1796860800000,
+    "endMs": 1796947199999,
+    "dayAligned": false,
+    "rolling": false,
+    "asOfUTC": "02:35 UTC"
+  },
+  "sources": {
+    "exchanges": {
+      "online": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "count": 5,
+      "bySymbol": {
+        "BTC": [
+          "Binance",
+          "Bybit",
+          "OKX",
+          "Bitget",
+          "Gate"
+        ],
+        "ETH": [
+          "Binance",
+          "Bybit",
+          "OKX",
+          "Bitget",
+          "Gate"
+        ]
+      }
+    },
+    "calendar": {
+      "ok": true,
+      "reason": null
+    },
+    "news": {
+      "ok": true,
+      "sourcesOnline": [
+        "The Block",
+        "Cointelegraph",
+        "CryptoSlate",
+        "Decrypt",
+        "SEC",
+        "Federal Reserve",
+        "CFTC"
+      ],
+      "failed": [
+        {
+          "source": "CoinDesk",
+          "err": "Error: HTTP 429"
+        }
+      ],
+      "count": 44,
+      "backfill": false
+    },
+    "tradfi": {
+      "ok": true,
+      "reason": null,
+      "requested": true,
+      "backfill": false
+    },
+    "stocks": {
+      "ok": true,
+      "reason": null
+    },
+    "market": {
+      "ok": true,
+      "failed": []
+    },
+    "etfFlows": "pending-synthesis",
+    "backfill": null
+  },
+  "synthesis": {
+    "source": "cli",
+    "fellBack": false,
+    "cliOnly": true,
+    "errorKind": null
+  },
+  "languages": [
+    "en",
+    "tr",
+    "zh"
+  ],
+  "pdf": {
+    "en": true,
+    "tr": true,
+    "zh": true
+  },
+  "publish": {
+    "pushed": true,
+    "branch": "main"
+  },
+  "reasons": []
+}

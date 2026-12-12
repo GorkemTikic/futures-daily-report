@@ -1,0 +1,231 @@
+{
+  "oneLine": "Bitcoin ve Ethereum 11 Aralık'ta geniş pazar güçlenmesine rağmen sabit kaldı; kripto varlıkların %71'i yükselişteydi, bazı küçük coinler ise %50–200 oranında sıçradı.",
+  "caveman": "Cuma günü 11 Aralık'ta Bitcoin ve Ethereum neredeyse değişmedi. Ama çoğu küçük kripto artışta, bazıları %50 ile %200 arasında büyük sıçradı. Federal Reserve'den Waller söyledi ki kripto'nun her zaman güven ve kurallar gerekiyor. Teknoloji hisseleri sıçradı, petrol %5'ten fazla düştü. Toplamda 10 kripto futures'ın 7'si yükselişteydi, ama tradeılar hala korkuyordu. Karışık bir gün, sinyal çıkmazı yaşandı.",
+  "priceVolumeSummary": "Bitcoin günü kapanışta %0,079 artışla $46.940,80'den, Ethereum ise %0,015 artışla $1.448,90'dan kapandı; fiyatlandırma tüm büyük borsalarda tutarlı kaldı. Binance her iki varlıkta da işlem hacmini öncü tuttu: Bitcoin futures'da $11,76 milyar, Ethereum futures'da $5,59 milyar.",
+  "positioningSummary": "Bitcoin negatif finansman oranı gösterdi (kısa pozisyonlar her 8 saatlik dönemde uzun pozisyonlara yaklaşık %0,001 ödüyor), bu da kısa pozisyonların zayıf olduğunu işaret ediyor; uzun hesaplar kısa pozisyonları 2,0 kat aştı. En büyük tradeılar daha da iyimser olup 1,67 kat uzun pozisyona yöneldiler. Alıcı/satıcı oranı 0,989, saldırgan satışın alıştan biraz fazla olduğunu gösterdi. Pazar genişliği oldukça güçlüydü: Binance perpetual'larının %71'i günü yükselişteydi, bu ana varlıkların sabit kalmasına rağmen iyimser bir sinyaldi.",
+  "stocksSummary": "Asya hisse senetleri 11 Aralık'ta karışık güç gösterdi: Hong Kong'un MiniMax %33 sıçradı, Kore çip üreticileri (SK Hynix +%2,1, Samsung +%1,9) kazanç elde etti, Çin'in Unitree Robotics %4,5 yükseldi. ABD teknolojisi güçlüydü (Nasdaq +%1,0, SOXL 3x kaldıraç +%13,9), ama petrol fiyatları çöktü (WTI %5,1 düşüş, Brent %5,5 düşüş) risk duygusu zayıfladığında. Tüm piyasalar aktif seanslar yaşadı.",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "Artışın açık bir kamusal nedeni olmayan küçük-kap token; $0,15 fiyatındaki $802 milyon işlem hacmi, altseason döneminde tipik momentum avını gösteriyor.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "Tanımlanabilir haber veya tetikleyici yok; düşük likidite tokenında $468 milyon işlem hacmi üzerinde momentum hareketi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "Açık bir kamusal neden yok; küçük kap'ta $527 milyon işlem hacmi, genel altseason satın alma baskısını yansıtıyor.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Ledger eski Bitcoin uygulama sürümlerindeki hatayı doğruladı; kullanıcılardan bugün fon taşıması istendi",
+        "what": "Bitcoin uygulama sürümü 2.6.0'dan eski Ledger Cüzdanları, Taproot adreslerinin (bc1p) özel anahtarlarını açığa çıkarabilir ve fonları tehlikeye koyabilir. Taproot adreslerinden bitcoin gönderen kullanıcılar fonlarını hemen taşımalıdır. Galaxy Research yaklaşık 1.211 BTC etkilendiğini tespit etti.",
+        "coins": "Bitcoin",
+        "timeUTC": "13:48 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+      },
+      {
+        "headline": "FDIC stablecoin'ler için 1:1 rezerv ve 2 günlük itfa kuralını onayladı",
+        "what": "FDIC, stablecoin ihraçcılarının %100 nakit veya hazine rezervi tutmasını, 2 günlük itfa pencereleri garantisini ve stablecoin rezervlerini sigorta amaçları için kurumsal mevduat olarak işlenmesini zorunlu kılan kuralları kesinleştirdi. Kural yasal açıklık sağlıyor ve stablecoin işlemlerini risksiz hale getiriyor.",
+        "coins": "Stablecoin'ler (USDC, USDT, vb.)",
+        "timeUTC": "10:04 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+      },
+      {
+        "headline": "Fed'in Waller: 'DeFi kripto kardeşleri' güven ve yönetişimden kaçamaz",
+        "what": "Federal Reserve Valisi Christopher Waller, tokenleştirilmiş varlıklar, DeFi protokolleri ve kripto paralar için güven, yasalar ve yönetişim yapılarının zorunlu olduğunu söyledi. Merkez bankası dijital para birimlerini (CBDC) de 'sorun arayan bir çözüm' olarak tanımlayıp, o yola yönelik şüphecilik ifade etti.",
+        "coins": "Kripto genel; DeFi protokolleri; Stablecoin'ler",
+        "timeUTC": "19:00 UTC (konuşma) / 20:36 UTC (haber yayınlandı)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "ABD kanun koyucusu CFTC tahmin piyasası kuralını iptal etmeye çalışıyor",
+          "what": "Rep. Dina Titus, CFTC'nin yeni etkinlik sözleşmeleri çerçevesini iptal etme önlemini sundu; bunun eyalet ve kabile yetkilendirmesini geçersiz kıldığını ve CFTC'nin yetkisini aşabileceğini savundu.",
+          "coins": "Kripto / tahmin piyasaları genel",
+          "timeUTC": "22:19 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Goldman Sachs Bitcoin Prim Gelir ETF planlarından vazgeçti",
+          "what": "Goldman Sachs, gelir ETF ihraçcısı NEOS Investments'ı satın aldıktan sonra Bitcoin Prim Gelir ETF'sini geri çekmeyi SEC'den istedi; yeni satın alınan Bitcoin fonlarındaki azalan varlıkları ve değişen iş stratejisini gerekçe gösterdi.",
+          "coins": "Bitcoin",
+          "timeUTC": "18:24 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+        },
+        {
+          "headline": "SBI'nın XRP hazine firması Evernorth'a yatırımında $110 milyon kağıt kaybı",
+          "what": "Japon holdingi SBI Holdings, Evernorth yatırımı değerinde %57 düşüş yaşadı ve XRP hazine firmasının Nasdaq'ta işlem gören hisselerine yaklaşık $110,8 milyon kağıt kaybı yaşadı. Kayıp haftanın kuantum tarafından tetiklenen kripto satışından kurumsal acıyı yansıtıyor.",
+          "coins": "XRP",
+          "timeUTC": "09:54 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "NYSE ve Nasdaq, Wall Street'i zincirde getirmenin altyapı maliyetlerini açıkladı",
+          "what": "NYSE'nin önerilen tokenleştirilmiş borsa Ethereum üzerinden stablecoin'leri hisselerle anında değişimine izin verir; Nasdaq'ın Latitude platformu gün boyunca alım-satımları netleştirirken, ihraçcılar resmi hisse senedi token kayıtlarını tutar. Her ikisi de saklama, uzlaşma ve teminat altyapı gereksinimlerini açıklıyor.",
+          "coins": "Stablecoin'ler (uzlaşma katmanı)",
+          "timeUTC": "22:36 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/"
+        },
+        {
+          "headline": "31 Aralık Hazine piyasası kural değişikliği Bitcoin futures spread'i ve marjı yeniden şekillendirebilir",
+          "what": "31 Aralık'ta yürürlüğe girecek Hazine finansman oranı kuralı, Bitcoin futures tradeılarının spread işlemlerini nasıl yapılandırdığını ve yılsonu marj gereksinimlerini nasıl yönettiğini etkileyebilir; Bitcoin-Hazine korelasyon stratejileri için olası sonuçları var.",
+          "coins": "Bitcoin",
+          "timeUTC": "23:43 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/"
+        },
+        {
+          "headline": "Coinbase Washington eyaletinde staking davası kazandı",
+          "what": "Bir Washington yargıcı, Coinbase'in staking hizmetinin eyalet yasası altında bir menkul kıymet oluşturmadığına hükmetti; 3,5 yıllık yasal savaşı bitirdi ve borsanın staking iş modelini ve müşteri tazminatını doğruladı.",
+          "coins": "Ethereum; Proof-of-Stake zinciri genel",
+          "timeUTC": "06:40 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger Bitcoin Taproot hatasının Kasım'da düzeltildiğini söyledi; yedi daha fazla uygulama etkilendi",
+          "what": "Ledger, Bitcoin Taproot güvenlik açığını Kasım'da düzelttiğini duyurdu, ancak eski uygulama sürümlerini kullanan kullanıcılar hala risk altında. Şirket, açıklamayı takiben benzer anahtar açığa çıkma riskleri nedeniyle Kaspa ve Qtum dahil yedi ek uygulamaya güvenlik güncellemeleri genişletti.",
+          "coins": "Bitcoin; Kaspa; Qtum; diğerleri",
+          "timeUTC": "12:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ledger-says-bitcoin-taproot-flaw-was-patched-in-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "headline": "Zcash testnet'te kuantum-dirençli imzaları etkinleştirdi; mainnet yükseltmesi yakın",
+          "what": "Zcash'ın NU8 yükseltmesi kuantum-dirençli işlemler için hash tabanlı Bonsai adreslerini getirdi ve eski Sapling gizlilik havuzuna yeni mevduatları dondurdu. Mainnet aktivasyon tarihi henüz açıklanmadı, ancak testnet dağıtımı yakın dağıtımı işaret ediyor.",
+          "coins": "Zcash",
+          "timeUTC": "13:11 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "BitGo CEO: Bitcoin Satoshi'nin coinleri çalınıp satılsa 'oldukça hızlı' kurtulurdu",
+          "what": "BitGo CEO'su Mike Belshe, bir podcast'te Bitcoin'in uzun vadeli güvenliğinin Satoshi Nakamoto'nun tarihsel varlığının tehlikeye girmesi teorik riskinden daha önemli olduğunu savundu. Piyasanın bir satışı absorbe edip hızlı kurtulacağını önerdi.",
+          "coins": "Bitcoin",
+          "timeUTC": "19:12 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761"
+        },
+        {
+          "headline": "Üç uyuşuk Ethereum adresi 10+ yıl sonra $133 milyon ETH taşıdı",
+          "what": "10+ yıl boyunca hareketsiz olan üç eski Ethereum adresi, 11 Aralık'ta yaklaşık 90.000 ETH ($133 milyon değerinde) taşıdı; bu orijinal sahipler, erken borsalar veya kurumsal cüzdanları yeniden dengeleme olup olmadığı hakkında spekülasyon tetikledi.",
+          "coins": "Ethereum",
+          "timeUTC": "12:25 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+        },
+        {
+          "headline": "TD Cowen kuantum satışından sonra 2027 yıl sonu Bitcoin tahminini $104.000'e indirdi",
+          "what": "TD Cowen, 2027 yıl sonu Bitcoin tahminini önceki tahminlerden düşürdü ve haftanın kuantum tarafından tetiklenen piyasa düşüşünü takiben beş kripto hazine hisse hedefini kesti. Revizyon, yakın vadeli kripto gücüne olan güvenin azaldığını yansıtıyor.",
+          "coins": "Bitcoin; kripto hazine stokları",
+          "timeUTC": "16:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+        },
+        {
+          "headline": "Robinhood tahmin piyasaları kripto işlem hacmi yarıya düşerken %117 sıçradı",
+          "what": "Robinhood'ın tahmin piyasası platformu etkinlik sözleşmelerde %117 işlem hacmi sıçraması yaşadı; oysa platformdaki geleneksel kripto ticareti keskin düştü; bu volatil hafta boyunca tradeıların spot/futures'dan etkinlik sözleşmelerine dönüş yaptığını gösteriyor.",
+          "coins": "Kripto genel",
+          "timeUTC": "13:48 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December 2026 (Mon 14 Dec, 13:30 UTC)",
+      "typicalReaction": "CPI sıcak kalırsa Kanada dolarını güçlendirebilir ve risk duygusunu iyileştirebilir; eğer düşükse Fed indirim beklentilerini yumuşatabilir ve kripto gibi risk varlıklarını destekleyebilir."
+    },
+    {
+      "event": "UK CPI Inflation December 2026 (Wed 16 Dec, 07:00 UTC)",
+      "typicalReaction": "İngiltere enflasyon verileri, Bank of England faiz oranı beklentilerini değiştirebilir; BoE kararı saatlerce sonra gelip, sterlin ve risk varlıkları için karışık bir dönem yaratabilir."
+    },
+    {
+      "event": "US Retail Sales December 2026 (Wed 16 Dec, 13:30 UTC)",
+      "typicalReaction": "Güçlü perakende satışları yapışkan enflasyonu önerebilir, USD'yi ve tahvil verimlerini güçlendirebilir (kripto için olumsuz); zayıf satışlar enflasyon korkularını hafifletebilir ve risk iştahını destekleyebilir."
+    },
+    {
+      "event": "Central bank rate decisions: Bank of England, ECB, Norges Bank (Thu 17 Dec)",
+      "typicalReaction": "Büyük faiz kararları risk duygusunu keskin şekilde değiştirebilir; kripto tipik olarak şahin tutumlarında zayıflar ve güvercin kesintileri veya rehberlikte rallisi olur."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Spread (Temel fark)",
+      "definition": "Vadeli işlem sözleşmesi ile dayanak varlığın spot fiyatı arasındaki fiyat farkı. Pozitif spread, vadeli işlemlerin spotun üzerinde işlem gördüğü anlamına gelir (tradeılar fiyatların yükseleceğini bekler); negatif spread spotun altında işlem gördüğü anlamına gelir."
+    },
+    {
+      "term": "Pazar genişliği (Breadth)",
+      "definition": "Belirli bir gün içinde yükselen varlıkların veya işlem çiftlerinin yükselen ve düşenlere karşı yüzdeleri. %50 üstü pazar genişliği geniş gücü; %70 üstü çok güçlü pazar katılımını işaret ediyor."
+    },
+    {
+      "term": "Borsa (Venue)",
+      "definition": "Kripto paralar veya vadeli işlemlerin ticaretinin yapılabildiği platform. Örnekler: Binance, Bybit, OKX, Bitget, Gate. Her borsa ayrı bir emir defteri ve biraz farklı fiyat ve ücretlere sahip olabilir."
+    },
+    {
+      "term": "Aşırı Korku",
+      "definition": "Kripto Korku ve Açgözlülük İndeksinde (0–100 ölçeği) bir puan. Aşırı Korku (0–25) tradeıların panik olduğu anlamına gelir ve teslim alabilir; Aşırı Açgözlülük (75–100) tradeıların aşırı güvenli olduğu ve fiyatların aşırı ısınmış olabileceği anlamına gelir."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Vadeli işlem sözleşmelerinde tradeıların birbirine ödediği faiz oranı. Pozitif finansman, uzun tradeıların kısa tradeılara ödediği anlamına gelir (uzunları agresif olduğunu gösterir); negatif finansman, kısa tradeıların uzun tradeılara ödediği anlamına gelir (kısa olanları agresif olduğunu gösterir). Aşırı oranlar potansiyel geri dönüşleri işaret eder."
+    },
+    {
+      "term": "Likidite",
+      "definition": "Kayıplar marj mevduatını aştığında kaldıraçlı pozisyon zorla kapatıldığında. Bir tradeı $100 risk almışsa 10x kaldıraçla ve $10.000 pozisyonunun $100'den fazlasını kaybetmişse, borsa kapatır ve mevduatı kaybeder."
+    },
+    {
+      "term": "Uzun/kısa oranı",
+      "definition": "Fiyatların yükseleceğini (uzun) betting tradeılar karşı fiyatların düşeceğini (kısa) betting tradeılar. 2,0 oranı iki kat daha fazla tradeıın uzun olduğu anlamına gelir; 0,5 oranı iki kat daha fazla kısa olduğu anlamına gelir. Aşırı oranlar geri dönüşleri işaret edebilir."
+    },
+    {
+      "term": "İşaretleme fiyatı",
+      "definition": "Vadeli işlem sözleşmesi için spot fiyat artı spread ayarlaması hesaplanan adil değer fiyatı. Manipülasyonu önlemek için kullanılır; işaretleme fiyatı, son işlem fiyatı değil, likidasyonları belirler."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Vadeli işlem piyasasında tüm bekleyen uzun ve kısa pozisyonlarının toplam değeri (USD veya coin birimlerinde). Yüksek açık pozisyon güçlü tradeı inancını işaret eder; artan açık pozisyon bir fiyat hareketi üzerinde hareketin kalıcılığını önerir."
+    },
+    {
+      "term": "Vadeli işlemler / Futures",
+      "definition": "Vade olmaksızın bir varlığın fiyatına bahis yapmanıza izin veren sözleşmeler. Bitcoin yükseleceğini düşünüyorsanız uzun gidiyorsunuz; düşeceğini düşünüyorsanız kısa gidiyorsunuz. Vadeli işlemler her 8 saatlik dönemde uzun ve kısa olarak finansman oranı ödüyor."
+    },
+    {
+      "term": "Alıcı/satıcı oranı",
+      "definition": "Agresif satın almaya karşı agresif satışın ölçüsü. 1,0 üstü daha fazla tradeıın agresif satın aldığı (alıcı); 1,0 altında daha fazla agresif satış. Aşırı oranlar geri dönüş veya teslim sinyalleri verebilir."
+    },
+    {
+      "term": "İşlem hacmi",
+      "definition": "Belirli bir dönemde bir borsada veya belirli bir sözleşme için yürütülen işlemlerin toplam değeri, genellikle USD cinsinden ölçülür. Daha yüksek işlem hacmi daha güçlü inanç ve likidite önerir; daha düşük hacim daha düşük güven veya daha az tradeı katılımı önerir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "d368bc328228923d"
+}

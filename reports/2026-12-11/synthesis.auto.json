@@ -1,0 +1,230 @@
+{
+  "oneLine": "Bitcoin and Ethereum stayed flat on Dec 11 despite broad market strength, with 71% of crypto up and some smaller coins surging 50–200%.",
+  "caveman": "On Friday Dec 11, Bitcoin and Ethereum barely moved. But most smaller cryptocurrencies were up, with some jumping 50–200%. FOMC Member Waller spoke at the Federal Reserve, saying crypto will always need trust and rules. Tech stocks jumped and oil fell more than 5%. Overall, 7 of 10 crypto futures were up, but traders were still scared. It was a mixed day with confusing signals.",
+  "priceVolumeSummary": "Bitcoin closed up 0.079% at $46,940.80 and Ethereum up 0.015% at $1,448.90, with consistent pricing across all major venues. Binance led volume in both, with $11.76 billion in Bitcoin futures and $5.59 billion in Ethereum futures.",
+  "positioningSummary": "Bitcoin showed negative funding (shorts paying longs about 0.001% per 8-hour period), suggesting weak short conviction, while long accounts outnumber shorts 2.0x. The largest traders were even more bullish at 1.67x long. The taker buy/sell ratio of 0.989 showed slightly more aggressive selling than buying. Market breadth was notably strong: 71% of Binance perpetuals closed the day up, a bullish signal despite flat major prices.",
+  "stocksSummary": "Asian equities showed mixed strength on Dec 11: Hong Kong's MiniMax surged 33%, Korean chip makers (SK Hynix +2.1%, Samsung +1.9%) gained, and China's Unitree Robotics rose 4.5%. US tech was strong (Nasdaq +1.0%, SOXL 3x leverage +13.9%), but oil prices crashed (WTI down 5.1%, Brent down 5.5%) as risk sentiment dipped. All markets had active sessions.",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "Small-cap token with no clear public cause for the surge; $802 million in volume on a $0.15 price suggests momentum chasing typical of altseason.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "No identifiable news or catalyst; momentum-driven move on $468 million volume in a low-liquidity token.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "No clear public cause; $527 million volume in a small cap reflects generic altseason buying pressure.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Ledger confirms flaw in older Bitcoin app versions; users urged to move funds today",
+        "what": "Ledger Wallets using Bitcoin app versions before 2.6.0 may expose private keys of Taproot addresses (bc1p), putting funds at risk. Users who sent bitcoin from Taproot addresses should move their funds immediately. Galaxy Research identified approximately 1,211 BTC affected.",
+        "coins": "Bitcoin",
+        "timeUTC": "13:48 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+      },
+      {
+        "headline": "FDIC approves final rule requiring 1:1 stablecoin reserves and 2-day redemption",
+        "what": "The FDIC finalized rules mandating stablecoin issuers maintain 100% cash or treasury reserves, guarantee 2-day redemption windows, and treat stablecoin reserves as corporate deposits for insurance purposes. The rule provides regulatory clarity and de-risks stablecoin operations.",
+        "coins": "Stablecoins (USDC, USDT, etc.)",
+        "timeUTC": "10:04 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+      },
+      {
+        "headline": "Fed's Waller: 'DeFi crypto bros' can't escape the need for trust and governance",
+        "what": "Federal Reserve Governor Christopher Waller gave a speech stating that tokenized assets, DeFi protocols, and cryptocurrencies cannot work without trust, laws, and governance structures. He also called central bank digital currencies (CBDCs) 'a solution searching for a problem,' suggesting skepticism of that path.",
+        "coins": "Crypto broadly; DeFi protocols; Stablecoins",
+        "timeUTC": "19:00 UTC (speech) / 20:36 UTC (news published)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "US lawmaker seeks to overturn CFTC prediction market rule",
+          "what": "Rep. Dina Titus introduced a measure to overturn the CFTC's new event contracts framework, arguing that it overrides state and tribal authority over sports betting and may exceed the CFTC's jurisdiction.",
+          "coins": "Crypto / prediction markets broadly",
+          "timeUTC": "22:19 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Goldman Sachs drops Bitcoin Premium Income ETF plans",
+          "what": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after acquiring income ETF issuer NEOS Investments, citing shrinking assets in its newly acquired Bitcoin funds and changing business strategy.",
+          "coins": "Bitcoin",
+          "timeUTC": "18:24 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+        },
+        {
+          "headline": "SBI's $110 million paper loss on XRP treasury firm Evernorth amid market weakness",
+          "what": "Japanese conglomerate SBI Holdings faces a 57% decline in its Evernorth investment value, losing approximately $110.8 million on paper as the XRP treasury firm's Nasdaq-listed shares fall. The loss reflects broader institutional pain from the week's quantum-driven crypto selloff.",
+          "coins": "XRP",
+          "timeUTC": "09:54 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "NYSE and Nasdaq reveal infrastructure costs for bringing Wall Street on-chain",
+          "what": "NYSE's proposed tokenized stock venue would swap stablecoins for shares immediately via Ethereum; Nasdaq's Latitude platform would net trades during the day, with issuers maintaining official equity token records. Both reveal custody, settlement, and collateral infrastructure requirements.",
+          "coins": "Stablecoins (settlement layer)",
+          "timeUTC": "22:36 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/"
+        },
+        {
+          "headline": "Dec. 31 Treasury market rule change could reshape Bitcoin futures basis and margin",
+          "what": "A Treasury funding rate rule set to change on December 31 may affect how Bitcoin futures traders structure basis trades and manage year-end margin requirements, with potential implications for Bitcoin-Treasury correlation strategies.",
+          "coins": "Bitcoin",
+          "timeUTC": "23:43 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/"
+        },
+        {
+          "headline": "Coinbase wins staking lawsuit in Washington state",
+          "what": "A Washington judge ruled that Coinbase's staking service does not constitute a security under state law, ending a 3.5-year legal battle and validating the exchange's staking business model and customer compensation.",
+          "coins": "Ethereum; Proof-of-Stake chains broadly",
+          "timeUTC": "06:40 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger says Bitcoin Taproot flaw was patched in November; seven more apps now affected",
+          "what": "Ledger announced that it patched the Bitcoin Taproot vulnerability in November, but users on older app versions remain at risk. The company expanded its security updates to seven additional apps including Kaspa and Qtum following the disclosure of similar key-exposure risks.",
+          "coins": "Bitcoin; Kaspa; Qtum; others",
+          "timeUTC": "12:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ledger-says-bitcoin-taproot-flaw-was-patched-in-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "headline": "Zcash activates quantum-resistant signatures on testnet; mainnet upgrade nears",
+          "what": "Zcash's NU8 upgrade brings hash-based Bonsai addresses for quantum-resistant transactions and freezes new deposits into the older Sapling privacy pool. The mainnet activation date has not yet been announced but the testnet deployment signals imminent deployment.",
+          "coins": "Zcash",
+          "timeUTC": "13:11 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "BitGo CEO: Bitcoin would recover 'pretty fast' if Satoshi's coins were stolen and sold",
+          "what": "BitGo CEO Mike Belshe argued in a podcast that Bitcoin's long-term security matters more than the theoretical risk of Satoshi Nakamoto's historic holdings being compromised. He suggested the market would absorb a sale and recover quickly.",
+          "coins": "Bitcoin",
+          "timeUTC": "19:12 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761"
+        },
+        {
+          "headline": "Three dormant Ethereum addresses move $133 million in ETH after 10+ years",
+          "what": "Three old Ethereum addresses that had been inactive for over 10 years moved approximately 90,000 ETH (worth ~$133 million) on Dec 11, triggering speculation about whether they represent original holders, early exchanges, or institutional wallets rebalancing.",
+          "coins": "Ethereum",
+          "timeUTC": "12:25 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+        },
+        {
+          "headline": "TD Cowen cuts year-end 2027 Bitcoin forecast to $104,000 after quantum selloff",
+          "what": "TD Cowen lowered its end-of-2027 Bitcoin forecast from earlier estimates and cut five crypto treasury stock targets following the week's quantum-driven market downturn. The revision reflects reduced confidence in near-term crypto strength.",
+          "coins": "Bitcoin; crypto treasury stocks",
+          "timeUTC": "16:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+        },
+        {
+          "headline": "Robinhood prediction markets surge 117% as crypto trading volume halves",
+          "what": "Robinhood's prediction market platform saw event contracts jump 117% in volume while traditional crypto trading on the platform declined sharply, suggesting traders may be rotating from spot/futures into event-contract wagers during the volatile week.",
+          "coins": "Crypto broadly",
+          "timeUTC": "13:48 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December 2026 (Mon 14 Dec, 13:30 UTC)",
+      "typicalReaction": "If CPI remains hot, may strengthen the Canadian dollar and risk sentiment; if cool, may ease Fed-cut expectations and boost risk assets like crypto."
+    },
+    {
+      "event": "UK CPI Inflation December 2026 (Wed 16 Dec, 07:00 UTC)",
+      "typicalReaction": "UK inflation data can shift Bank of England rate expectations; BoE decision follows hours later, creating a volatile window for pound and risk assets."
+    },
+    {
+      "event": "US Retail Sales December 2026 (Wed 16 Dec, 13:30 UTC)",
+      "typicalReaction": "Strong retail sales may suggest sticky inflation, boosting USD and bond yields (bearish for crypto); weak sales may ease inflation fears and support risk appetite."
+    },
+    {
+      "event": "Central bank rate decisions: Bank of England, ECB, Norges Bank (Thu 17 Dec)",
+      "typicalReaction": "Major rate decisions can swing risk sentiment sharply; crypto typically weakens on hawkish holds and rallies on dovish cuts or guidance."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The price difference between a futures contract and the spot price of the underlying asset. A positive basis means futures are trading above spot (traders expect prices to rise); negative basis means futures trade below spot."
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of assets or trading pairs rising versus falling on a given day. Breadth above 50% signals broad strength; breadth above 70% signals very strong market participation."
+    },
+    {
+      "term": "Exchange (venue)",
+      "definition": "A platform where you can trade cryptocurrencies or futures. Examples: Binance, Bybit, OKX, Bitget, Gate. Each exchange is a separate order book and may have slightly different prices and fees."
+    },
+    {
+      "term": "Extreme Fear",
+      "definition": "A score on the Crypto Fear and Greed Index (0–100 scale). Extreme Fear (0–25) means traders are panicked and may be capitulating; Extreme Greed (75–100) means traders are overconfident and prices may be overheated."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "The interest rate traders pay each other in perpetual futures contracts. Positive funding means long traders pay short traders (suggesting longs are aggressive); negative funding means shorts pay longs (suggesting shorts are aggressive). Extreme rates signal potential reversals."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "When a trader's leveraged position is forcibly closed because losses exceed their margin deposit. If a trader bet $100 with 10x leverage and lost more than $100 of their $10,000 position, the exchange closes it and they lose their deposit."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders betting prices will rise (long) versus traders betting prices will fall (short). A ratio of 2.0 means twice as many traders are long; a ratio of 0.5 means twice as many are short. Extreme ratios can signal reversals."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The fair-value price used for a perpetual futures contract, calculated from the spot price plus a basis adjustment. Used to prevent manipulation; mark price, not last trade price, determines liquidations."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value (in USD or coin units) of all outstanding long and short positions in a futures market. High open interest signals strong trader conviction; rising open interest on a price move suggests the move has staying power."
+    },
+    {
+      "term": "Perpetuals / Futures",
+      "definition": "Contracts that let you bet on the price of an asset without expiration. If you think Bitcoin will rise, you go long; if you think it will fall, you go short. Perpetuals pay a funding rate between longs and shorts every 8 hours."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying versus selling. Above 1.0 means more traders are aggressively buying (takers); below 1.0 means more are aggressively selling. Extreme ratios can signal reversals or capitulation."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total value of trades executed on an exchange or for a specific contract in a given time period, usually measured in USD. Higher volume suggests stronger conviction and liquidity; lower volume suggests lower confidence or fewer traders participating."
+    }
+  ],
+  "_source": "cli"
+}

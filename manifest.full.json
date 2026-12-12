@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-11T02:47:39.611Z",
-  "count": 177,
+  "generatedAt": "2026-12-12T00:08:08.737Z",
+  "count": 178,
   "counts": {
-    "total": 177,
-    "market": 90,
+    "total": 178,
+    "market": 91,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-10",
+  "latest": "2026-12-11",
   "reports": [
+    {
+      "date": "2026-12-11",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 0.07931160934342858,
+        "ETH": -0.0027609246336573016
+      },
+      "marketSummary": "Bitcoin and Ethereum stayed flat on Dec 11 despite broad market strength, with 71% of crypto up and some smaller coins surging 50–200%.",
+      "oneLine": "Bitcoin and Ethereum stayed flat on Dec 11 despite broad market strength, with 71% of crypto up and some smaller coins surging 50–200%.",
+      "newsCount": 15,
+      "topMover": {
+        "symbol": "ATUSDT",
+        "chgPct": 265.0156287569127
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-11/summary_2026-12-11.html",
+        "pdf": "reports/2026-12-11/summary_2026-12-11.pdf",
+        "md": "reports/2026-12-11/summary_2026-12-11.md"
+      }
+    },
     {
       "date": "2026-12-10",
       "kind": "market",

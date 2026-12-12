@@ -1,0 +1,231 @@
+{
+  "oneLine": "比特币和以太坊在12月11日基本持平，尽管整体市场表现强劲，71%的加密货币上涨，部分小币种涨幅50–200%。",
+  "caveman": "周五12月11日，比特币和以太坊几乎没有波动。但大多数小币种上涨，其中有些涨了50–200%。美联储委员沃勒说，加密货币永远需要信任和规则。科技股大幅上涨，油价下跌超过5%。总体来看，10个加密货币期货有7个上涨，但交易员仍然害怕。这是个信号混乱的一天。",
+  "priceVolumeSummary": "比特币收盘上涨0.079%，报价$46,940.80；以太坊上涨0.015%，报价$1,448.90，各大交易所价格一致。币安在两者成交量上领先，比特币期货成交量达$11.76亿，以太坊期货成交量达$5.59亿。",
+  "positioningSummary": "比特币显示负资金费率（空头每8小时支付多头约0.001%），表明空头信心不足，同时多头账户数量是空头的2.0倍。最大的交易者更加看涨，多空比例达1.67倍。吃单买卖比为0.989，显示卖盘略微强于买盘。市场广度非常强劲：币安71%的永续合约收盘上涨，尽管主流币价格持平，这是个看涨信号。",
+  "stocksSummary": "12月11日亚股表现参差不齐：香港MiniMax涨33%，韩国芯片制造商(SK Hynix +2.1%，Samsung +1.9%)上涨，中国宇树科技涨4.5%。美国科技股表现强劲(纳斯达克 +1.0%，SOXL 3倍杠杆 +13.9%)，但油价暴跌(WTI下跌5.1%，布伦特下跌5.5%)，因风险情绪下降。所有市场交易活跃。",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "小市值币种，没有明确的涨幅原因；$0.15价格下$802百万的成交量表明这是典型的山寨季动量追涨。",
+      "hasCause": false
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "explanation": "没有可辨认的新闻或催化剂；低流动性币种上$468百万成交量的动量驱动走势。",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "没有明确的公开原因；小市值币种$527百万成交量反映了典型的山寨季买盘压力。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Ledger确认旧版比特币应用存在缺陷；敦促用户立即转移资金",
+        "what": "使用2.6.0之前版本的Ledger比特币应用的钱包可能会泄露Taproot地址(bc1p)的私钥，资金面临风险。从Taproot地址发送过比特币的用户应立即转移资金。Galaxy Research确认约1,211枚比特币受影响。",
+        "coins": "比特币",
+        "timeUTC": "13:48 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+      },
+      {
+        "headline": "美国存款保险公司批准最终规则，要求稳定币准备金比例1:1且提现期限2天",
+        "what": "美国存款保险公司最终确定规则，要求稳定币发行者维持100%现金或国库准备金，保证2天赎回期限，并将稳定币准备金视为公司存款用于保险目的。该规则提供了监管明确性并降低了稳定币运营风险。",
+        "coins": "稳定币(USDC, USDT等)",
+        "timeUTC": "10:04 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+      },
+      {
+        "headline": "美联储沃勒：'DeFi加密兄弟'逃脱不了对信任和治理的需要",
+        "what": "美联储委员克里斯托弗·沃勒发表演讲表示，代币化资产、DeFi协议和加密货币无法在没有信任、法律和治理结构的情况下运作。他还称中央银行数字货币(CBDC)'是寻找问题的解决方案'，表达了对这条道路的怀疑。",
+        "coins": "加密货币广泛；DeFi协议；稳定币",
+        "timeUTC": "19:00 UTC (演讲) / 20:36 UTC (新闻发布)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国议员寻求推翻CFTC预测市场规则",
+          "what": "众议院议员迪娜·图图斯提出措施推翻CFTC新事件合约框架，主张其侵犯了州和部落对体育博彩的权力，可能超出CFTC的管辖范围。",
+          "coins": "加密货币/预测市场广泛",
+          "timeUTC": "22:19 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "高盛放弃比特币溢价收入ETF计划",
+          "what": "高盛在收购收益ETF发行商NEOS Investments后，要求美国证券交易委员会撤销其比特币溢价收入ETF申请，理由是新收购比特币基金的资产缩水以及业务战略变化。",
+          "coins": "比特币",
+          "timeUTC": "18:24 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+        },
+        {
+          "headline": "日本SBI集团在市场弱势中对XRP财务公司Evernorth面临1.1亿美元账面损失",
+          "what": "日本企业集团SBI控股其Evernorth投资价值下跌57%，该XRP财务公司的纳斯达克上市股票下跌导致约$110.8百万的账面损失。损失反映了本周量子驱动加密货币抛售对更广泛机构的打击。",
+          "coins": "XRP",
+          "timeUTC": "09:54 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "纽约证交所和纳斯达克披露将华尔街上链的基础设施成本",
+          "what": "纽约证交所提议的代币化股票交易场所将通过以太坊立即交换稳定币和股票；纳斯达克的Latitude平台将在交易期间净额结算，发行人维护官方股权代币记录。两者都披露了托管、清算和抵押品基础设施需求。",
+          "coins": "稳定币(清算层)",
+          "timeUTC": "22:36 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/"
+        },
+        {
+          "headline": "12月31日国债市场规则变化可能重塑比特币期货基差和保证金",
+          "what": "定于12月31日生效的国债融资利率规则可能影响比特币期货交易者如何构建基差交易和管理年末保证金要求，对比特币-国债相关策略产生潜在影响。",
+          "coins": "比特币",
+          "timeUTC": "23:43 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/"
+        },
+        {
+          "headline": "Coinbase在华盛顿州赢得质押诉讼",
+          "what": "华盛顿州法官裁定Coinbase的质押服务不构成州法下的证券，结束了3.5年的法律纠纷，验证了该交易所的质押商业模式和客户补偿。",
+          "coins": "以太坊；权益证明链广泛",
+          "timeUTC": "06:40 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger称比特币Taproot缺陷已在11月修复；现有七款应用受影响",
+          "what": "Ledger宣布已于11月修复比特币Taproot漏洞，但使用较旧应用版本的用户仍面临风险。在披露类似密钥泄露风险后，该公司将安全更新扩展到包括Kaspa和Qtum在内的七款额外应用。",
+          "coins": "比特币；Kaspa；Qtum；其他",
+          "timeUTC": "12:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ledger-says-bitcoin-taproot-flaw-was-patched-in-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "headline": "Zcash在测试网激活抗量子签名；主网升级即将到来",
+          "what": "Zcash的NU8升级引入了基于哈希的Bonsai地址用于抗量子交易，并冻结了对旧Sapling隐私池的新存款。主网激活日期尚未公布，但测试网部署预示着即将上线。",
+          "coins": "Zcash",
+          "timeUTC": "13:11 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "BitGo首席执行官：如果中本聪的币被盗并出售，比特币会'很快'恢复",
+          "what": "BitGo首席执行官迈克·贝尔舍在播客中辩称比特币的长期安全比中本聪历史持仓被破坏的理论风险更重要。他表示市场会吸收抛售并快速恢复。",
+          "coins": "比特币",
+          "timeUTC": "19:12 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761"
+        },
+        {
+          "headline": "三个沉寂10年以上的以太坊地址转移了1.33亿美元ETH",
+          "what": "三个超过10年未活动的以太坊地址在12月11日转移了约90,000枚ETH(价值约$133百万)，引发了关于这些地址代表原始持有者、早期交易所还是机构钱包再平衡的猜测。",
+          "coins": "以太坊",
+          "timeUTC": "12:25 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+        },
+        {
+          "headline": "TD Cowen在量子抛售后将2027年底比特币预测下调至$104,000",
+          "what": "TD Cowen在本周量子驱动市场下跌后下调了2027年底比特币预测，并下调了五家加密货币财务股票目标。这一修正反映了对近期加密货币强度信心的降低。",
+          "coins": "比特币；加密货币财务股票",
+          "timeUTC": "16:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+        },
+        {
+          "headline": "Robinhood预测市场激增117%，加密货币交易量减半",
+          "what": "Robinhood的预测市场平台事件合约成交量跳升117%，而平台上传统加密货币交易急剧下降，表明交易员在波动周期间可能从现货/期货转向事件合约押注。",
+          "coins": "加密货币广泛",
+          "timeUTC": "13:48 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December 2026 (Mon 14 Dec, 13:30 UTC)",
+      "typicalReaction": "如果CPI保持高位，可能会强化加元和风险情绪；如果走低，可能会缓和美联储降息预期并提振加密货币等风险资产。"
+    },
+    {
+      "event": "UK CPI Inflation December 2026 (Wed 16 Dec, 07:00 UTC)",
+      "typicalReaction": "英国通胀数据可能改变英格兰银行的利率预期；英央行决议随后数小时公布，为英镑和风险资产创造波动窗口。"
+    },
+    {
+      "event": "US Retail Sales December 2026 (Wed 16 Dec, 13:30 UTC)",
+      "typicalReaction": "强劲的零售额销售可能表明通胀粘性，推高美元和债券收益率(对加密货币看空)；弱势销售可能缓解通胀担忧并支撑风险偏好。"
+    },
+    {
+      "event": "Central bank rate decisions: Bank of England, ECB, Norges Bank (Thu 17 Dec)",
+      "typicalReaction": "主要央行决议可能会急剧改变风险情绪；加密货币通常在鹰派保持立场时走弱，在鸽派降息或指引时反弹。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基差",
+      "definition": "期货合约价格与标的资产现货价格之间的价差。正基差意味着期货交易价格高于现货(交易员预期价格上升)；负基差意味着期货交易价格低于现货。"
+    },
+    {
+      "term": "广度(市场广度)",
+      "definition": "给定日期资产或交易对上升与下降的百分比。广度高于50%表示市场广泛强劲；广度高于70%表示市场参与度非常高。"
+    },
+    {
+      "term": "交易所(场所)",
+      "definition": "可以交易加密货币或期货的平台。例子：币安、Bybit、OKX、Bitget、Gate。每个交易所有独立的订单簿，价格和费用可能略有不同。"
+    },
+    {
+      "term": "极度恐慌",
+      "definition": "加密货币恐惧和贪婪指数(0–100)的评分。极度恐慌(0–25)表示交易员陷入恐慌并可能投降；极度贪婪(75–100)表示交易员过度自信，价格可能过热。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续期货合约中交易员相互支付的利率。正资金费率意味着多头交易员支付给空头交易员(表明多头积极)；负资金费率意味着空头支付给多头(表明空头积极)。极端费率预示可能的反转。"
+    },
+    {
+      "term": "爆仓/清算",
+      "definition": "当交易员的杠杆头寸因损失超过保证金存款而被强制平仓。如果交易员用$100押注以10倍杠杆，在其$10,000头寸中损失超过$100，交易所将其平仓，交易员失去保证金。"
+    },
+    {
+      "term": "多空比率",
+      "definition": "押注价格上升(多头)的交易员与押注价格下跌(空头)的交易员的比率。比率2.0表示多头交易员数量是空头的两倍；比率0.5表示空头数量是多头的两倍。极端比率可能预示反转。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "永续期货合约使用的公允价值价格，根据现货价格加上基差调整计算。用于防止操纵；标记价格而非最后成交价决定爆仓。"
+    },
+    {
+      "term": "未平仓头寸量/持仓量",
+      "definition": "期货市场中所有未平仓多头和空头头寸的总价值(以美元或币种单位)。高持仓量表示交易员信心强；价格走势中持仓量上升表明该走势有持久力。"
+    },
+    {
+      "term": "永续合约/期货",
+      "definition": "允许您无需到期日期即可押注资产价格的合约。如果您认为比特币会上升，您做多；如果您认为会下跌，您做空。永续合约每8小时在多头和空头之间支付资金费率。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "衡量激进买盘与卖盘的指标。高于1.0表示更多交易员在激进买入(吃单方)；低于1.0表示更多在激进卖出。极端比率可能预示反转或认输。"
+    },
+    {
+      "term": "成交量",
+      "definition": "在交易所或特定合约上在特定时期内执行的交易总价值，通常以美元衡量。更高的成交量表示信心更强，流动性更好；低成交量表示信心低或交易员参与度低。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "d368bc328228923d"
+}
