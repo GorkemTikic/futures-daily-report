@@ -1,0 +1,178 @@
+{
+  "oneLine": "星期六比特币和以太坊分别上涨1.4%和0.6%，交易者采取防守立场同时开发者推进量子安全升级，但Solana协议重大安全漏洞和持续的融资担忧让整体情绪保持恐慌。",
+  "caveman": "星期六，两个最大的虚拟货币比特币和以太坊都小幅上涨——比特币上涨1.4%，以太坊上涨0.6%。最重要的事情是人们对量子计算机很担心——那是某天可能被发明出来的超强大计算机，能破解保护虚拟货币的代码。比特币的顶级专家说升级到新的安全代码必须成为他们现在最重要的工作。同时，以太坊开发者也在计划他们自己的量子安全修复。坏消息是有人黑客入侵了Solana区块链上的一个叫Hylo的借贷程序，在短短12秒内盗取了520万美元。另外，Ledger硬件钱包发现了一个问题，那些用它来买卖比特币Ordinals（特殊的数字收藏品）的人可能会丢失他们的币。大多数较小的虚拟货币下跌了，这说明人们都很害怕。这是令人担忧的一天——不是因为价格暴跌，而是因为所有这些安全问题。",
+  "priceVolumeSummary": "比特币和以太坊价格在所有五大主要交易所紧密对标（比特币区间47,599–47,620；以太坊1,457–1,458），币安在两者交易量领先：UTC日内比特币70.7亿美元，以太坊26.8亿美元。",
+  "positioningSummary": "融资费率在两个资产上都保持适度正值（币安比特币年化+2.15%，以太坊+1.66%），表明交易者尽管经历本周量子安全抛售，仍然愿意持有多头头寸。比特币未平仓量接近50.5亿美元；以太坊接近38.4亿美元。最大的交易者仍然做多为主（比特币大户多空比1.70:1，以太坊1.84:1），而且吃单买入量略超卖出量（比特币比率1.03，以太坊1.01），这说明尽管市场宽度为负——币安永续只有41%当日上涨——交易者仍有适度的激进买入。恐惧与贪婪指数从5略微上升到7（极度恐惧），因为市场总值下跌1.6%。",
+  "stocksSummary": "星期六美股和亚洲现货市场不交易。商品期货开放交易：黄金+0.06%，原油+0.14%，天然气−1.57%。韩国和香港股指期货作为周末参考市场有小幅波动。",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "下跌25.7%，没有与资产本身相关的明确公开原因；可能是一个低流动性代币的投机性或流动性大幅回调。",
+      "hasCause": false
+    },
+    {
+      "symbol": "PONSUSDT",
+      "explanation": "上涨25.1%，没有明确的公开原因；可能是对低流动性代币的投机性或协调零售兴趣。",
+      "hasCause": false
+    },
+    {
+      "symbol": "KITEUSDT",
+      "explanation": "下跌18.9%，没有明确的公开原因；可能是与已发布新闻无关的流动性不足或抛售压力。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "比特币密码学家表示量子签名升级'必须是比特币的首要任务'",
+        "what": "比特币核心开发者、曾为网络引入Schnorr签名的Tim Ruffing警告，人工智能发现的攻击可能在强大的量子计算机问世前就威胁私钥安全。他呼吁放弃secp256k1椭圆曲线加密是比特币的紧迫下一步。九名开发者承诺在2027年1月底前提出抗量子方案。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-12 (publication)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      },
+      {
+        "headline": "黑客在12秒内从Solana协议Hylo盗取520万美元",
+        "what": "攻击者利用闪电贷漏洞，在Hylo质押池协议的汇率差中获利，借入1800万美元的SOL并获得520万美元，而Hylo赚取了268万美元的费用。约40分钟后，攻击者在链上消息中吹嘘：'gg no re see you on x.com'。7月的审计曾标记该漏洞，但Hylo选择不修复。",
+        "coins": "SOL",
+        "timeUTC": "2026-12-12 22:16 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      },
+      {
+        "headline": "比特币ETF以571万美元周净流入打破六周出金纪录",
+        "what": "美国现货比特币ETF在截至周五的一周内吸收571万美元，打破已流出77.8亿美元的六周出金期。富达的FBTC领涨，本周净流入606万美元，但由于美联储收紧担忧，比特币基金周五流出197万美元。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-12 (week ending 2026-12-11)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      }
+    ],
+    "groups": {
+      "Quantum security and cryptography": [
+        {
+          "headline": "以太坊量子方案可能让小型验证者无法参与最终性投票",
+          "what": "以太坊开发者提议PQ-Orbit，将交易最终性投票权限制在按质押量排名前6,144的验证者，提高每个验证者的最大质押量至8,192 ETH并允许合并。此举优先考虑速度而非去中心化，目标在2027年第一季度与执行层量子安全升级保持一致。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-12 (Dec 11 draft, published Dec 12)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger证实比特币Taproot应用漏洞；从单个地址签署多笔交易的用户可能泄露了私钥",
+          "what": "Ledger比特币应用2.6.0版本以前的一个漏洞可能导致私钥泄露，如果用户从同一Taproot（bc1p）地址重复花费的话。该漏洞影响了出售Ordinals和其他基于Taproot资产的交易者。约22个地址被清空，合计约1.1个比特币。Ledger在11月12日修补了该漏洞，但在公开警告后才在12月11日披露该安全问题。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12 (confirmed Dec 11, reported Dec 12)",
+          "source": "CryptoSlate / The Block",
+          "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
+        },
+        {
+          "headline": "比特币闪电网络修复两个漏洞，防止待处理支付被盗风险",
+          "what": "对Eclair和LDK库的两次更新修补了漏洞，这些漏洞可能允许攻击者在路由中盗取待处理支付。Eclair操作员可以在开放通道的情况下升级；嵌入LDK的服务必须提供修补版本的库。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "美国现货比特币ETF单日净流入合计493万美元；富达FBTC本周吸收606万美元",
+          "what": "在六周撤出后，比特币ETF资金流向势头改变，周一（214万美元）、周二（418万美元）和周三（177万美元）净流入，然后周四（-41万美元）和周五（-197万美元）恢复出金。富达FBTC本周领涨606万美元，超过所有12只基金合计净流入。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12 (week ending 2026-12-11)",
+          "source": "CryptoSlate / The Block",
+          "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Coinbase首席执行官Armstrong表示加密货币将成为'人工智能的首选货币'",
+          "what": "Armstrong辩称加密货币提供法定货币无法匹敌的数学证明和保证，将数字资产定位为AI-AI和AI-人类交易的自然选择。未提供具体时间表。",
+          "coins": "general",
+          "timeUTC": "2026-12-12",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-11",
+    "summary": "美国现货比特币ETF在截至12月11日周五的一周内净流入571万美元，打破六周出金纪录。富达FBTC领涨606万美元。周五在中周两天强劲买入后出金197万美元。",
+    "source": "The Block / SoSoValue",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  },
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December (Mon 14 Dec, 13:30 UTC)",
+      "typicalReaction": "中等影响数据；通胀数据可能改变包括加密货币在内的增长资产的风险情绪。"
+    },
+    {
+      "event": "UK CPI Inflation December (Wed 16 Dec, 07:00 UTC)",
+      "typicalReaction": "中等影响；与英镑和更广泛的宏观情绪相关。"
+    },
+    {
+      "event": "US Retail Sales December (Wed 16 Dec, 13:30 UTC)",
+      "typicalReaction": "对整体风险偏好中等影响；对美元敏感。"
+    },
+    {
+      "event": "Bank of England MPC Rate Decision (Thu 17 Dec, 12:00 UTC)",
+      "typicalReaction": "央行利率变动影响资本流动和宏观波动。"
+    },
+    {
+      "event": "ECB Rate Decision (Thu 17 Dec, 12:45 UTC)",
+      "typicalReaction": "欧央行政策推动欧元和更广泛的欧洲资产情绪。"
+    },
+    {
+      "event": "Bank of Japan Rate Decision (Fri 18 Dec, 00:00 UTC)",
+      "typicalReaction": "日本央行决定影响日元套利交易和区域风险偏好。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基差",
+      "definition": "现货价格与期货价格之间的差异。正基差意味着期货交易价格高于现货资产。"
+    },
+    {
+      "term": "市场宽度",
+      "definition": "交易所上某一天涨价的代币相对下跌代币的百分比，用于衡量整体市场情绪。"
+    },
+    {
+      "term": "恐惧与贪婪指数",
+      "definition": "一个从0（极度恐惧）到100（极度贪婪）的情绪指标，基于波动率、动力、交易量、社交媒体和其他市场信号。"
+    },
+    {
+      "term": "融资费率",
+      "definition": "永续期货中多空交易者之间的定期支付，用于保持价格与现货市场对标。正费率表示多头支付空头；负费率表示空头支付多头。"
+    },
+    {
+      "term": "多空比",
+      "definition": "市场中多头头寸与空头头寸的比率，显示有多少交易者押注价格上升对下降。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于计算永续期货未实现收益和亏损的参考价格，旨在防止操纵和与现货市场的极端偏离。"
+    },
+    {
+      "term": "未平仓量",
+      "definition": "永续或期货合约中所有未平仓杠杆头寸的总价值，以美元或币计。未平仓量上升表示新资金进入；下降表示头寸平仓。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "市价买单与市价卖单的比率；高于1.0表示更激进的买入，低于1.0表示更激进的卖出。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所最大交易者中多头与空头的比率，显示最大的资金是净做多还是净做空。"
+    },
+    {
+      "term": "交易量",
+      "definition": "一段时间内交易所交易合约的总名义价值，以美元或计价资产计。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "93b76d44385fcd6d"
+}

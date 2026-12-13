@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-12T00:08:08.737Z",
-  "count": 178,
+  "generatedAt": "2026-12-13T00:09:23.937Z",
+  "count": 179,
   "counts": {
-    "total": 178,
-    "market": 91,
+    "total": 179,
+    "market": 92,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-11",
+  "latest": "2026-12-12",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-12",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 1.3987473903966567,
+        "ETH": 0.5942111002222185
+      },
+      "marketSummary": "Bitcoin and Ethereum both rose 1.4% and 0.6% on Saturday as traders positioned defensively while developers rushed quantum-security upgrades, while a major Solana protocol hack and persistent funding concerns kept broader sentiment fearful.",
+      "oneLine": "Bitcoin and Ethereum both rose 1.4% and 0.6% on Saturday as traders positioned defensively while developers rushed quantum-security upgrades, while a major Solana protocol hack and persistent funding concerns kept broader sentiment fearful.",
+      "newsCount": 8,
+      "topMover": {
+        "symbol": "SKYAIUSDT",
+        "chgPct": -25.643099822035264
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-12/summary_2026-12-12.html",
+        "pdf": "reports/2026-12-12/summary_2026-12-12.pdf",
+        "md": "reports/2026-12-12/summary_2026-12-12.md"
+      }
+    },
     {
       "date": "2026-12-11",
       "kind": "market",

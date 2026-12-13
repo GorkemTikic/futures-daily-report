@@ -1,0 +1,177 @@
+{
+  "oneLine": "Bitcoin and Ethereum both rose 1.4% and 0.6% on Saturday as traders positioned defensively while developers rushed quantum-security upgrades, while a major Solana protocol hack and persistent funding concerns kept broader sentiment fearful.",
+  "caveman": "On Saturday, the two biggest cryptocurrencies, Bitcoin and Ethereum, both went up a little — Bitcoin by 1.4 percent and Ethereum by 0.6 percent. The big thing happening was that people were very worried about quantum computers — special super-powerful computers that might be invented someday and could break the codes that protect cryptocurrencies. So Bitcoin's top expert said upgrading to new security codes has to be their most important job right now. At the same time, Ethereum developers were planning their own quantum security fixes. On the bad side, someone hacked into a lending program called Hylo on the Solana blockchain and stole $5.2 million in just 12 seconds. Also, there was a problem found in Ledger hardware wallets where people who used them to buy and sell Bitcoin Ordinals (special digital collectibles) could have lost their coins. Most of the smaller cryptocurrencies went down, which shows people were scared. It was a worrying day — not because prices crashed, but because of all the security problems.",
+  "priceVolumeSummary": "Bitcoin and Ethereum prices aligned tightly across all five major venues (BTC ranged 47,599–47,620; ETH 1,457–1,458), with Binance leading volume in both: BTC $7.07 billion and ETH $2.68 billion over the UTC day.",
+  "positioningSummary": "Funding rates stayed modestly positive across both assets (BTC +2.15% annualized at Binance, ETH +1.66%), signaling traders still willing to hold long positions despite the week's quantum-security selloff. Open interest for BTC held near 5.05 billion USD; ETH near 3.84 billion USD. The largest traders remained overweight long (BTC top-position ratio 1.70:1, ETH 1.84:1), and taker buy volume slightly exceeded sell volume (BTC ratio 1.03, ETH 1.01), suggesting modest aggressive buying despite negative market breadth—only 41% of Binance perpetuals were up on the day. Fear & Greed ticked up slightly to 7 (Extreme Fear) from 5, as the market cap declined 1.6%.",
+  "stocksSummary": "Saturday is not a trading day for US equities or Asian cash markets. Commodity futures open: gold +0.06%, crude oil +0.14%, natural gas −1.57%. Korean and Hong Kong stock perps showed minor moves as weekend reference markets.",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "Crashed 25.7% with no clear public cause tied to the asset itself; likely a sharp speculative or liquidity unwind in an illiquid token.",
+      "hasCause": false
+    },
+    {
+      "symbol": "PONSUSDT",
+      "explanation": "Surged 25.1% with no clear public cause; speculative or coordinated retail interest in a low-liquidity token.",
+      "hasCause": false
+    },
+    {
+      "symbol": "KITEUSDT",
+      "explanation": "Fell 18.9% with no clear public cause; likely illiquidity or selling pressure unrelated to published news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin cryptographer says quantum signature upgrade 'has to be Bitcoin's top priority'",
+        "what": "Tim Ruffing, a Bitcoin core developer who brought Schnorr signatures to the network, warned that an AI-discovered attack could threaten private keys well before powerful quantum computers exist. He called moving away from secp256k1 elliptic-curve cryptography Bitcoin's urgent next step. Nine developers pledged post-quantum proposals by end of January 2027.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-12 (publication)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      },
+      {
+        "headline": "Hacker steals $5.2 million from Solana protocol Hylo in 12 seconds",
+        "what": "An attacker used flash loans to exploit a gap between exchange rates in the Hylo staking pool protocol, borrowing $18 million in SOL and pocketing $5.2 million while Hylo earned $2.68 million in fees. About 40 minutes later, the attacker bragged in an on-chain message: 'gg no re see you on x.com.' A July audit had flagged the flaw, but Hylo chose not to fix it.",
+        "coins": "SOL",
+        "timeUTC": "2026-12-12 22:16 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      },
+      {
+        "headline": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow",
+        "what": "U.S. spot Bitcoin ETFs took in $571 million for the week ending Friday, breaking a six-week outflow period that had drained $7.78 billion. Fidelity's FBTC led the bounce with $606 million inflows over the week, though Bitcoin funds shed $197 million on Friday amid Fed tightening concerns.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-12 (week ending 2026-12-11)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      }
+    ],
+    "groups": {
+      "Quantum security and cryptography": [
+        {
+          "headline": "Ethereum quantum proposal could leave smaller validators without finality votes",
+          "what": "Ethereum developers proposed PQ-Orbit, limiting transaction finality votes to the top 6,144 validators by stake, raising max stake per validator to 8,192 ETH and allowing consolidation. The move prioritizes speed over decentralization, targeting Q1 2027 to align with execution-layer quantum security upgrades.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-12 (Dec 11 draft, published Dec 12)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger confirms Bitcoin Taproot app flaw; users who signed many transactions from one address may have exposed private keys",
+          "what": "A vulnerability in Ledger Bitcoin app versions older than 2.6.0 could leak private keys if a user spent repeatedly from the same Taproot (bc1p) address. The flaw affected traders selling Ordinals and other Taproot-based assets. Roughly 22 addresses were emptied totaling ~1.1 BTC. Ledger patched the flaw on Nov. 12 but did not disclose the security issue until Dec. 11 after public warnings.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12 (confirmed Dec 11, reported Dec 12)",
+          "source": "CryptoSlate / The Block",
+          "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
+        },
+        {
+          "headline": "Bitcoin Lightning fixes two flaws that could put pending payments at risk of theft",
+          "what": "Two updates to Eclair and LDK libraries patch vulnerabilities allowing attackers to steal pending payments mid-route. Eclair operators can upgrade with channels open; services embedding LDK must ship a patched library.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "US spot Bitcoin ETFs posted $493 million in combined daily inflows; Fidelity FBTC drew $606M for the week",
+          "what": "Bitcoin ETF fund flow momentum shifted after six weeks of withdrawals, with daily inflows on Monday ($214M), Tuesday ($418M), and Wednesday ($177M), before outflows resumed Thursday (−$41M) and Friday (−$197M). Fidelity's FBTC led the week at $606M, more than the net inflow for all 12 funds combined.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12 (week ending 2026-12-11)",
+          "source": "CryptoSlate / The Block",
+          "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Coinbase CEO Armstrong says crypto will become 'preferred currency of AI'",
+          "what": "Armstrong argues that crypto offers mathematical proofs and guarantees that fiat currencies cannot match, positioning digital assets as the natural choice for AI-to-AI and AI-to-human transactions. No concrete timeline provided.",
+          "coins": "general",
+          "timeUTC": "2026-12-12",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-11",
+    "summary": "US spot Bitcoin ETFs logged $571 million in net inflows for the week ending Friday, December 11, breaking a six-week outflow streak. Fidelity's FBTC led with $606 million. Friday saw $197 million in outflows after two days of strong buying midweek.",
+    "source": "The Block / SoSoValue",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  },
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December (Mon 14 Dec, 13:30 UTC)",
+      "typicalReaction": "Medium-impact data; inflation figures can shift risk sentiment for growth assets including crypto."
+    },
+    {
+      "event": "UK CPI Inflation December (Wed 16 Dec, 07:00 UTC)",
+      "typicalReaction": "Medium-impact; relevant for GBP and broader macro sentiment."
+    },
+    {
+      "event": "US Retail Sales December (Wed 16 Dec, 13:30 UTC)",
+      "typicalReaction": "Medium-impact on broad risk appetite; USD-sensitive."
+    },
+    {
+      "event": "Bank of England MPC Rate Decision (Thu 17 Dec, 12:00 UTC)",
+      "typicalReaction": "Central bank rate moves influence capital flows and macro volatility."
+    },
+    {
+      "event": "ECB Rate Decision (Thu 17 Dec, 12:45 UTC)",
+      "typicalReaction": "ECB policy drives EUR and broader European asset sentiment."
+    },
+    {
+      "event": "Bank of Japan Rate Decision (Fri 18 Dec, 00:00 UTC)",
+      "typicalReaction": "BOJ decisions affect JPY carry trades and regional risk appetite."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The difference between the spot price and the futures price. A positive basis means futures are trading higher than the underlying asset."
+    },
+    {
+      "term": "Breadth",
+      "definition": "The percentage of tokens on an exchange that rose versus fell on a given day, used to gauge overall market sentiment."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A sentiment gauge ranging from 0 (Extreme Fear) to 100 (Extreme Greed), based on volatility, momentum, volume, social media, and other market signals."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long and short traders in perpetual futures, used to keep prices aligned with the underlying spot market. Positive rates mean longs pay shorts; negative means shorts pay longs."
+    },
+    {
+      "term": "Long/Short ratio",
+      "definition": "The ratio of long positions to short positions in the market, showing how many traders bet the price will rise versus fall."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate unrealized gains and losses on perpetual futures, designed to prevent manipulation and extreme divergence from the spot market."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all open leveraged positions in perpetual or futures contracts, measured in USD or coins. Rising OI shows new money entering; falling OI shows positions closing."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders to market sell orders; above 1.0 indicates more aggressive buying, below 1.0 indicates more aggressive selling."
+    },
+    {
+      "term": "Top-position ratio",
+      "definition": "The long-to-short ratio among the largest traders on an exchange, showing whether the biggest money is net long or short."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total notional value of contracts traded on an exchange over a time period, measured in USD or the quote asset."
+    }
+  ],
+  "_source": "cli"
+}

@@ -1,0 +1,178 @@
+{
+  "oneLine": "Cumartesi günü Bitcoin ve Ethereum sırasıyla yüzde 1,4 ve yüzde 0,6 oranında yükselirken, tüccarlar savunmacı konumlanmaya geçti ve geliştiriciler kuantum güvenliğine acil güncelleme yaparken, Solana protokolündeki büyük bir hack ve devam eden finansman endişeleri pazar duyarlılığını korkulu tuttu.",
+  "caveman": "Cumartesi günü dünyanın en büyük iki kripto parası Bitcoin ve Ethereum biraz yükseldi — Bitcoin yüzde 1,4 oranında, Ethereum yüzde 0,6 oranında. En önemli olay insanların kuantum bilgisayarları hakkında çok endişeli olmasıydı — bunlar hayal meyal bir gün ortaya çıkabilecek süper güçlü bilgisayarlar ve kripto para birimlerini koruyan kodları kırabileceği. Bitcoin'in en ünlü uzmanı bu yükseltmelerin Bitcoin'in şu anda en önemli işi olması gerektiğini söyledi. Ethereum geliştiricileri de kendi kuantum güvenliği düzeltmelerini planlıyorlardı. Kötü tarafta, Solana blokzincirindeki Hylo adlı bir borç verme programına biri saldırdı ve sadece 12 saniyede 5,2 milyon dolar çaldı. Ayrıca Ledger donanım cüzdanlarında Bitcoin Ordinals adlı özel dijital koleksiyonları satmak için kullanan insanların paralarını kaybetmiş olabilecekleri bir sorun bulundu. Daha küçük kripto paralar düştü — bu insanların korktuğunu gösteriyor. Korkunç bir gündü — fiyatlar çökmedi ama güvenlik sorunları çok fazla oldu.",
+  "priceVolumeSummary": "Bitcoin ve Ethereum fiyatları beş büyük borsada sıkı bir şekilde hizalıydı (BTC 47.599–47.620 arasında değişti; ETH 1.457–1.458), Binance her ikisinde de hacim açısından öncü pozisyondaydı: BTC 7,07 milyar dolar ve ETH 2,68 milyar dolar UTC günü boyunca.",
+  "positioningSummary": "Finansman oranları her iki varlıkta da ılımlı pozitif kaldı (Binance'de BTC +yüzde 2,15 yıllıklandırılmış, ETH +yüzde 1,66%), hafta boyunca yaşanan kuantum-güvenliği satışına rağmen tüccarların uzun pozisyonlarını tutmaya istekli olduğunu gösteriyor. BTC için açık pozisyon 5,05 milyar USD'ye yakın kaldı; ETH 3,84 milyar USD'ye yakın. En büyük tüccarlar uzun pozisyonlarda overweight kaldı (BTC en büyük pozisyon oranı 1,70:1, ETH 1,84:1) ve alıcı satın alma hacmi satış hacminden biraz fazla oldu (BTC oranı 1,03, ETH 1,01) — negatif pazar genişliğine rağmen ılımlı agresif alımı gösteriyor; Binance vadeli işlemlerinin yalnızca yüzde 41'i günde yükseldi. Korku & Açgözlülük indeksi hafifçe 5'ten 7'ye (Aşırı Korku) çıktı ve pazar hacmi yüzde 1,6 oranında düştü.",
+  "stocksSummary": "Cumartesi ABD hisseleri ve Asya nakit piyasaları için bir işlem günü değildir. Emtia vadeli işlemleri açık: altın +yüzde 0,06%, ham petrol +yüzde 0,14%, doğal gaz −yüzde 1,57%. Kore ve Hong Kong hisse senedi vadeli işlemleri hafta sonu referans piyasaları olarak küçük hareketler gösterdi.",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "Varlığın kendisine bağlı net bir kamu nedeni olmadan yüzde 25,7 oranında düştü; muhtemelen likit olmayan bir tokende keskin bir spekülatif ya da likidite geri çekilişi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "PONSUSDT",
+      "explanation": "Net bir kamu nedeni olmadan yüzde 25,1 oranında sıçradı; düşük likiditeyi olan bir tokende spekülatif veya koordineli perakende ilgisi.",
+      "hasCause": false
+    },
+    {
+      "symbol": "KITEUSDT",
+      "explanation": "Net bir kamu nedeni olmadan yüzde 18,9 oranında düştü; muhtemelen yayınlanan haberlerle ilgisiz likidite eksikliği veya satış baskısı.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin kriptografı kuantum imza yükseltmesinin 'Bitcoin'in en önemli önceliği olması gerektiğini' söyledi",
+        "what": "Bitcoin ana geliştirici Tim Ruffing, Schnorr imzalarını ağa getiren kişi, yapay zeka tarafından keşfedilen bir saldırının güçlü kuantum bilgisayarları ortaya çıkmadan çok önce özel anahtarları tehdit edebileceği konusunda uyarıda bulundu. Secp256k1 eliptik eğri kriptografisinden uzaklaşmayı Bitcoin'in acil bir sonraki adımı olarak nitelendirdi. Dokuz geliştirici Ocak 2027 sonuna kadar kuantum sonrası öneriler sunmayı taahhüt etti.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-12 (publication)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      },
+      {
+        "headline": "Hacker Solana protokolü Hylo'dan 12 saniyede 5,2 milyon dolar çaldı",
+        "what": "Saldırgan, Hylo stake havuzu protokolündeki döviz kurları arasındaki boşluğu istismar etmek için flash krediler kullandı, 18 milyon dolar SOL ödünç alıp 5,2 milyon dolar cebe attı ve Hylo ücretlerden 2,68 milyon dolar kazandı. Yaklaşık 40 dakika sonra saldırgan zincir üstü bir mesajda böbürlendi: 'gg no re see you on x.com.' Temmuz denetimi kusuru işaretlemişti ama Hylo bunu düzeltmemeyi tercih etti.",
+        "coins": "SOL",
+        "timeUTC": "2026-12-12 22:16 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      },
+      {
+        "headline": "Bitcoin ETF'leri altı haftalık çıkış serisini 571 milyon dolarlık haftalık girişle kırdı",
+        "what": "ABD spot Bitcoin ETF'leri Cuma günü biten hafta için 571 milyon dolar aldı ve 7,78 milyar dolar boşaltan altı haftalık bir çıkış dönemini kırdı. Fidelity'nin FBTC haftanın başında 606 milyon dolar giriş kaydederek sıçramayı öncü tuttu, ancak Bitcoin fonları Fed sıkılaştırma endişeleri ortasında Cuma günü 197 milyon dolar kaybetti.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-12 (week ending 2026-12-11)",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      }
+    ],
+    "groups": {
+      "Quantum security and cryptography": [
+        {
+          "headline": "Ethereum kuantum önerisi daha küçük validatörleri kesinlik oylarından mahrum bırakabilir",
+          "what": "Ethereum geliştiricileri PQ-Orbit'i önerdi ve işlem kesinlik oylarını hisseye göre en iyi 6.144 validatörle sınırlandırdı, validatör başına maksimum hisseyi 8.192 ETH'ye çıkardı ve konsolidasyona izin verdi. Bu hamle merkeziyetsizlik yerine hızı öncelik verir ve uygulama katmanı kuantum güvenliği yükseltmeleriyle hizalamak için Q1 2027'yi hedefler.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-12 (Dec 11 draft, published Dec 12)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger Bitcoin Taproot uygulaması hatasını doğruladı; tek bir adresten birçok işlemi imzalayan kullanıcılar özel anahtarlarını ifşa etmiş olabilir",
+          "what": "Ledger Bitcoin uygulamasının 2.6.0'dan eski sürümlerindeki bir güvenlik açığı, kullanıcı aynı Taproot (bc1p) adresinden tekrar tekrar harcama yaptığında özel anahtarları sızıtabilirdi. Hata, Ordinals ve diğer Taproot tabanlı varlıkları satan tüccarları etkiledi. Yaklaşık 22 adres boşaltıldı ve toplamda ~1,1 BTC'ye ulaştı. Ledger hatayı Kas. 12'de yamaladı ancak güvenlik sorununu halka açık uyarılardan sonra Ara. 11'e kadar açıklamadı.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12 (confirmed Dec 11, reported Dec 12)",
+          "source": "CryptoSlate / The Block",
+          "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
+        },
+        {
+          "headline": "Bitcoin Lightning bekleyen ödemeleri hırsızlık riskine atabilecek iki kusuru düzeltti",
+          "what": "Eclair ve LDK kütüphanelerine iki güncelleme, saldırganların rota ortasında bekleyen ödemeleri çalmasına izin veren güvenlik açıklarını yamaladı. Eclair operatörleri kanallar açıkken yükseltebilir; LDK'yı gömülü hizmetler yamalı bir kütüphane göndermeli.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "ABD spot Bitcoin ETF'leri birleştirilmiş günlük girişlerde 493 milyon dolar kaydetti; Fidelity FBTC hafta için 606 milyon dolar çekti",
+          "what": "Bitcoin ETF fon akışı momentumu altı haftalık çekilişlerin ardından değişti; Pazartesi (214 milyon dolar), Salı (418 milyon dolar) ve Çarşamba (177 milyon dolar) günlerinde günlük girişler vardı ve çıkışlar Perşembe (−41 milyon dolar) ve Cuma (−197 milyon dolar) günlerinde devam etti. Fidelity'nin FBTC haftayı 606 milyon dolarla öncü tuttu — tüm 12 fonun birleştirilmiş net girişinden fazla.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-12 (week ending 2026-12-11)",
+          "source": "CryptoSlate / The Block",
+          "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Coinbase CEO'su Armstrong kripto paranın 'yapay zekanın tercih edilen para birimi' olacağını söyledi",
+          "what": "Armstrong kripto paranın fiat para birimlerinin eşleştiremediği matematiksel kanıtlar ve garantiler sunduğunu ve dijital varlıkları yapay zeka-yapay zeka ve yapay zeka-insan işlemleri için doğal seçim olarak konumlandırdığını savunuyor. Somut bir zaman çizelgesi sağlanmadı.",
+          "coins": "general",
+          "timeUTC": "2026-12-12",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-11",
+    "summary": "ABD spot Bitcoin ETF'leri 11 Aralık Cuma günü biten hafta için 571 milyon dolar net giriş kaydetti ve altı haftalık çıkış serisini kırdı. Fidelity'nin FBTC 606 milyon dolar ile öncü pozisyondaydı. Cuma günü haftanın ortasında iki gün güçlü alımından sonra 197 milyon dolar çıkış gördü.",
+    "source": "The Block / SoSoValue",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  },
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December (Mon 14 Dec, 13:30 UTC)",
+      "typicalReaction": "Orta düzey etkili veri; enflasyon rakamları kripto para dahil büyüme varlıklarının risk duyarlılığını değiştirebilir."
+    },
+    {
+      "event": "UK CPI Inflation December (Wed 16 Dec, 07:00 UTC)",
+      "typicalReaction": "Orta düzey etkili; GBP ve daha geniş makro duyarlılık için ilgili."
+    },
+    {
+      "event": "US Retail Sales December (Wed 16 Dec, 13:30 UTC)",
+      "typicalReaction": "Geniş risk iştahı üzerinde orta düzey etki; USD'ye duyarlı."
+    },
+    {
+      "event": "Bank of England MPC Rate Decision (Thu 17 Dec, 12:00 UTC)",
+      "typicalReaction": "Merkez bankası oran hareketleri sermaye akışlarını ve makro oynaklığını etkiler."
+    },
+    {
+      "event": "ECB Rate Decision (Thu 17 Dec, 12:45 UTC)",
+      "typicalReaction": "ECB politikası EUR'u ve daha geniş Avrupa varlık duyarlılığını yönlendirir."
+    },
+    {
+      "event": "Bank of Japan Rate Decision (Fri 18 Dec, 00:00 UTC)",
+      "typicalReaction": "BOJ kararları JPY taşıma işlemlerini ve bölgesel risk iştahını etkiler."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "Spot fiyat ile vadeli işlem fiyatı arasındaki fark. Pozitif bir basis, vadeli işlemlerin temel alınan varlıktan daha yüksek işlem gördüğü anlamına gelir."
+    },
+    {
+      "term": "Pazar Genişliği",
+      "definition": "Belirli bir gün içinde bir borsada fiyatı yükselen jetonların yüzdesine karşı düşenlerin yüzdesinin karşılaştırılması; genel pazar duyarlılığını ölçmek için kullanılır."
+    },
+    {
+      "term": "Korku ve Açgözlülük Endeksi",
+      "definition": "0 (Aşırı Korku) ile 100 (Aşırı Açgözlülük) arasında değişen bir duyarlılık ölçütü; oynaklık, momentum, hacim, sosyal medya ve diğer pazar sinyallerine dayanır."
+    },
+    {
+      "term": "Finansman Oranı",
+      "definition": "Vadeli işlemlerde uzun ve kısa tüccarlar arasında yapılan periyodik ödeme; fiyatları temel alınan spot piyasaya hizalamak için kullanılır. Pozitif oranlar uzunların kısalara ödeme yaptığı anlamına gelir; negatif oranlar kısaların uzunlara ödeme yaptığı anlamına gelir."
+    },
+    {
+      "term": "Uzun/Kısa Pozisyon Oranı",
+      "definition": "Piyasadaki uzun pozisyonların kısa pozisyonlara oranı; kaç tüccarın fiyatın yükselceğine karşı düşeceğine bahis oynadığını gösterir."
+    },
+    {
+      "term": "İşaretleme Fiyatı",
+      "definition": "Vadeli işlemlerde gerçekleşmemiş kazanç ve kayıpları hesaplamak için kullanılan referans fiyat; manipülasyonu önlemek ve spot piyasadan aşırı sapmaları önlemek için tasarlanmıştır."
+    },
+    {
+      "term": "Açık Pozisyon",
+      "definition": "Vadeli işlem veya vadeleri gelecek sözleşmelerdeki tüm açık kaldıraçlı pozisyonların toplam değeri (USD veya coin cinsinden). Artan açık pozisyon yeni paranın giriş yaptığını; düşen açık pozisyon pozisyonların kapandığını gösterir."
+    },
+    {
+      "term": "Alıcı/Satıcı Oranı",
+      "definition": "Pazar alış emirlerinin pazar satış emirlerine oranı; 1,0'ın üstünde daha agresif alımı, 1,0'ın altında daha agresif satımı gösterir."
+    },
+    {
+      "term": "En Büyük Pozisyonlar Oranı",
+      "definition": "Bir borsadaki en büyük tüccarlar arasındaki uzun-kısa oranı; en büyük paranın net uzun veya kısa olup olmadığını gösterir."
+    },
+    {
+      "term": "Hacim",
+      "definition": "Belirli bir dönemde bir borsadaki işlem gören sözleşmelerin toplam nominal değeri (USD veya alıntı varlığı cinsinden)."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "93b76d44385fcd6d"
+}
