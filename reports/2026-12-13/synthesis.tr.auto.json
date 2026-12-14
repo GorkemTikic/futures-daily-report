@@ -1,0 +1,154 @@
+{
+  "oneLine": "Bitcoin ve Ethereum 13 Aralık'ta sırasıyla 47.575 ve 1.469 dolar seviyelerine yakın sabit kalmışken, aşırı korku devam etti, kripto çiftlerin %56'sında satıcılar alıcıları geçti ve kuantum güvenliği pazar gündeminin öncü konusu oldu.",
+  "caveman": "13 Aralık Pazar günü Bitcoin ve Ethereum fiyatları başladığı yerden neredeyse hiç hareket etmedi—Bitcoin yaklaşık 47.575 dolar civarında, Ethereum da 1.469 dolar civarında kaldı. Ama kripto piyasasının geri kalanı korkunç durumda: Binance'deki dijital paraların neredeyse %56'sı fiyat olarak düştü, sadece %44'ü yükseldi. Korku ölçütü aşırı korku gösteriyor, dün gibi aynısı. İki büyük haber piyasanın duygulanışını etkiledi: geliştiriciler Bitcoin ve Ethereum'u kuantum bilgisayar saldırılarından korumak için çalışmaya başladı, ve Michael Saylor (MicroStrategy adında büyük bir Bitcoin şirketi yönetenin) daha fazla Bitcoin alabileceğini ima etti. Bu endişe verici bir günde, fiyatlar çakılmadığı için değil, çünkü korku aşırı kaldı ve çoğu paralar satılıyordu.",
+  "priceVolumeSummary": "Bitcoin ve Ethereum fiyatları beş ana borsada (Binance, OKX, Bybit, Bitget, Gate) neredeyse sabit kaldı, borsalar fiyat konusunda yakından uyum gösteriyor. Binance, Bitcoin'de 7,5 milyar dolar ve Ethereum'da 3,5 milyar dolar ile her iki varlıkta da işlem hacmini öncü konuma taşıdı.",
+  "positioningSummary": "Finansman oranları çok düşük veya sıfıra yakın (Bitcoin %0,31 yıllıklandırılmış, Ethereum %0,96), kaldıraçlı pozisyonları tutmanın minimum maliyetini gösteriyor. Bitcoin'de tüm tüccarlar arasında long/short oranı 2,1'e 1 ve en büyük tüccarlar arasında daha eğik (1,6'ya 1), tüccarların çoğunun fiyatların yükselmesine bahis yaptığını gösteriyor. Ethereum'da long/short oranı 1,9'a 1 ve açık faiz gün içerisinde %2,3 arttı, tüccarların bahis eklediğini gösteriyor. Alım baskısı mütevazıydı—alıcı satıcı oranları Bitcoin'de hafif net alımı (1.025) ve Ethereum'da neredeyse dengeli baskıyı gösteriyor (0.998). Daha geniş pazar zayıftı: Binance'nin kripto çiftlerinin sadece %44'ü yükseldi, %56'sı düştü, satıcıların üstün konumda olduğunu gösteriyor.",
+  "stocksSummary": "Cuma günü (hafta sonu öncesi en son ABD borsa seansında), ABD hisse senetleri mütevazı yükseldi: S&P 500 proxy'si (SPY) %0,25 kazandı ve teknoloji hisseleri (ONEQ) %0,99 yükseldi. Asya'da en son veriler yarı iletken zayıflığını gösteriyor: Güney Kore'nin SK Hynix %0,73 düştü ve Samsung Electronics %1,03 düştü. Altın %0,26 oranında 3.739 dolar seviyesine yükseldi.",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "AT %58 çöktü, 13 Aralık'ta mevcut haberlerde veya pazar katalizörlerinde açık bir kamu nedeni bulunamamıştır.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "EDEN %49 rallisini gerçekleştirdi, mevcut haber kaynaklarında tanımlanmış bir açıklama yoktur.",
+      "hasCause": false
+    },
+    {
+      "symbol": "1000000MOGUSDT",
+      "explanation": "1000000MOG (bir meme tokeni) %25 kazandı, mevcut raporlamada atfedilen bir sebep yoktur.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Vitalik ve Bitcoin geliştiricileri kuantuma dayanıklı kriptografiyi önceliklendiriyor",
+        "what": "Ethereum'un kurucusu Vitalik Buterin, Ethereum'un kuantum savunmasında net değerini riske atacağını söyledi, erken Bitcoin geliştiricileri ise P-521 gibi kuantuma dayanıklı imzaları benimsemenin aciliyetini vurguladı. Bu, kuantum bilgisayarların sonunda mevcut kriptografiyi tehdit edebileceğine dair artan endişeyi yansıtıyor.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "2026-12-13 02:16 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest"
+      },
+      {
+        "headline": "MicroStrategy'nin Saylor'ı başka bir Bitcoin satın almasını ima ediyor",
+        "what": "Michael Saylor, şirketin hisse geri satın alımları en son çeyrekte 2 milyar dolara ulaştıktan sonra MicroStrategy'nin daha fazla Bitcoin alabileceğini sinyal verdi. Hisse satışlarından topladığı sermayenin neredeyse %92'si geri satın alımlara gitti, kurumlararası Bitcoin iştahının devam ettiğini gösteriyor.",
+        "coins": "Bitcoin",
+        "timeUTC": "2026-12-13 23:09 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+      },
+      {
+        "headline": "Rus firması A7'nin 10 milyar dolarlık USDT-ruble takas planını yürüttüğü iddia ediliyor",
+        "what": "Financial Times, yaptırımlar altındaki Rus firması A7'nin potansiyel yaptırım kaçırma planında nakit ve Tether stablecoin'lerini takas eden bir işletme yürüttüğünü bildirdi. Düzenleme, müşterilerin USDT için takas yapmak üzere nakit getirdikleri bir Moskova ofisini içeriyordu.",
+        "coins": "Tether (USDT)",
+        "timeUTC": "2026-12-13 19:01 UTC",
+        "source": "The Block (citing FT)",
+        "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Rus firması A7'nin 10 milyar dolarlık USDT-ruble takas planını yürüttüğü iddia ediliyor",
+          "what": "Financial Times, yaptırımlar altındaki Rus firması A7'nin potansiyel yaptırım kaçırma planında nakit ve Tether stablecoin'lerini takas eden bir işletme yürüttüğünü bildirdi. Düzenleme, müşterilerin USDT için takas yapmak üzere nakit getirdikleri bir Moskova ofisini içeriyordu.",
+          "coins": "Tether (USDT)",
+          "timeUTC": "2026-12-13 19:01 UTC",
+          "source": "The Block (citing FT)",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "MicroStrategy'nin Saylor'ı başka bir Bitcoin satın almasını ima ediyor",
+          "what": "Michael Saylor, şirketin hisse geri satın alımları en son çeyrekte 2 milyar dolara ulaştıktan sonra MicroStrategy'nin daha fazla Bitcoin alabileceğini sinyal verdi. Hisse satışlarından topladığı sermayenin neredeyse %92'si geri satın alımlara gitti, kurumlararası Bitcoin iştahının devam ettiğini gösteriyor.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-13 23:09 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Lightning Network, tek QR kodu ticari satış noktasını desteklemeyi ekliyor",
+          "what": "LND (Lightning Network Daemon) 9 Aralık'ta standart yapılara BOLT 12 alımı etkinleştirmek için kodu birleştirdi, Bitcoin tüccarlarının her işlem için yeni bir tane oluşturmak yerine çoklu ödemeler için tek bir QR kodunu yeniden kullanmasına izin verdi.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-13 20:51 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Hylo, 9,86 milyon dolarlık Solana kötüye kullanımından sonra fon kurtarma için %10 ödül sunuyor",
+          "what": "Solana protokolü Hylo, 12 Aralık'ta bir hackten alınan yaklaşık 9,86 milyon doları kurtarmak için çalınan fonların %10'unu ödül olarak duyurdu. Saldırgan, hyloSOL fiyatlandırmasını manipüle etmiş ve kazanç havuzunu boşaltmıştır.",
+          "coins": "Solana (SOL)",
+          "timeUTC": "2026-12-13 09:07 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit"
+        },
+        {
+          "headline": "XRP Ledger, kritik hatalar nedeniyle kredi verme özelliği aktivasyonunu durdurdu",
+          "what": "XRP Ledger, denetimler borçluların çifte ücretlendirilmesine neden olabilecek yazılım hatalarını ortaya çıkardıktan sonra yerleşik bir kredi ve kasa sisteminin planlanan aktivasyonunu erteledi. Özellik başlangıçta 9 Aralık'ta planlanmıştı.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-13 13:30 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-11",
+    "summary": "ABD spot Bitcoin ve Ethereum ETF'leri her ikisi de Cuma günü (hafta sonu öncesi son işlem günü) çıkışlar gördü: Bitcoin ETF'si 197,2 milyon dolarlık çıkış ve Ethereum ETF'si 3,0 milyon dolarlık çıkış. Bu, fiyatlar düştüğü ve aşırı korku yoğunlaştığı için zayıflığı yansıttı.",
+    "source": "SoSoValue (via The Block)",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  },
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December 2026 on Monday 14 Dec, 13:30 UTC",
+      "typicalReaction": "Bu, yüksek etki gücü ekonomik bir açıklamadır. Merkez bankası enflasyon verileri sürpriz yaptığında, kripto ve riske bağlı pazarlar tipik olarak faiz oranı beklentileri tarafından yönlendirilen daha geniş pazar hareketlerini takip eder. Beklenenden daha yüksek bir TÜFE tipik olarak ABD dolarını güçlendirir ve riske bağlı varlıklara baskı yapar."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Pazar Genişliği",
+      "definition": "Bir borsadaki fiyatı yükselen veya düşen kripto çiftlerinin yüzdesi. Yüksek genişlik (%50 üstü) geniş tabanlı gücü gösterir; düşük genişlik çoğu varlıkların düştüğünü gösterir."
+    },
+    {
+      "term": "Finansman Oranı",
+      "definition": "Long (alım) ve short (satım) kaldıraçlı pozisyonları tutan tüccarlar arasında periyodik bir ödeme. Finansman pozitif olduğunda, longlar shortlara ödeme yapar; negatif olduğunda, shortlar longlara ödeme yapar. Düşük veya sıfır finansman dengeli konumlandırmayı gösterir."
+    },
+    {
+      "term": "Long/Short Oranı",
+      "definition": "Fiyatların yükselmesine bahis yapan tüccarlar (longlar) ile düşmesine bahis yapanlar (shortlar) arasındaki oran. 1,0'ın üzerindeki bir oran daha fazla yatırımcının boğa eğilimli olduğu anlamına gelir; 2,0'ın üstü shortlardan önemli ölçüde daha fazla long anlamına gelir."
+    },
+    {
+      "term": "İşaretleme Fiyatı",
+      "definition": "Borsalar tarafından likidasyonları hesaplamak için kullanılan endeks fiyatı, manipülasyonu önlemek için tasarlanmıştır. Genellikle son işlem fiyatına çok yakındır."
+    },
+    {
+      "term": "Açık Faiz",
+      "definition": "Bir kontratdaki kaldıraçlı pozisyonların (long + short bahisler) toplam değeri. Yükselen açık faiz, tüccarların pozisyon eklediğini gösterir; düşen açık faiz onları kapattıklarını gösterir."
+    },
+    {
+      "term": "Açık Faiz Değişimi",
+      "definition": "Bir zaman dönemi içinde toplam açık faizin yüzde artışı veya düşüşü. Tüccarların ortalama olarak daha boğa mı yoksa daha ayı eğilimli mi hale geldiğini gösterir."
+    },
+    {
+      "term": "Alıcı/Satıcı Oranı",
+      "definition": "Agresif satın alma siparişlerinin agresif satış siparişlerine oranı. 1,0'ın üzerinde daha agresif satın alma anlamına gelir; 1,0'ın altında daha agresif satış anlamına gelir. 1,0'a yakın dengeli baskı anlamına gelir."
+    },
+    {
+      "term": "En Büyük Tüccar Long/Short Oranı",
+      "definition": "En büyük, en aktif tüccarlar arasında long/short oranı (tüm hesaplar değil). Akıllı paranın boğa mı yoksa ayı eğilimli mi olduğunu göstermeye yardımcı olur."
+    },
+    {
+      "term": "İşlem Hacmi",
+      "definition": "Bir zaman dönemi içinde işlem gören kripto paraların toplam değeri (USD cinsinden) veya sayısı. Daha yüksek hacim daha fazla likidite ve inancı gösterir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "4eb8f4cdb07bed5e"
+}

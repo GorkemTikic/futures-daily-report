@@ -1,0 +1,153 @@
+{
+  "oneLine": "Bitcoin and Ethereum held steady near $47,575 and $1,469 on December 13 as extreme fear persisted, sellers outnumbered buyers in 56% of crypto pairs, and quantum security became the dominant market narrative.",
+  "caveman": "On Sunday December 13, Bitcoin and Ethereum prices barely moved from where they started—Bitcoin stayed around $47,575 and Ethereum stayed near $1,469. But the rest of the crypto market was scary: almost 56% of digital coins on Binance dropped in price, while only 44% went up. The 'fear meter' showed extreme fear, the same as the day before. Two big stories moved the market's mood: developers rushed to protect Bitcoin and Ethereum from quantum computer attacks, and Michael Saylor (who runs a big Bitcoin company called MicroStrategy) hinted he might buy even more Bitcoin. This was a worrying day, not because prices crashed, but because fear stayed extreme and most coins were selling.",
+  "priceVolumeSummary": "Bitcoin and Ethereum prices stayed nearly flat across all five major venues (Binance, OKX, Bybit, Bitget, Gate), with venues agreeing closely on price. Binance led trading volume on both assets with $7.5 billion in Bitcoin and $3.5 billion in Ethereum.",
+  "positioningSummary": "Funding rates were very low or near zero (Bitcoin at 0.31% annualized, Ethereum at 0.96%), indicating minimal cost to hold leveraged positions. For Bitcoin, the long-to-short ratio among all traders was 2.1-to-1 and even more skewed (1.6-to-1) among the largest traders, meaning most traders were betting on higher prices. For Ethereum, the long-to-short ratio was 1.9-to-1 and open interest rose 2.3% over the day, showing traders adding bets. Buying pressure was modest—taker buy-to-sell ratios showed only slight net buying in Bitcoin (1.025) and nearly balanced pressure in Ethereum (0.998). The broader market was weak: only 44% of Binance's crypto pairs rose while 56% fell, indicating sellers had the upper hand.",
+  "stocksSummary": "On Friday (the most recent US stock trading session before the weekend), US stocks rose modestly: the S&P 500 proxy (SPY) gained 0.25% and tech stocks (ONEQ) rose 0.99%. In Asia, the most recent data showed weakness in semiconductors: Korea's SK Hynix fell 0.73% and Samsung Electronics dropped 1.03%. Gold rose 0.26% to $3,739 per ounce.",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "AT crashed 58% with no clear public cause identified in available news or market catalysts on Dec 13.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "EDEN rallied 49% with no identified explanation in available news sources.",
+      "hasCause": false
+    },
+    {
+      "symbol": "1000000MOGUSDT",
+      "explanation": "1000000MOG (a meme token) gained 25% with no attributed cause in available reporting.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Vitalik and Bitcoin developers prioritize quantum-resistant cryptography",
+        "what": "Ethereum's founder Vitalik Buterin said he would risk his net worth on Ethereum's quantum defense, while early Bitcoin developers emphasized the urgency of adopting quantum-resistant signatures like P-521. This reflects growing concern that quantum computers could eventually threaten current cryptography.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "2026-12-13 02:16 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest"
+      },
+      {
+        "headline": "MicroStrategy's Saylor hints at another Bitcoin purchase",
+        "what": "Michael Saylor signaled that MicroStrategy may buy more Bitcoin after the company's stock buybacks reached $2 billion in the most recent quarter. Nearly 92% of capital raised from share sales went to buybacks, suggesting continued institutional appetite for Bitcoin.",
+        "coins": "Bitcoin",
+        "timeUTC": "2026-12-13 23:09 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+      },
+      {
+        "headline": "Russian firm A7 allegedly ran $10 billion USDT-for-rubles scheme",
+        "what": "Financial Times reported that sanctioned Russian firm A7 operated a business exchanging cash for Tether stablecoins in a potential sanctions-evasion scheme. The arrangement involved a Moscow office where customers brought cash to trade for USDT.",
+        "coins": "Tether (USDT)",
+        "timeUTC": "2026-12-13 19:01 UTC",
+        "source": "The Block (citing FT)",
+        "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Russian firm A7 allegedly ran $10 billion USDT-for-rubles scheme",
+          "what": "Financial Times reported that sanctioned Russian firm A7 operated a business exchanging cash for Tether stablecoins in a potential sanctions-evasion scheme. The arrangement involved a Moscow office where customers brought cash to trade for USDT.",
+          "coins": "Tether (USDT)",
+          "timeUTC": "2026-12-13 19:01 UTC",
+          "source": "The Block (citing FT)",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "MicroStrategy's Saylor hints at another Bitcoin purchase",
+          "what": "Michael Saylor signaled that MicroStrategy may buy more Bitcoin after the company's stock buybacks reached $2 billion in the most recent quarter. Nearly 92% of capital raised from share sales went to buybacks, suggesting continued institutional appetite for Bitcoin.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-13 23:09 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Lightning Network adds support for single QR code merchant checkouts",
+          "what": "LND (Lightning Network Daemon) merged code on December 9 to enable BOLT 12 receiving in standard builds, allowing Bitcoin merchants to reuse a single QR code for multiple payments instead of generating a new one per transaction.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-13 20:51 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+          "what": "The Solana protocol Hylo posted a bounty of 10% of stolen funds to recover approximately $9.86 million taken in a December 12 hack. The attacker had manipulated hyloSOL pricing and drained the earn pool.",
+          "coins": "Solana (SOL)",
+          "timeUTC": "2026-12-13 09:07 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit"
+        },
+        {
+          "headline": "XRP Ledger halts lending feature activation due to critical bugs",
+          "what": "The XRP Ledger delayed its planned activation of a built-in lending and vault system after audits uncovered software bugs that could cause double-charging of borrowers. The feature was originally scheduled for December 9.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-13 13:30 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-11",
+    "summary": "US spot Bitcoin and Ethereum ETFs both saw outflows on Friday, the last trading day before the weekend: Bitcoin ETF outflow of $197.2 million and Ethereum ETF outflow of $3.0 million. This reflected weakness as prices fell and extreme fear intensified.",
+    "source": "SoSoValue (via The Block)",
+    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+  },
+  "calendarNotes": [
+    {
+      "event": "Canada CPI December 2026 on Monday 14 Dec, 13:30 UTC",
+      "typicalReaction": "This is a high-impact economic release. When central-bank inflation data surprises, crypto and risk markets typically follow broader market moves driven by interest-rate expectations. A higher-than-expected CPI would typically strengthen the US dollar and pressure risk assets."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of crypto pairs on an exchange that rose in price vs. fell. High breadth (above 50%) suggests broad-based strength; low breadth suggests most assets are falling."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long (buy) and short (sell) leveraged positions. When funding is positive, longs pay shorts; when negative, shorts pay longs. Low or zero funding suggests balanced positioning."
+    },
+    {
+      "term": "Long-to-short ratio",
+      "definition": "The ratio of traders betting the price will go up (longs) to those betting it will go down (shorts). A ratio above 1.0 means more traders are bullish; above 2.0 means significantly more longs than shorts."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The index price used by exchanges to calculate liquidations, designed to prevent manipulation. Usually very close to the last traded price."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total value of leveraged positions (long + short bets) in a contract. Rising OI suggests traders are adding positions; falling OI suggests closing them."
+    },
+    {
+      "term": "Open interest change",
+      "definition": "The percentage rise or fall in total open interest over a time period. Shows whether traders are becoming more or less bullish on average."
+    },
+    {
+      "term": "Taker buy-to-sell ratio",
+      "definition": "A ratio of aggressive buy orders to aggressive sell orders. Above 1.0 means more aggressive buying; below 1.0 means more aggressive selling. Near 1.0 means balanced pressure."
+    },
+    {
+      "term": "Top trader long-to-short ratio (top position ratio)",
+      "definition": "The long-to-short ratio among the largest, most active traders (not all accounts). Helps show if smart money is bullish or bearish."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total value (in USD) or number of crypto coins traded over a time period. Higher volume suggests more liquidity and conviction."
+    }
+  ],
+  "_source": "cli"
+}
