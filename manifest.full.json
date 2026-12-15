@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-14T00:06:26.422Z",
-  "count": 180,
+  "generatedAt": "2026-12-15T00:14:00.508Z",
+  "count": 181,
   "counts": {
-    "total": 180,
-    "market": 93,
+    "total": 181,
+    "market": 94,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-13",
+  "latest": "2026-12-14",
   "reports": [
+    {
+      "date": "2026-12-14",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -3.9540636710810944,
+        "ETH": -5.824059894503994
+      },
+      "marketSummary": "Bitcoin fell 3.9% and Ethereum dropped 5.8% on December 14 as market breadth weakened to 18% gainers, while regulatory clarity on stablecoins and cryptocurrency criticism from a Fed official set the tone for a broad market decline.",
+      "oneLine": "Bitcoin fell 3.9% and Ethereum dropped 5.8% on December 14 as market breadth weakened to 18% gainers, while regulatory clarity on stablecoins and cryptocurrency criticism from a Fed official set the tone for a broad market decline.",
+      "newsCount": 11,
+      "topMover": {
+        "symbol": "OUSDT",
+        "chgPct": 84.21785279276143
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-14/summary_2026-12-14.html",
+        "pdf": "reports/2026-12-14/summary_2026-12-14.pdf",
+        "md": "reports/2026-12-14/summary_2026-12-14.md"
+      }
+    },
     {
       "date": "2026-12-13",
       "kind": "market",
