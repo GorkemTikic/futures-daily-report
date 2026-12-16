@@ -1,0 +1,199 @@
+{
+  "oneLine": "比特币在12月15日周二下跌3.14%，以太坊下跌0.22%。美国生产者价格数据引发市场极度恐慌，导致69%的加密货币期货下跌。",
+  "caveman": "今天对比特币和以太坊来说是很恐怖的一天。比特币下跌了大约3%，以太坊下跌不到1%。这是因为美国政府公布了高于预期的通胀数据，让大家都担心利率可能会长期保持在高位。大多数交易者想卖而不想买。甚至恐惧贪婪指数也跌到了最害怕的水平。这是令人担忧的一天，大卖家赢过了大买家。",
+  "priceVolumeSummary": "五家交易所的价格保持一致，比特币报价在$44,275–$44,282。币安以$17.5亿的比特币期货交易量领先，其次是OKX的$10.2亿。",
+  "positioningSummary": "尽管资金费率保持温和正值（比特币10.95%，以太坊3.91%），币安的顶级交易者持有强劲的多头头寸（比特币顶级交易者比例1.91，以太坊2.05），显示出最大账户的信心。然而，激进卖家占据了主导地位：挂单买卖比都跌至1以下（比特币0.94，以太坊0.92），意味着卖家超过了买家。市场广度深度看空，仅有31.6%的加密货币期货上升，68.4%下跌。恐惧贪婪指数触及极度恐慌（得分5），是最低水平，反映出投降情绪。",
+  "stocksSummary": "亚股与加密货币同步下跌：韩国SK Hynix下跌7.5%，三星下跌5.5%，原因是半导体板块走弱，AI芯片需求引发担忧。香港杠杆芯片ETF跌幅更大，CSOP SK Hynix 2倍下跌11.9%，CSOP三星2倍下跌8.4%。美国股市收跌（标普500指数−1.27%，纳斯达克−0.84%），反映出与通胀担忧和利率预期升高相关的广泛疲软。",
+  "movers": [
+    {
+      "symbol": "FRAXUSDT",
+      "explanation": "在现有新闻中没有明确的公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "在现有新闻中没有明确的公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "ARKUSDT",
+      "explanation": "在现有新闻中没有明确的公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "美国生产者价格跌幅小于预期；比特币滑至$44K",
+        "what": "美国在13:30 UTC发布了核心PPI和PPI数据，显示通胀持续高于预测（核心PPI预测0.2%，实际0.2%；PPI预测−0.1%，实际持平至正值），立即触发了比特币3%的抛售。粘性通胀读数重新引发了对高位利率长期维持的担忧，促使加密货币广泛抛售。",
+        "coins": "BTC, ETH",
+        "timeUTC": "13:30",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin"
+      },
+      {
+        "headline": "美国证交会向WisdomTree颁发无异议函以支持代币化ETF份额",
+        "what": "美国证交会投资管理部门颁发了无异议函，允许WisdomTree运营一只基金，该基金可以发行传统和代币化两种形式的份额，以一比一比例转换，无需设立单独的基金。这为500家公司的ETF直接在链上交易和结算扫清了道路，标志着将华尔街资产引入区块链的一个重大里程碑。",
+        "coins": "institutional adoption",
+        "timeUTC": "12:37",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
+      },
+      {
+        "headline": "市场暴跌期间以太坊质押退出激增至145万ETH",
+        "what": "以太坊质押的退出队列增长至145万ETH（自2025年11月以来最高），超过入队队列336,825 ETH的四倍多。110万ETH的净流出差额表明供应压力和看空情绪，尽管退出面临多日处理延迟。这标志着如果持有者争相退质押，可能会出现供应过剩。",
+        "coins": "ETH",
+        "timeUTC": "07:03",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国司法部指控缅甸多百万美元加密诈骗中心的涉嫌协助者",
+          "what": "美国司法部指控一名个人协助缅甸大规模加密欺诈操作。美国还对老挝通信公司进行了制裁，因其为加密诈骗中心提供互联网服务，这是持续打击有组织跨境网络犯罪的一部分。",
+          "coins": "general",
+          "timeUTC": "15:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701"
+        },
+        {
+          "headline": "英国央行最终确定英国稳定币框架£40亿上限",
+          "what": "英国央行发布了其稳定币最终监管框架，保留了£40亿的发行上限，同时实施严格的准备金要求和强制赎回义务。该框架在金融稳定性考虑与允许稳定币市场创新之间取得了平衡。",
+          "coins": "USDT, USDC",
+          "timeUTC": "12:04",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+        },
+        {
+          "headline": "美国货币监理署在年底前开放稳定币发行人申请窗口",
+          "what": "美国货币监理署在GENIUS Act监管截止日期前为稳定币发行人开放了许可窗口，允许在假期期间提交申请以避免延迟。",
+          "coins": "USDT, USDC",
+          "timeUTC": "17:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "富兰克林邓普顿XRP ETF持仓下降2000万XRP；目的地不明",
+          "what": "富兰克林邓普顿的XRP ETF持仓从12月11日至12月14日期间从3.2331亿XRP下降到3.0331亿XRP，损失了2000万XRP。该基金未披露这些币的去向，也未说明是否被出售或转移。",
+          "coins": "XRP",
+          "timeUTC": "17:08",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Coinbase在美国推出57个代码的股票永续期货",
+          "what": "Coinbase在其受美国监管的衍生品平台上开放了股票永续期货交易，涵盖55只股票（摩根大通、特斯拉、Visa等）和2只ETF。这扩大了美国加密交易者通过链上衍生品获得传统股票的途径。",
+          "coins": "institutional adoption",
+          "timeUTC": "15:33",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+        },
+        {
+          "headline": "Chainlink为70多条区块链提供实时纽约证交所数据",
+          "what": "Chainlink的DataLink服务现在向70多条区块链提供实时纽约证交所股票和ETF报价及交易数据，使代币化证券的链上定价和抵押品估值成为可能。这项基础设施举措支持机构采用代币化传统资产。",
+          "coins": "institutional adoption",
+          "timeUTC": "13:51",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "2026年加密黑客损失创记录$9.6B；币安被盗案主导",
+          "what": "2026年对加密平台和协议的网络攻击造成$9.6亿的损失，创历史新高。币安桥接黑客事件单独就占了大部分损失。除去币安外，2026年的损失与2025年相比仍然增长了三分之一，因为攻击者越来越多地针对私钥签名系统和硬件安全模块。",
+          "coins": "general",
+          "timeUTC": "10:01",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+        },
+        {
+          "headline": "Ledger将比特币Taproot密钥缺陷追溯到8个钱包应用的随机性漏洞",
+          "what": "Ledger发现其硬件钱包操作系统中存在随机性偏差，可能允许攻击者从比特币Taproot地址的公开签名中恢复私钥。该漏洞影响了与Ledger设备集成的8个钱包应用（MetaMask、BlueWallet等）。Ledger建议受影响的用户立即转移资金。",
+          "coins": "BTC",
+          "timeUTC": "09:34",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "[背景] Zcash计划于12月17日推出抗量子升级",
+          "what": "（报告日期外：计划激活）Zcash正在准备网络升级NU8，将于12月17日~03:22 UTC激活，该升级为透明地址引入了抗量子签名（Bonsai基于哈希的方案），并开始退役其较旧的Sapling隐私池。Zcash基金会发布了Zebra 8.0.0以支持此升级。",
+          "coins": "ZEC",
+          "timeUTC": "scheduled Dec 17 03:22",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+        },
+        {
+          "headline": "[背景] Coinbase以\"全力以赴\"的紧急度快速推进抗量子迁移",
+          "what": "（来自报告日期但前瞻性的）Coinbase在18个月的准备后正在加速向后量子密码学转变，密码学主管Yehuda Lindell表示团队以\"全力以赴\"的基础运作。行业范围内的紧急性反映了对未来量子计算对当前密码系统威胁的担忧。",
+          "coins": "general",
+          "timeUTC": "11:59",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK CPI Inflation December 2026, Wed 16 Dec 07:00 UTC",
+      "typicalReaction": "高影响力通胀数据可能引发波动。粘性通胀可能增强英镑并使英央行利率预期保持升高，对风险资产和加密货币构成压力。"
+    },
+    {
+      "event": "US Retail Sales (Core and m/m), Wed 16 Dec 13:30 UTC",
+      "typicalReaction": "高影响力经济数据。销售疲弱可能缓解美联储加息预期并支持风险偏好；强劲销售可能表明需求粘性并使利率长期保持在高位。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基差",
+      "definition": "期货市场中期货价格与现货（现金）价格之间的差异。正基差意味着期货交易价格高于现货，通常表示需求或持有成本。"
+    },
+    {
+      "term": "涨跌面",
+      "definition": "给定一天内所有加密货币期货中上升的百分比。高涨跌面（许多币上升）表示广泛的看涨情绪；低涨跌面（少数币上升）表示广泛的看空情绪。例如：31.6%的涨跌面意味着大约3分之1的币上升。"
+    },
+    {
+      "term": "恐惧贪婪指数",
+      "definition": "情感指标，范围从0（极度恐慌）到100（极度贪婪），通过波动性、交易量、动量和社交数据反映市场情绪。得分5是最恐慌的水平。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续期货中长头和空头交易者之间的定期支付，旨在使期货价格保持接近现货价格。正资金费率意味着多头支付空头；负资金费率意味着空头支付多头。高正资金费率表明强劲的多头偏好。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头头寸（押注价格上升）的交易者与持有空头头寸（押注价格下降）的交易者的比例。例如：2.5意味着每1个空头对应2.5个多头，显示多头偏好。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于在永续期货中计算资金费率和清算水平的参考价格。通常是近期交易和现货价格的时间加权平均值，旨在防止操纵。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "市场中所有未平仓期货合约的总数量（以币或美元价值计量）。价格下跌时未平仓头寸上升可能表明过度杠杆交易者投降；稳定的未平仓头寸表明整理。"
+    },
+    {
+      "term": "挂单买卖比",
+      "definition": "市场买单（吃单价格）与市场卖单（吃买单价格）的比例。高于1意味着更激进的买入；低于1意味着更激进的卖出。例如：0.94意味着卖家比买家略激进。"
+    },
+    {
+      "term": "顶级交易者比例",
+      "definition": "交易所上最大交易者（顶级账户）中的多空比例，显示最大的资金是多头还是空头。例如：1.91意味着顶级交易者每1个空头持有近2个多头。"
+    },
+    {
+      "term": "交易量",
+      "definition": "一段时间内交易的期货合约的总名义价值，通常以美元计量。交易量越高意味着交易活动越多，价格发现越好。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "582d537ad3fe2f3a"
+}

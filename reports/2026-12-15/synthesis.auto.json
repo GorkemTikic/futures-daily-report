@@ -1,0 +1,198 @@
+{
+  "oneLine": "Bitcoin fell 3.14% and Ethereum 0.22% on Tuesday, Dec 15, as US Producer Price data spooked markets into extreme fear, with 69% of crypto futures declining.",
+  "caveman": "Today was a scary day for Bitcoin and Ethereum. Bitcoin dropped about 3% and Ethereum dropped a little bit less than 1%. This happened because the US government released inflation numbers that were higher than people expected, which made everyone worried that interest rates might stay high. Most traders wanted to sell instead of buy. Even the fear and greed meter hit its most scared level. It was a worrying day, with big sellers winning over big buyers.",
+  "priceVolumeSummary": "All five exchanges agreed on price, marking Bitcoin at $44,275–$44,282. Binance led the volume with $17.5 billion for Bitcoin futures, followed by OKX at $10.2 billion.",
+  "positioningSummary": "Despite moderate positive funding rates (Bitcoin 10.95%, Ethereum 3.91%), top traders at Binance held strong long positions (Bitcoin top-trader ratio 1.91, Ethereum 2.05), showing conviction among the largest accounts. However, aggressive sellers dominated: taker buy/sell ratios fell below 1 for both (Bitcoin 0.94, Ethereum 0.92), meaning sellers outpaced buyers. Market breadth was deeply bearish with only 31.6% of all crypto futures rising and 68.4% falling. Fear and Greed hit extreme fear (score 5), the lowest level, reflecting capitulation mood.",
+  "stocksSummary": "Asian equities tumbled in tandem with crypto: South Korea's SK Hynix fell 7.5% and Samsung 5.5% due to semiconductor sector weakness amid AI chip demand concerns. Hong Kong's leveraged chip ETFs crashed harder, with CSOP SK Hynix 2x down 11.9% and CSOP Samsung 2x down 8.4%. US equities closed down (S&P 500 −1.27%, Nasdaq −0.84%), pointing to broad weakness tied to inflation concerns and elevated rate expectations.",
+  "movers": [
+    {
+      "symbol": "FRAXUSDT",
+      "explanation": "No clear public cause in available news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "No clear public cause in available news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ARKUSDT",
+      "explanation": "No clear public cause in available news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "US Producer Prices Fall Less Than Expected; Bitcoin Slides to $44K",
+        "what": "The US released Core PPI and PPI data at 13:30 UTC showing inflation persisting above forecast (Core PPI forecast 0.2%, actual 0.2%; PPI forecast −0.1%, actual flat-to-positive), immediately triggering a 3% selloff in Bitcoin. The sticky inflation reading renewed concerns about higher-for-longer interest rates and prompted a broad crypto selloff.",
+        "coins": "BTC, ETH",
+        "timeUTC": "13:30",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin"
+      },
+      {
+        "headline": "SEC Grants WisdomTree No-Action Letter for Tokenized ETF Shares",
+        "what": "The SEC's Division of Investment Management issued a no-action letter allowing WisdomTree to operate a fund issuing shares in both traditional and tokenized form, convertible one-for-one, without requiring separate funds. This clears the way for direct on-chain trading and settlement of a 500-company ETF, a major milestone for bringing Wall Street assets on-chain.",
+        "coins": "institutional adoption",
+        "timeUTC": "12:37",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
+      },
+      {
+        "headline": "Ethereum Staking Exits Surge to 1.45M ETH Amid Market Rout",
+        "what": "The exit queue for Ethereum staking grew to 1.45 million ETH (highest since November 2025), more than four times the entry queue at 336,825 ETH. The 1.1 million ETH net outflow gap signals supply pressure and bearish sentiment, though exits face a multi-day processing delay. This marks a potential supply overhang if holders rush to unstake.",
+        "coins": "ETH",
+        "timeUTC": "07:03",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "DOJ Charges Alleged Facilitator of Multimillion-Dollar Crypto Scam Center in Myanmar",
+          "what": "The US Department of Justice charged an individual for facilitating a large-scale crypto fraud operation in Myanmar. The US also sanctioned Laos Mobile for providing internet services to crypto scam centers, part of an ongoing crackdown on organized cross-border cybercrime networks.",
+          "coins": "general",
+          "timeUTC": "15:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701"
+        },
+        {
+          "headline": "Bank of England Finalizes £40B Cap for UK Stablecoin Framework",
+          "what": "The Bank of England published its final regulatory framework for stablecoins, keeping a £40 billion issuance cap alongside strict reserve requirements and mandatory redemption obligations. The framework balances financial stability concerns with allowing innovation in the stablecoin market.",
+          "coins": "USDT, USDC",
+          "timeUTC": "12:04",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+        },
+        {
+          "headline": "OCC Opens Window for Stablecoin Issuer Applications Before Year-End",
+          "what": "The US Office of the Comptroller of the Currency opened a licensing window for stablecoin issuers ahead of the GENIUS Act regulatory deadline, allowing applications during the holiday period to avoid delays.",
+          "coins": "USDT, USDC",
+          "timeUTC": "17:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Franklin Templeton XRP ETF Holdings Drop 20M XRP; Destination Unknown",
+          "what": "Franklin Templeton's XRP ETF holdings fell from 323.31 million XRP to 303.31 million XRP between Dec 11 and Dec 14, a loss of 20 million XRP. The fund has not disclosed the destination of the coins or whether they were sold or transferred.",
+          "coins": "XRP",
+          "timeUTC": "17:08",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Coinbase Launches Stock Perpetual Futures in US With 57 Listings",
+          "what": "Coinbase opened stock perpetual futures trading on its US-regulated derivatives platform, covering 55 stocks (JPMorgan, Tesla, Visa, and others) and 2 ETFs. This expands US crypto traders' access to traditional equities through on-chain derivatives.",
+          "coins": "institutional adoption",
+          "timeUTC": "15:33",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+        },
+        {
+          "headline": "Chainlink Brings Real-Time NYSE Data to 70+ Blockchains",
+          "what": "Chainlink's DataLink service now delivers real-time NYSE stock and ETF quotes and trade data to 70+ blockchains, enabling on-chain pricing for tokenized securities and collateral valuation. This infrastructure move supports institutional adoption of tokenized traditional assets.",
+          "coins": "institutional adoption",
+          "timeUTC": "13:51",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Crypto Hack Losses Hit Record $9.6B in 2026; Binance Heist Dominates",
+          "what": "Cyber attacks on crypto platforms and protocols cost $9.6 billion in 2026, a record high. The Binance bridge hack alone accounted for a large portion of losses. Excluding Binance, 2026 losses still rose by one-third compared to 2025 as attackers increasingly targeted private-key signing systems and hardware security modules.",
+          "coins": "general",
+          "timeUTC": "10:01",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+        },
+        {
+          "headline": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug in 8 Wallet Apps",
+          "what": "Ledger identified a randomness bias in its hardware wallet OS that could allow attackers to recover private keys from public signatures on Bitcoin Taproot addresses. The flaw affects eight wallet apps (MetaMask, BlueWallet, and others) integrated with Ledger devices. Ledger advised affected users to move funds immediately.",
+          "coins": "BTC",
+          "timeUTC": "09:34",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "[Context] Zcash Schedules Quantum-Resistant Upgrade for Dec 17",
+          "what": "(Outside report day: scheduled activation) Zcash is preparing network upgrade NU8, activating December 17 at ~03:22 UTC, which introduces quantum-resistant signatures (Bonsai hash-based scheme) for transparent addresses and begins retiring its older Sapling privacy pool. The Zcash Foundation released Zebra 8.0.0 to support the upgrade.",
+          "coins": "ZEC",
+          "timeUTC": "scheduled Dec 17 03:22",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+        },
+        {
+          "headline": "[Context] Coinbase Fast-Tracks Quantum-Resistant Migration on \"All Hands\" Urgency",
+          "what": "(From report day but forward-looking) Coinbase is accelerating its move to post-quantum cryptography after 18 months of preparation, with Head of Cryptography Yehuda Lindell saying the team operates on \"all hands on deck\" basis. The industry-wide urgency reflects concerns about future quantum computing threats to current cryptographic systems.",
+          "coins": "general",
+          "timeUTC": "11:59",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK CPI Inflation December 2026, Wed 16 Dec 07:00 UTC",
+      "typicalReaction": "High-impact inflation data can spike volatility. Sticky inflation may strengthen the pound and keep BoE rate expectations elevated, pressuring risk assets and crypto."
+    },
+    {
+      "event": "US Retail Sales (Core and m/m), Wed 16 Dec 13:30 UTC",
+      "typicalReaction": "High-impact economic data. Weak sales could ease Fed rate-hike bets and support risk appetite; strong sales could signal sticky demand and keep rates higher for longer."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "In futures markets, the difference between the futures price and the spot (cash) price. Positive basis means futures trade above spot, often signaling demand or carrying costs."
+    },
+    {
+      "term": "Breadth",
+      "definition": "The percentage of all crypto futures that rose on a given day. High breadth (many coins up) signals broad bullish sentiment; low breadth (few coins up) signals broad bearish sentiment. Example: 31.6% breadth means only about 1 in 3 coins rose."
+    },
+    {
+      "term": "Fear and Greed Index",
+      "definition": "A sentiment gauge ranging from 0 (Extreme Fear) to 100 (Extreme Greed) that reflects market emotion using volatility, volume, momentum, and social data. Score 5 is the most fearful level."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long and short traders in perpetual futures, designed to keep the futures price close to the spot price. Positive funding means longs pay shorts; negative means shorts pay longs. High positive rates suggest strong long bias."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders holding long positions (betting price goes up) to traders holding short positions (betting price goes down). Example: 2.5 means 2.5 longs for every 1 short, showing long bias."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used in perpetual futures to calculate funding and liquidation levels. Usually a time-weighted average of recent trades and spot price, designed to prevent manipulation."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total number of open futures contracts (measured in coins or USD value) across a market. Rising open interest on a price drop can suggest overleveraged traders capitulating; stable open interest suggests consolidation."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders (hitting the ask) to market sell orders (hitting the bid). Above 1 means more aggressive buying; below 1 means more aggressive selling. Example: 0.94 means sellers are slightly more aggressive than buyers."
+    },
+    {
+      "term": "Top-position ratio",
+      "definition": "The long/short ratio among the largest traders (top accounts) on an exchange, showing whether the biggest money is long or short. Example: 1.91 means top traders hold nearly 2 longs for every 1 short."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total notional value of futures contracts traded in a period, usually measured in USD. Higher volume means more trading activity and better price discovery."
+    }
+  ],
+  "_source": "cli"
+}

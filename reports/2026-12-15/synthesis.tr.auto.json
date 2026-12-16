@@ -1,0 +1,199 @@
+{
+  "oneLine": "Bitcoin %3,14 düştü, Ethereum %0,22 düştü; 15 Aralık Salı günü ABD Üretici Fiyat verileri piyasaları aşırı korkuya sürükledi, kripto vadeli işlemlerinin %69'u geriledi.",
+  "caveman": "Bugün Bitcoin ve Ethereum için korkulu bir gün oldu. Bitcoin yaklaşık %3 düştü, Ethereum biraz daha az düştü. Bunun nedeni ABD hükümeti enflasyon rakamlarını açıkladı ve beklentilerden yüksek çıktı; bu da herkesin faiz oranlarının yüksek kalabileceğini düşünmesine neden oldu. Çoğu trader satmak istedi, almak değil. Korku ve açgözlülük ölçümü en korkulu seviyesine ulaştı. Satıcılar alıcılardan daha güçlü bir gün oldu.",
+  "priceVolumeSummary": "Beş borsanın tümü fiyatta anlaştı; Bitcoin $44.275–$44.282 aralığında işlem gördü. Binance Bitcoin vadeli işlemlerinde $17,5 milyar ile pazar başı konumunda, OKX $10,2 milyar ile ikinci sırada yer aldı.",
+  "positioningSummary": "Binance'teki en büyük traderlar %10,95 (Bitcoin) ve %3,91 (Ethereum) seviyesinde pozitif funding oranlarına rağmen güçlü long pozisyonlarını korudu (Bitcoin en büyük trader oranı 1,91, Ethereum 2,05), bu da en büyük hesapların kararlı olduğunu gösteriyor. Ancak agresif satıcılar hakim; hem Bitcoin hem de Ethereum için taker alım/satış oranları 1'in altına düştü (Bitcoin 0,94, Ethereum 0,92), satıcıların alıcıları geçtiğini gösteriyor. Pazar genişliği derin bir düşüş gösterdi; kripto vadeli işlemlerinin sadece %31,6'sı yükselirken %68,4'ü geriledi. Korku ve Açgözlülük indeksi aşırı korkuya ulaştı (skor 5), en düşük seviye, teslimiyetçi bir ruh halini yansıtıyor.",
+  "stocksSummary": "Asya hisse senetleri kripto ile birlikte çöktü: Güney Kore'nin SK Hynix %7,5 düştü, Samsung %5,5 düştü; bunun nedeni yapay zeka çipi talep endişeleri ortamında yarı iletken sektörü zayıflığı. Hong Kong'un kaldıraçlı çip ETF'leri daha sert çöktü; CSOP SK Hynix 2x %11,9 düştü, CSOP Samsung 2x %8,4 düştü. ABD hisse senetleri kapanışta düştü (S&P 500 −%1,27, Nasdaq −%0,84), enflasyon endişeleri ve yüksek faiz oranı beklentileriyle bağlantılı geniş bir zayıflığa işaret ediyor.",
+  "movers": [
+    {
+      "symbol": "FRAXUSDT",
+      "explanation": "Mevcut haberlerde açık bir neden belirtilmiş değil.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "Mevcut haberlerde açık bir neden belirtilmiş değil.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ARKUSDT",
+      "explanation": "Mevcut haberlerde açık bir neden belirtilmiş değil.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "ABD Üretici Fiyatları Beklenenden Az Düştü; Bitcoin $44K'ya Kayıp",
+        "what": "ABD 13:30 UTC'de Çekirdek PPI ve PPI verilerini açıkladı; enflasyon tahminlerin üstünde kaldı (Çekirdek PPI tahmin %0,2, gerçek %0,2; PPI tahmin −%0,1, gerçek sıfır ila pozitif). Veriler hemen Bitcoin'de %3'lük bir satış dalgasını tetikledi. Yapışkan enflasyon okuması faiz oranlarının uzun vadede yüksek kalacağı endişesini canlandırdı ve geniş bir kripto satışını uyardı.",
+        "coins": "BTC, ETH",
+        "timeUTC": "13:30",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin"
+      },
+      {
+        "headline": "SEC, WisdomTree'ye Tokenize ETF Hisseleri için No-Action Mektubu Verdi",
+        "what": "SEC'in Yatırım Yönetimi Bölümü WisdomTree'nin hem geleneksel hem de tokenize biçimde hisseler ihraç eden bir fon işletmesine izin veren bir no-action mektubu yayınladı; hisseler bire bir dönüştürülebilir ve ayrı fonlar gerektirmeden işleyebilir. Bu, 500 şirketlik bir ETF'nin doğrudan zincir üzerinde ticaretine ve kapatılmasına yol açıyor; Wall Street varlıklarını zincir üzerine taşımanın önemli bir kilometre taşı.",
+        "coins": "institutional adoption",
+        "timeUTC": "12:37",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
+      },
+      {
+        "headline": "Ethereum Staking Çıkışları Pazar Çöküşü Ortamında 1,45M ETH'ye Ulaştı",
+        "what": "Ethereum stake çıkış kuyruğu 1,45 milyon ETH'ye ulaştı (Kasım 2025'ten bu yana en yüksek); giriş kuyruğu 336.825 ETH'de. 1,1 milyon ETH net çıkış farkı arz baskısını ve bearish duygulanımı gösteriyor; çıkışlar çok günlük işlem gecikmesiyle karşılaşıyor. Eğer sahipleri hızlı unstake etmek isterse olası bir arz yükü işaretleyebilir.",
+        "coins": "ETH",
+        "timeUTC": "07:03",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "DOJ, Myanmar'daki Milyonlarca Dolarlık Kripto Dolandırıcılık Merkezinin İddia Edilen Kolaylaştırıcısını Suçladı",
+          "what": "ABD Adalet Bakanlığı Myanmar'da geniş çaplı kripto dolandırıcılık operasyonunu kolaylaştırdığı iddiasıyla bir kişiyi suçladı. ABD ayrıca kripto dolandırıcılık merkezlerine internet hizmeti sağlayan Laos Mobile'ı yaptırıma tabi tuttu; bu, düzenli sınır ötesi siber suç ağlarını bastırmak için devam eden bir harekatin parçası.",
+          "coins": "general",
+          "timeUTC": "15:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701"
+        },
+        {
+          "headline": "İngiltere Merkez Bankası, İngiltere Stablecoin Çerçevesi için £40M Sınırını Belirledi",
+          "what": "İngiltere Merkez Bankası stablecoinler için son düzenleme çerçevesini yayınladı; £40 milyar ihraç sınırını katı rezerv gereksinimleri ve zorunlu geri satın alma yükümlülükleriyle birlikte tuttu. Çerçeve finansal istikrar kaygılarını piyasada inovasyona izin vermenin dengesiyle dengeler.",
+          "coins": "USDT, USDC",
+          "timeUTC": "12:04",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+        },
+        {
+          "headline": "OCC, Yıl Sonundan Önce Stablecoin İhraçcısı Başvurularına Kapı Açtı",
+          "what": "ABD Para Denetmeni Ofisi GENIUS Yasası düzenleme son tarihinden önce stablecoin ihraçcıları için bir lisanslama penceresi açtı; tatil döneminde başvuruları alarak gecikmeleri önlemek için izin veriyor.",
+          "coins": "USDT, USDC",
+          "timeUTC": "17:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Franklin Templeton XRP ETF'si 20M XRP Kaybetti; Hedef Belirsiz",
+          "what": "Franklin Templeton'ın XRP ETF varlıkları 11-14 Aralık arasında 323,31 milyon XRP'den 303,31 milyon XRP'ye düştü; 20 milyon XRP kaybı. Fon, paraların nereye gittiğini veya satılıp satılmadığını açıklamadı.",
+          "coins": "XRP",
+          "timeUTC": "17:08",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Coinbase, ABD'de 57 Listelemeyle Hisse Senedi Vadeli İşlemlerini Başlattı",
+          "what": "Coinbase, ABD'de düzenlemeye tabi türev platformunda hisse senedi vadeli işlem ticaretini açtı; 55 hisse senedi (JPMorgan, Tesla, Visa ve diğerleri) ve 2 ETF'yi kapsıyor. Bu, ABD kripto traderlarına zincir üzerinde türevler aracılığıyla geleneksel hisse senetlerine erişim sağlıyor.",
+          "coins": "institutional adoption",
+          "timeUTC": "15:33",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+        },
+        {
+          "headline": "Chainlink, Gerçek Zamanlı NYSE Verilerini 70+ Blokzincire Getirdi",
+          "what": "Chainlink'in DataLink servisi artık gerçek zamanlı NYSE hisse senedi ve ETF fiyatlarını ve ticaret verilerini 70+ blokzincire iletilir; tokenize menkul kıymetler ve teminat değerlemesi için zincir üzerinde fiyatlandırmayı mümkün kılıyor. Bu altyapı hareketi tokenize geleneksel varlıkların kurumsal benimsenmesini destekliyor.",
+          "coins": "institutional adoption",
+          "timeUTC": "13:51",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Kripto Hacks 2026'da Rekor $9,6M Kayıpla Sonuçlandı; Binance Heistı Öncü",
+          "what": "Kripto platformları ve protokollerine karşı siber saldırılar 2026'da rekor düzeyde $9,6 milyar kayba neden oldu. Binance köprüsü hackı kayıpların önemli bir kısmını oluşturuyor. Binance hariç tutulduğunda, 2026 kayıpları hala 2025'e kıyasla üçte bir oranında artıştır; saldırganlar giderek özel anahtar imzalama sistemleri ve donanım güvenlik modüllerini hedeflemiştir.",
+          "coins": "general",
+          "timeUTC": "10:01",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+        },
+        {
+          "headline": "Ledger, Bitcoin Taproot Anahtar Kusurunun Nedenini 8 Cüzdan Uygulamasında Tespit Etti",
+          "what": "Ledger, donanım cüzdan işletim sisteminde Bitcoin Taproot adreslerindeki ortak imzalardan özel anahtarları kurtarmak için saldırganları izin verebilecek bir rastgelelik sapmasını belirlemişti. Kusur, Ledger cihazlarıyla entegre sekiz cüzdan uygulamasını (MetaMask, BlueWallet ve diğerleri) etkiliyor. Ledger etkilenen kullanıcılara parasını hemen taşımasını tavsiye etti.",
+          "coins": "BTC",
+          "timeUTC": "09:34",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "[Bağlam] Zcash 17 Aralık için Kuantum-Dirençli Yükseltmeyi Planlıyor",
+          "what": "(Rapor günü dışında: planlı aktivasyon) Zcash 17 Aralık'ta ~03:22 UTC'de etkinleşecek NU8 ağ yükseltmesini hazırlamaktadır; bu, saydam adresler için kuantum-dirençli imzaları (Bonsai hash tabanlı şema) tanıtıyor ve daha eski Sapling gizlilik havuzunu kullanımdan çıkarmaya başlıyor. Zcash Vakfı yükseltmeyi desteklemek için Zebra 8.0.0'ı yayınladı.",
+          "coins": "ZEC",
+          "timeUTC": "scheduled Dec 17 03:22",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+        },
+        {
+          "headline": "[Bağlam] Coinbase, \"Hepsi Tepede\" Aciliyle Kuantum-Dirençli Göçü Hızlandırıyor",
+          "what": "(Rapor gününden ancak ileriye dönük) Coinbase, 18 aylık hazırlıktan sonra post-kuantum kriptografisine geçişini hızlandırıyor; Kriptografi Başkanı Yehuda Lindell, ekibin \"hepsi temelde\" olarak işlediğini söylemektedir. Endüstri çapındaki aciliyet, güncel kriptografik sistemlere yönelik gelecekteki kuantum bilgisayar tehditleri hakkındaki endişeleri yansıtıyor.",
+          "coins": "general",
+          "timeUTC": "11:59",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK CPI Inflation December 2026, Wed 16 Dec 07:00 UTC",
+      "typicalReaction": "Yüksek etkili enflasyon verileri oynaklığı artırabilir. Yapışkan enflasyon sterlin'i güçlendirebilir ve BoE faiz oranı beklentilerini yüksek tutabilir, risk varlıklarına ve kripto'ya baskı yapabilir."
+    },
+    {
+      "event": "US Retail Sales (Core and m/m), Wed 16 Dec 13:30 UTC",
+      "typicalReaction": "Yüksek etkili ekonomik veri. Zayıf satışlar Fed faiz oranı artırma bahislerini hafifletebilir ve risk iştahını destekleyebilir; güçlü satışlar kalıcı talebini gösterebilir ve oranları uzun vadede yüksek tutabilir."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Temel (Basis)",
+      "definition": "Vadeli işlem piyasasında vadeli işlem fiyatı ile spot (nakdi) fiyat arasındaki fark. Pozitif temel, vadeli işlemlerin spot'un üstünde işlem gördüğü ve genellikle talebi veya taşıma maliyetlerini gösterdiği anlamına gelir."
+    },
+    {
+      "term": "Genişlik (Breadth)",
+      "definition": "Belirli bir gün içinde yükselen tüm kripto vadeli işlemlerinin yüzdesi. Yüksek genişlik (çoğu coin yükseldi) geniş bullish duygulanımı gösterir; düşük genişlik (az coin yükseldi) geniş bearish duygulanımı gösterir. Örnek: %31,6 genişlik, sadece yaklaşık 3'te 1 coin yükseldi anlamına gelir."
+    },
+    {
+      "term": "Korku ve Açgözlülük İndeksi",
+      "definition": "0 (Aşırı Korku) ile 100 (Aşırı Açgözlülük) arasında değişen, oynaklık, hacim, momentum ve sosyal veriyi kullanarak pazar duygusunu yansıtan bir duygulanım göstergesi. Skor 5 en korkulu seviyelidir."
+    },
+    {
+      "term": "Finansman Oranı (Funding Rate)",
+      "definition": "Vadeli işlem fiyatını spot fiyat yakınında tutmak için tasarlanan perpetual vadeli işlemlerde long ve short traderlar arasında periyodik ödeme. Pozitif finansman long'ların short'lara ödediği anlamına gelir; negatif finansman short'ların long'lara ödediği anlamına gelir. Yüksek pozitif oranlar güçlü long eğilimini gösterir."
+    },
+    {
+      "term": "Long/Short Oranı",
+      "definition": "Long pozisyon tutan traderların sayısının short pozisyon tutan traderlar tarafından kaydedilmesinin oranı. Örnek: 2,5, her 1 short'a karşı 2,5 long olduğu, long eğilimi gösterdiği anlamına gelir."
+    },
+    {
+      "term": "İşaret Fiyatı (Mark Price)",
+      "definition": "Perpetual vadeli işlemlerde finansman ve likidasyonu hesaplamak için kullanılan referans fiyat. Genellikle son işlemlerin ve spot fiyatın zaman ağırlıklı ortalaması; manipülasyonu önlemek için tasarlanmış."
+    },
+    {
+      "term": "Açık Faiz (Open Interest)",
+      "definition": "Bir piyasada açık olan vadeli işlem sözleşmelerinin toplam sayısı (coin veya USD değer cinsinden ölçülür). Fiyat düşüşünde açık faizin yükselişi aşırı kaldıraçlı traderların teslimiyet alışında gösterebilir; sabit açık faiz konsolidasyon gösterir."
+    },
+    {
+      "term": "Taker Alım/Satış Oranı",
+      "definition": "Pazar alım emirlerinin (alış fiyatını vurmak) pazar satış emirlerine (satış fiyatını vurmak) oranı. 1'in üstü daha agresif satın alma anlamına gelir; 1'in altı daha agresif satış anlamına gelir. Örnek: 0,94, satıcıların alıcılardan biraz daha agresif olduğu anlamına gelir."
+    },
+    {
+      "term": "En Büyük Pozisyon Oranı (Top-Position Ratio)",
+      "definition": "Bir borsadaki en büyük traderlar (en büyük hesaplar) arasındaki long/short oranı; en büyük paranın long mu short mu olduğunu gösterir. Örnek: 1,91, en büyük traderlar her 1 short'a karşı yaklaşık 2 long tuttuğu anlamına gelir."
+    },
+    {
+      "term": "Hacim (Volume)",
+      "definition": "Genellikle USD cinsinden ölçülen bir dönemde işlem gören vadeli işlem sözleşmelerinin toplam nominal değeri. Daha yüksek hacim daha fazla ticaret aktivitesi ve daha iyi fiyat keşfi anlamına gelir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "582d537ad3fe2f3a"
+}

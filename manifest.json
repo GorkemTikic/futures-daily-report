@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-15T00:14:00.508Z",
-  "count": 181,
+  "generatedAt": "2026-12-16T00:06:46.829Z",
+  "count": 182,
   "counts": {
-    "total": 181,
-    "market": 94,
+    "total": 182,
+    "market": 95,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-14",
+  "latest": "2026-12-15",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-15",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -3.185252593308816,
+        "ETH": -0.2348808973172988
+      },
+      "marketSummary": "Bitcoin fell 3.14% and Ethereum 0.22% on Tuesday, Dec 15, as US Producer Price data spooked markets into extreme fear, with 69% of crypto futures declining.",
+      "oneLine": "Bitcoin fell 3.14% and Ethereum 0.22% on Tuesday, Dec 15, as US Producer Price data spooked markets into extreme fear, with 69% of crypto futures declining.",
+      "newsCount": 13,
+      "topMover": {
+        "symbol": "FRAXUSDT",
+        "chgPct": 86.07902735562308
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-15/summary_2026-12-15.html",
+        "pdf": "reports/2026-12-15/summary_2026-12-15.pdf",
+        "md": "reports/2026-12-15/summary_2026-12-15.md"
+      }
+    },
     {
       "date": "2026-12-14",
       "kind": "market",
