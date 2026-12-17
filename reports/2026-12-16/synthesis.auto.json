@@ -1,0 +1,243 @@
+{
+  "oneLine": "Bitcoin and Ethereum retreated Wednesday amid quantum-cryptography concerns and spot-ETF outflows, as the crypto fear index deepened to extreme.",
+  "caveman": "Bitcoin dropped a little less than 1%, and Ethereum fell 1.5% on Wednesday. Most of the smaller coins went up (which is good), but the two biggest ones struggled. The stock market was up and oil went up too, so the problem wasn't with the whole economy—it was just crypto. The main reasons were: (1) people who own Bitcoin through ETFs were selling, taking out about $281 million on this day alone, (2) worry about computers becoming powerful enough to break Bitcoin's security in the future (called quantum computing), and (3) people got scared. The market fear level went from 5 to 6, out of a scale where higher numbers are scarier. Here's the confusing part: even though Bitcoin's price went down, the amount of money traders borrowed to bet on Bitcoin actually went up. This suggests some traders still think it will bounce back. It was a worrying day.",
+  "priceVolumeSummary": "Bitcoin closed at $44,020–$44,024 across all five major exchanges, down 0.58–0.60% on the day, with no venue breaking ranks. Ethereum closed at $1,359–$1,407.81, down 1.50% across venues. Combined volume was heavy: Binance alone saw $16 billion in quoted volume.",
+  "positioningSummary": "On Binance: Bitcoin's long/short ratio held at 2.51:1 (more longs than shorts), but funding rate stood at 7.58% annualized—traders are paying premium rates to stay long, suggesting caution. Open interest rose 4.7% despite the price decline, implying traders are adding leverage into the dip. The top 5% of traders (by position size) held 1.98:1 long bias. Taker buy/sell ratio of 1.01 shows nearly balanced appetite. Ethereum showed similar structure: 2.21:1 long/short, 10.95% funding rate, but open interest fell 0.5% (traders closing longs). Top traders 1.97:1 long bias. Market breadth stood at 79.5% up—most smaller coins gained—suggesting the retreat was concentrated in the two majors rather than a broad selloff.",
+  "stocksSummary": "Asian equities rallied Wednesday, with semiconductors leading: South Korea's SK Hynix +6.0%, Samsung Electronics +4.6%, LG Electronics +7.5%. Hong Kong tech names climbed: Zhipu AI +7.8%, MiniMax +6.98%. This strength likely reflects relief over US-China chip trade tensions. Commodities surged: WTI crude oil +4.1%, silver +3.1%, copper +3.1%. S&P 500 closed +1.1%, Nasdaq +1.3%. The rally in equities and commodities suggests Bitcoin's weakness was a crypto-specific pullback, not a broad deleveraging.",
+  "movers": [
+    {
+      "symbol": "CLOUSDT",
+      "explanation": "Jumped 114% on the day with $231.6 million in volume; no clear public cause identified in news.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BASEDUSDT",
+      "explanation": "Rose 20.8% on $60.3 million volume; no news explanation found.",
+      "hasCause": false
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "explanation": "Gained 19.9% on $93.4 million volume; no identified catalyst in market news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+        "what": "Bitcoin fell below $44,000 Wednesday as spot-ETF outflows persisted. Today's $281.6 million net outflow marked the fifth consecutive day of withdrawals, nearly erasing last week's $809 million rebound. BlackRock and Fidelity combined accounted for $719 million of outflows over four days through December 15.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-16 09:35 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-sustained-demand-455803"
+      },
+      {
+        "headline": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move",
+        "what": "Bitcoin holders moved 919,000 BTC to quantum-resistant addresses on Wednesday, the largest single-day shift. Most came from Binance and Upbit, which transferred over 700,000 BTC to addresses with hidden public keys. This follows weeks of heightened quantum-cryptography concerns in the ecosystem.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-16 09:25 UTC",
+        "source": "The Block (via CryptoQuant)",
+        "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839"
+      },
+      {
+        "headline": "SEC clarifies certain lending pools fall outside securities registration requirements",
+        "what": "The U.S. Securities and Exchange Commission clarified Wednesday that certain decentralized lending protocols do not require registration under securities law. The statement reduces regulatory uncertainty for DeFi platforms holding nearly $37 billion in total value locked, with Aave and Morpho accounting for over half the market.",
+        "coins": "DeFi (Aave, Morpho, general)",
+        "timeUTC": "2026-12-16 11:48 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+          "what": "Robinhood Markets applied for a federal bank charter from the Office of the Comptroller of the Currency to offer cryptocurrency custody services. The move follows similar applications by OKX and MoonPay in recent weeks, signaling mainstream financial firms' push for direct regulatory pathways into crypto infrastructure.",
+          "coins": "General (custody)",
+          "timeUTC": "2026-12-16 09:48 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs' $809 million rebound",
+          "what": "The two largest asset managers sold $719 million in Bitcoin ETF shares over four days through December 15, nearly erasing the previous week's gains. Combined with Wednesday's broad outflows, the retreat signals institutional caution heading into rate-decision week.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-16 11:43 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/"
+        },
+        {
+          "headline": "Cathie Wood buys the dip again: ARK adds $16M of Coinbase and Circle at one-year lows",
+          "what": "ARK Innovation ETF purchased $16.2 million in Coinbase and Circle shares on Tuesday, funded by trimming Nvidia holdings. Both crypto-linked stocks hit fresh one-year lows, signaling ARK's confidence in the sector despite broader weakness.",
+          "coins": "COIN, USDC",
+          "timeUTC": "2026-12-16 09:43 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
+        },
+        {
+          "headline": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+          "what": "Gemini is seeking $50 million in unsecured debt funding for margin lending and general operations, and flagged potential Bitcoin sales as a capital-raising option. The move reflects pressure on the exchange as its shares have fallen nearly 90% this year.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-16 10:34 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "From Apple shares to Treasuries: Coinbase adds BlackRock ETFs to its Base lineup",
+          "what": "Coinbase launched 11 BlackRock/iShares ETF tokens on Base (spanning Treasury bonds, international equities, gold, and other asset classes), granting eligible non-U.S. investors permissionless round-the-clock access to diversified traditional-market exposure. The move marks a significant step in bridging traditional finance and blockchain infrastructure.",
+          "coins": "BASE (platform)",
+          "timeUTC": "2026-12-16 02:01 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
+        },
+        {
+          "headline": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+          "what": "Hyperliquid's crude oil contracts processed $4.15 billion in monthly volume as crypto exchanges expand into commodities with 24/7 trading. Traditional commodity exchanges are debating whether to follow suit, amid industry warnings of risks from round-the-clock leverage.",
+          "coins": "General",
+          "timeUTC": "2026-12-16 01:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Initia hit with $3.5 million exploit in third attack in less than two months",
+          "what": "The Initia blockchain suffered a third exploit Wednesday, draining $3.5 million. The three attacks since late October total roughly $6.8 million in losses, raising questions about the protocol's security hardening.",
+          "coins": "INIT",
+          "timeUTC": "2026-12-16 06:33 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+        },
+        {
+          "headline": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+          "what": "Millions of dollars in stolen crypto remain frozen or blocked following the Velocity fund's closure. Recovery efforts persist; redemptions from the recovery pool have more than quadrupled since Monday.",
+          "coins": "Multiple",
+          "timeUTC": "2026-12-16 02:34 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
+        }
+      ],
+      "Security and quantum cryptography": [
+        {
+          "headline": "Chinese researcher uses OpenAI to attack Bitcoin's cryptography—should holders be worried?",
+          "what": "A Tsinghua University researcher used GPT-6.3 Astra to discover a theoretical attack on Bitcoin's ECDSA signatures that circumvents the need for quantum computers. However, the method remains slower than existing classical attacks, and experts assess the practical threat as low in the near term.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-16 02:22 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
+        },
+        {
+          "headline": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
+          "what": "Researchers recovered 678 Bitcoin private keys exposed by signing errors in cryptographic implementations, accounting for nearly all of roughly $6.6 million in unrecovered funds. The finding highlights the importance of defensive cryptography practices in custody and exchange infrastructure.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-16 02:40 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/nearly-6-5-million-in-bitcoin-exposed-by-signing-errors-the-network-could-not-detect/"
+        },
+        {
+          "headline": "Why a new shortcut still leaves Bitcoin private keys out of reach",
+          "what": "Researchers Raullen Chai and Xinxin Fan improved on a classical attack method against elliptic-curve cryptography (the math behind Bitcoin), but overhead remains so high that the full attack would take far longer than the standard computational benchmark. The attack remains theoretical and impractical.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-16 00:30 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/why-a-faster-theoretical-attack-on-bitcoin-keys-still-falls-short/"
+        }
+      ],
+      "Market structure and sentiment": [
+        {
+          "headline": "Tether overtakes Ethereum even as USDT shrinks",
+          "what": "USDT's market capitalization now exceeds Ethereum's, even as Tether's overall supply hit its lowest level since 2025. Bloomberg Intelligence strategist Mike McGlone warned that Bitcoin could be next to fall below key rivals as deleveraging continues.",
+          "coins": "USDT, ETH",
+          "timeUTC": "2026-12-16 00:17 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/"
+        },
+        {
+          "headline": "Stablecoin supply lowest level since 2025",
+          "what": "Combined stablecoin supply contracted to its lowest level since 2025, reflecting broader market deleveraging. The withdrawal follows record volumes on Hyperliquid the week of November 30.",
+          "coins": "Stablecoins (general)",
+          "timeUTC": "2026-12-16 00:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785"
+        }
+      ],
+      "Supporting structural": [
+        {
+          "headline": "Bitcoin mining could make a comeback as AI economics shift",
+          "what": "Bitcoin miners have secured approximately $150 billion in AI-related contracts, but growing competition from hyperscalers could reshape the economics of those deals. The shift may reignite miner profitability in underutilized regions.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-16 01:51 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-16",
+    "summary": "US spot Bitcoin ETFs recorded net outflows of $281.6 million on Wednesday, extending a five-day withdrawal streak that has nearly erased the previous week's $809 million rebound. BlackRock and Fidelity combined sold $719 million over four days through December 15.",
+    "source": "CoinGecko / Decrypt",
+    "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
+  },
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (Thu 17 Dec, 13:30 UTC) — High-impact release",
+      "typicalReaction": "Volatility expected in both traditional and crypto markets. Weaker-than-expected claims could ease recession concerns; stronger claims could reinforce demand for safe-haven assets."
+    },
+    {
+      "event": "Japan CPI December 2026 (Thu 17 Dec, 23:30 UTC) — High-impact release",
+      "typicalReaction": "Could influence Bank of Japan rate-cut expectations. Hot inflation may support yen strength; cool inflation could weaken JPY and benefit risk assets including crypto."
+    },
+    {
+      "event": "Bank of England Rate Decision (Thu 17 Dec, 12:00 UTC) and ECB Rate Decision (Thu 17 Dec, 12:45 UTC) — Medium impact",
+      "typicalReaction": "Central-bank guidance on 2027 policy could dominate sentiment. Any hawkish surprise could pressure crypto; dovish tilts could encourage position-squaring and risk appetite."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of all crypto futures contracts that closed higher on the day. High breadth (above 70%) means most coins went up; low breadth (below 30%) means most went down. Used to assess whether a move is broad-based (healthy) or concentrated in a few names (fragile)."
+    },
+    {
+      "term": "ETF outflow",
+      "definition": "When more people sell shares of a fund than buy them, the fund manager must liquidate underlying assets. For Bitcoin ETFs, outflows can pressure the spot price if the selling is large."
+    },
+    {
+      "term": "Extreme fear",
+      "definition": "A score of 1–25 on the Crypto Fear & Greed Index. Signals maximum anxiety in the market; often seen just before reversals or capitulation selling."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "The interest rate traders pay (or receive) to hold leveraged long or short positions on perpetual futures. Positive rates mean longs pay shorts—a sign that bullish traders are eager and willing to pay. Annualized rates above 5% are considered elevated."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The number of traders betting the price will go up (longs) divided by those betting it will go down (shorts). A ratio above 1.5:1 is considered bullish; below 1.0:1 is bearish. This measures account-level sentiment, not price."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits and losses on perpetual futures, usually the median of prices across exchanges. Similar to the spot price but calculated to prevent manipulation."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total number of futures contracts held open (not yet closed). Rising open interest with rising prices suggests strong bullish conviction; rising with falling prices suggests leverage is being added into weakness."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage rise or fall in total open contracts during a given period. Used to gauge whether traders are increasing (buying leverage) or reducing (selling leverage) their exposure."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The share of market volume coming from aggressive buyers (takers) divided by aggressive sellers. A ratio above 1.0 means more aggressive buying; below 1.0 means more aggressive selling. Ratios near 1.0 indicate balanced pressure."
+    },
+    {
+      "term": "Top-trader position ratio (top-position ratio)",
+      "definition": "The long-to-short ratio among only the largest traders (by position size), typically the top 5%. Used to gauge the positioning of market whales. Ratios above 1.5:1 indicate whales are very bullish."
+    }
+  ],
+  "_source": "cli"
+}
