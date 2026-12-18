@@ -1,0 +1,277 @@
+{
+  "oneLine": "12月17日，比特币上涨1.8%，以太坊上涨5.7%。市场消化了对量子计算威胁加密资产安全的担忧，主要交易所承诺推进后量子升级，但盘中波动性显著。",
+  "caveman": "12月17日，比特币（最有名的数字货币）上涨到约44,800美元（涨幅1.8%），以太坊（另一种大型数字货币）跳涨到约1,438美元（涨幅5.7%）。币安上的大多数币都涨了——约83%。但有个坏消息：科学家发现人工智能未来可能破解保护数字钱包的数学方法。这吓得一些交易员卖出，市场大幅波动，导致500多万美元的交易者亏损。但另一些交易员把这看成买入机会，价格实际上反弹到45,000美元以上。币安等大交易所承诺在2027年初修复密码学问题。与此同时，美国股市创近期最佳表现（上涨3-4%），还有个大案子：Square公司（杰克·多西创办的Cash App背后的公司）被判赔偿9.64亿美元，因为没有仔细检查洗钱风险。这是个充满对未来的害怕，但也充满交易者机会的一天。",
+  "priceVolumeSummary": "比特币和以太坊价格在五大主要交易所（币安、Bybit、OKX、Bitget、Gate）高度一致。币安成交量占绝对主导，比特币成交额约145亿美元（占总成交额291亿美元的50%），以太坊约93亿美元（占总成交额187亿美元的50%）。",
+  "positioningSummary": "币安比特币资金费率为年化3.99%，显示温和看涨，大户多空比为1.95:1倾向做多。以太坊资金费率升高至年化10.95%，表明看涨压力较强，未平仓头寸增长8.1%——交易员在量子恐慌中仍在增加多头头寸。以太坊大户多空比也倾向做多1.87:1。吃单买卖比显示，以太坊略偏卖方（0.98），比特币看到更多激进买盘（1.01）。市场广度明显看涨：币安永续合约中83.3%上涨。",
+  "stocksSummary": "亚洲股市收盘涨跌互现。韩国半导体龙头SK海力士和三星小幅下跌（-0.35%、-0.32%），但LG电子飙升7.3%。香港涨幅主要由AI相关股票领导：智谱AI +6.3%、MiniMax +5.0%。美国股市（13:30-20:00 UTC时段）强劲上涨：标普500 +3.3%、纳斯达克 +4.3%。杠杆做空半导体板块（SOXS、NVD）下跌17-18%，杠杆做多对标产品上涨11-14%。油价走强（布伦特油 +2.7%、WTI +2.7%），美元走弱（-0.5%）、黄金（-0.6%）和长期国债（-0.7%）都反映风险偏好转向，尽管宏观形势存在更深层次不确定性。",
+  "movers": [
+    {
+      "symbol": "SIRENUSDT",
+      "explanation": "未发现明确的公开原因解释这次大幅下跌。",
+      "hasCause": false
+    },
+    {
+      "symbol": "NOTUSDT",
+      "explanation": "未发现明确的公开原因解释这次飙升。",
+      "hasCause": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "explanation": "未发现明确的公开原因解释这次大幅波动。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "以太坊基金会发现比特币密码学\"更具破坏性的攻击\"",
+        "what": "以太坊基金会研究人员发现了比特币和其他加密货币所用密码学方法中存在的新的、更严重的漏洞。以太坊基金会的贾斯汀·德雷克表示，该基金会团队正在评估影响，然后才会发表。这一发现反映出人们越来越担心人工智能可能加速对区块链安全的攻击。",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "Dec 17, 2026 (mid-day)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385298"
+      },
+      {
+        "headline": "摩根大通警告比特币头寸转变为\"极度看跌\"，受量子恐慌影响",
+        "what": "摩根大通发现比特币多项头寸和资金流指标陷入极度看跌区域，原因是量子计算威胁。这份评估反映出主要机构对当天早些时候宣布的密码学漏洞的严重关切。",
+        "coins": "Bitcoin",
+        "timeUTC": "Dec 17, 2026, 20:48 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+      },
+      {
+        "headline": "Block公司因Cash App洗钱控制失效须支付9.64亿美元",
+        "what": "检察机构宣布Block公司（Cash App母公司）必须支付超过9.64亿美元的刑事罚款和没收，原因是故意维持不足的反洗钱计划。该案件突显出2020年有269,431个Cash App账户仅使用2,305个独特的社会安全号码开设，表明控制松散，助长欺诈和非法资金流动。",
+        "coins": "none",
+        "timeUTC": "Dec 17, 2026",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385348"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国证监会澄清某些DeFi借贷池不受证券注册约束",
+          "what": "美国证监会公司融资部门发布了一份员工备忘录，说明将非证券加密货币借入无许可池不构成证券交易。这是美国证监会系列指引备忘录中最新的一份，在正式规则制定之外重新塑造加密监管边界。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:46 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385310"
+        },
+        {
+          "headline": "日本大型银行接近稳定币交易批准",
+          "what": "三家日本主要银行正在准备从2027年3月开始用其联合稳定币进行商业交易，标志着日本大型银行首次获得稳定币交易授权。这一举措表明稳定币在主要经济体中获得机构认可。",
+          "coins": "stablecoins",
+          "timeUTC": "Dec 17, 2026, 11:08 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
+        },
+        {
+          "headline": "库币对欧盟因俄罗斯制裁的交易禁令提出质疑",
+          "what": "库币全球宣布计划对欧盟实施的交易禁令提起诉讼，并建议受影响的用户在1月7日前提取资金。禁令源于欧盟与俄罗斯相关的制裁。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 14:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
+        },
+        {
+          "headline": "罗宾汉申请美元货币监理署信托银行执照用于加密资产托管",
+          "what": "罗宾汉向美国货币监理署（OCC）申请国家信托银行执照以提供加密资产托管服务。此举将罗宾汉定位为与现有加密托管提供商竞争的参与者。",
+          "coins": "general",
+          "timeUTC": "Dec 16, 2026 (prior context)",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        },
+        {
+          "headline": "俄罗斯和巴西推进弥补加密监管缺口",
+          "what": "俄罗斯议员批准了稳定币税收豁免，巴西参议院通过了一项法案以保护消费者加密资产不被企业债权人追索。两项举措都标志着加密资产制度接纳程度扩大。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:45 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation"
+        },
+        {
+          "headline": "欧盟威胁对波兰和罗马尼亚采取法律行动，原因是未完成加密规则",
+          "what": "欧盟给波兰和罗马尼亚两个月时间回应关于他们未完成所需加密规则的指控。如果不遵守，可能导致法律诉讼。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/"
+        },
+        {
+          "headline": "美元货币监理署在GENIUS法案前开放稳定币执照窗口",
+          "what": "美国货币监理署为稳定币发行商开放了许可证途径，立法者同时推进GENIUS法案的通过，表明监管部门为有监督的稳定币计划做好了准备。",
+          "coins": "stablecoins",
+          "timeUTC": "Dec 14, 2026 (prior context)",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "币安公布后量子安全计划，投入1000万美元资金",
+          "what": "币安公布了基础设施升级、冷钱包安全改进和1000万美元的资金承诺，以防御量子计算威胁。该交易所已为后量子基础设施推出设定2027年初截止期限。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 18:08 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+        },
+        {
+          "headline": "Base与Coinbase、Ledger、Uniswap组建量子安全联盟",
+          "what": "以太坊二层网络Base宣布与包括Coinbase、Ledger和Uniswap在内的33个创始成员组建量子安全联盟。该联盟目标是在2027年第一季度推出量子防护账户。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:04 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
+        },
+        {
+          "headline": "Coinbase快速推进后量子金库升级",
+          "what": "Coinbase宣布正在快速推进其托管金库的后量子安全升级，以应对先进人工智能带来的密码学威胁。该公司的密码学主管称这项计划为\"全力以赴\"。",
+          "coins": "general",
+          "timeUTC": "Dec 15, 2026 (prior context)",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+        },
+        {
+          "headline": "Kraken母公司推出xPO平台用于私企股份代币化",
+          "what": "支付公司Payward（Kraken母公司）推出xPO平台，用于发行代表私企股份的SPV支持代币。首批三个产品将在2027年1月推出，标志着代币化从公开股权扩展到私人市场。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 13:36 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+        },
+        {
+          "headline": "巴西Mercado Bitcoin在遭黑客攻击六周后重新开放加密提取",
+          "what": "该巴西交易所重新开放了比特币、以太坊和USDT的加密货币提取功能，220种货币中有188种无限制。此举发生在一次重大黑客攻击迫使该平台离线之后的六周。",
+          "coins": "Bitcoin, Ethereum, USDT",
+          "timeUTC": "Dec 17, 2026, 11:09 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385319"
+        },
+        {
+          "headline": "Uphold推出XRP收益产品，集成Flare协议",
+          "what": "Uphold推出新的XRP收益产品，但用户可能需要等待数天才能收回封装代币（FXRP），具体取决于Flare金库释放资产和完成转换回原生XRP的速度。",
+          "coins": "XRP",
+          "timeUTC": "Dec 17, 2026, 10:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger客户数据再次泄露，这次源于评价厂商",
+          "what": "Ledger的产品评价供应商Yotpo发生数据泄露，暴露了关于Ledger硬件钱包客户购买了哪些产品以及何时购买的信息。诈骗分子可以利用这些数据冒充Ledger支持人员进行针对性钓鱼攻击。",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 10:43 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385337"
+        },
+        {
+          "headline": "Drift的复兴失败，受害者仅能获得一美分回报",
+          "what": "遭受2.85亿美元黑客攻击的Drift Protocol宣布了有限的恢复前景。Velocity声称交易收入将解锁合作伙伴支付，但这未能实现，使受害者只能依赖该基金会能追回的被盗资金。",
+          "coins": "Drift",
+          "timeUTC": "Dec 17, 2026, 00:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/"
+        },
+        {
+          "headline": "2026年加密货币盗窃达创纪录的100亿美元，朝鲜黑客领先",
+          "what": "链上分析公司Chainalysis报告称2026年加密货币盗窃达到创纪录的100亿美元，其中疑似朝鲜黑客占近80亿美元。新的人工智能模型发布与代码相关的加密漏洞增加相吻合。",
+          "coins": "general",
+          "timeUTC": "Dec 16, 2026 (prior context)",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Solana通胀改革可能在三年内削减质押奖励22%",
+          "what": "Solana提议的通胀日程调整将减少委托人的质押发行奖励并降低总体代币稀释。激活仍待进行，但将在三年期间生效。",
+          "coins": "SOL",
+          "timeUTC": "Dec 17, 2026, 09:47 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/"
+        },
+        {
+          "headline": "Eigen Labs提议终止代币通胀并销毁约6000万代币",
+          "what": "Eigen Labs提议在2月1日前终止EIGEN代币通胀，并销毁近6000万枚代币，标志着该公司从加密运营转向专注于人工智能开发的转变。",
+          "coins": "EIGEN",
+          "timeUTC": "Dec 17, 2026, 00:48 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+        },
+        {
+          "headline": "Ripple在XRP最困难的一年中释放了36亿枚代币",
+          "what": "Ripple在2026年解锁并释放了36亿枚XRP，这一年对XRP来说充满了美国证监会诉讼和价格压力。如果三月份的所有托管合约都完成，Ripple将需要重新锁定7亿枚XRP以匹配其2026年月均释放速率。",
+          "coins": "XRP",
+          "timeUTC": "Dec 17, 2026, 00:40 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/"
+        },
+        {
+          "headline": "CleanSpark出售7,442枚比特币并获得德州585兆瓦电力",
+          "what": "比特币矿商CleanSpark出售了约7,442枚比特币，获得3.72亿美元，并获得电网运营商最终批准（ERCOT分类），在德州两个矿业营地获得585兆瓦电力。",
+          "coins": "Bitcoin",
+          "timeUTC": "Dec 17, 2026, 03:08 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK Retail Sales December 2026 scheduled for Friday 18 Dec, 07:00 UTC",
+      "typicalReaction": "高影响力的传统市场数据发布通常会引发包括加密货币在内的风险资产的波动性。请在报告发布期间及之后不久关注价格变动。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化收益率（资金费率）",
+      "definition": "持有杠杆头寸的年化成本（或收益），通过将每期资金费率年化计算得出。10.95%的费率意味着如果你持有杠杆多头头寸一整年，你大约需要支付头寸规模的11%作为资金费用。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续合约上交易者之间的周期性支付，旨在保持合约价格与现货价格一致。当资金费率为正时，多头向空头支付；为负时，空头向多头支付。资金费率越高表明看涨情绪越强。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有多头头寸（看涨）的交易者与持有空头头寸（看跌）的交易者的比例。比例大于1表示更多交易者看涨；小于1表示更多交易者看跌。"
+    },
+    {
+      "term": "爆仓",
+      "definition": "当杠杆交易者的头寸亏损幅度如此之大以至于无法再维持保证金要求时，交易所强制平仓（爆仓）其头寸。大规模爆仓会放大价格波动。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于计算永续合约损益的价格，设计目的是与现货价格保持紧密跟踪，防止价格操纵。通常是近期交易和现货价格的加权平均值。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "市场上某一天上涨（价格上升）的可交易资产的百分比。广度高（如83%的币上涨）表示涨幅广泛；广度低表示仅少数领头资产推动了涨幅。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "衍生品合约上某一时点所有已开仓头寸（多头和空头合计）的总价值。未平仓头寸增长通常表示交易者信心或意愿上升。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "某个时期内总杠杆头寸数量的百分比或绝对变化。增加表示交易者在增加押注；减少表示交易者在减少敞口。"
+    },
+    {
+      "term": "永续合约",
+      "definition": "允许交易者对资产（如比特币）未来价格进行押注而无到期日期的衍生品合约。交易者需要定期支付资金费用以保持合约价格接近实际现货价格。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "市场买单（激进买家接受现有卖单）与市场卖单（激进卖家接受现有买单）的比例。大于1表示更多激进买盘；小于1表示更多激进卖盘。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所最大交易者持有的多头与空头头寸的比例，单独计算，与整体市场不同。这显示机构或鲸鱼规模交易者是看涨还是看跌，通常被视为对近期价格走势有预测意义。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "c6c32bf4d2dd2775"
+}

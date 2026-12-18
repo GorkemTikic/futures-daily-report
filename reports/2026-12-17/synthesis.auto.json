@@ -1,0 +1,276 @@
+{
+  "oneLine": "Bitcoin rose 1.8% and Ethereum 5.7% on December 17 as markets absorbed concerns about quantum computing's threat to crypto security, with major exchanges pledging post-quantum upgrades despite significant intra-day volatility.",
+  "caveman": "On December 17, Bitcoin (the most famous digital money) went up 1.8% to around $44,800, and Ethereum (another big digital money) jumped 5.7% to about $1,438. Most coins on Binance went up—about 83%. But there was scary news: scientists found that artificial intelligence might someday crack the special math that protects people's digital wallets. This scared some traders so much they sold, and the market had a big price swing with over $500 million in trader losses. But other traders saw it as a good time to buy, and the price actually rebounded above $45,000 during the day. Big exchanges like Binance promised to fix the cryptography problem in early 2027. Meanwhile, the US stock market had its best day in a long time (up 3–4%), and there was a big legal case: Block (Jack Dorsey's company behind Cash App) got ordered to pay $964 million for not checking money-laundering carefully enough. It was a day of fear about the future, but also of opportunity for traders.",
+  "priceVolumeSummary": "Bitcoin and Ethereum prices aligned tightly across all five major venues (Binance, Bybit, OKX, Bitget, Gate). Binance dominated volume, accounting for roughly 50% of Bitcoin trading ($14.9B of $29.1B total) and 50% of Ethereum ($9.3B of $18.7B total).",
+  "positioningSummary": "Bitcoin funding stood at 3.99% annualized on Binance, indicating mild bullish conditions, with the largest traders favoring longs at a 1.95:1 ratio. Ethereum funding was elevated at 10.95% annualized, suggesting stronger bullish pressure, with open interest growing 8.1%—traders were adding long positions despite quantum fears. Ethereum's largest traders also leaned long at 1.87:1. Taker buy/sell ratios showed Ethereum leaning slightly toward sellers (0.98) while Bitcoin saw slightly more aggressive buying (1.01). Market breadth was decidedly bullish: 83.3% of Binance perpetual contracts were up on the day.",
+  "stocksSummary": "Asian stock markets closed mixed. In South Korea, semiconductor leaders SK Hynix and Samsung declined slightly (−0.35%, −0.32%), but LG Electronics surged 7.3%. Hong Kong saw gains led by AI-related plays: Zhipu AI +6.3%, MiniMax +5.0%. US equities (13:30–20:00 UTC session) rallied strongly: S&P 500 +3.3%, Nasdaq +4.3%. Leveraged short semiconductor plays (SOXS, NVD) fell 17–18%, while leveraged long counterparts rose 11–14%. Oil prices firmed (Brent +2.7%, WTI +2.7%), while dollar weakness (−0.5%), gold (−0.6%), and long-dated Treasuries (−0.7%) all reflected a risk-on shift despite deeper macro uncertainty.",
+  "movers": [
+    {
+      "symbol": "SIRENUSDT",
+      "explanation": "No clear public cause identified for the sharp decline.",
+      "hasCause": false
+    },
+    {
+      "symbol": "NOTUSDT",
+      "explanation": "No clear public cause identified for the surge.",
+      "hasCause": false
+    },
+    {
+      "symbol": "INITUSDT",
+      "explanation": "No clear public cause identified for the strong move.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Ethereum Foundation discovers 'much more devastating attack' on Bitcoin's cryptography",
+        "what": "Ethereum Foundation researchers identified a new, more serious vulnerability in the cryptographic methods protecting Bitcoin and other cryptocurrencies. Justin Drake of the Ethereum Foundation said the foundation's team was assessing the consequences before publication. The discovery reflects growing concern that artificial intelligence could accelerate attacks on blockchain security.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "Dec 17, 2026 (mid-day)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385298"
+      },
+      {
+        "headline": "JPMorgan warns Bitcoin positioning turns 'extremely bearish' amid quantum fears",
+        "what": "JPMorgan identified multiple Bitcoin positioning and flow indicators moving into extreme bearish territory, citing quantum computing threats. The assessment reflects major institutional concern about the cryptographic vulnerabilities announced earlier that day.",
+        "coins": "Bitcoin",
+        "timeUTC": "Dec 17, 2026, 20:48 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+      },
+      {
+        "headline": "Block to pay $964M over Cash App's money-laundering failures",
+        "what": "Prosecutors announced Block Inc. (parent of Cash App) must pay more than $964 million in criminal penalties and forfeiture for willfully maintaining an inadequate anti-money-laundering program. The case highlighted that 269,431 Cash App accounts in 2020 were opened using only 2,305 unique Social Security numbers, indicating lax controls that enabled fraud and illicit financial flows.",
+        "coins": "none",
+        "timeUTC": "Dec 17, 2026",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385348"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "SEC clarifies certain DeFi lending pools fall outside securities registration",
+          "what": "The SEC Division of Corporation Finance issued a staff memo stating that lending non-security crypto into permissionless pools does not constitute a securities transaction. This represents the latest in a series of SEC guidance memos reshaping crypto regulatory boundaries without formal rulemaking.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:46 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385310"
+        },
+        {
+          "headline": "Japan's megabanks near stablecoin trading approval",
+          "what": "Three major Japanese banks are preparing to begin commercial transactions with their joint stablecoin by March 2027, marking the first stablecoin trading authorization for Japanese megabanks. The move signals institutional adoption of stablecoins in a major economy.",
+          "coins": "stablecoins",
+          "timeUTC": "Dec 17, 2026, 11:08 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report"
+        },
+        {
+          "headline": "KuCoin challenges EU transaction ban over Russia sanctions",
+          "what": "KuCoin Global announced plans to challenge an EU-imposed transaction ban and advised affected users to withdraw funds before January 7. The ban stems from EU sanctions related to Russia.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 14:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
+        },
+        {
+          "headline": "Robinhood seeks OCC national trust bank charter for crypto custody",
+          "what": "Robinhood filed for a national trust bank charter with the Office of the Comptroller of the Currency (OCC) to provide cryptocurrency custody services. This move positions Robinhood to compete with established crypto custody providers.",
+          "coins": "general",
+          "timeUTC": "Dec 16, 2026 (prior context)",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        },
+        {
+          "headline": "Russia, Brazil move to close gaps in crypto regulation",
+          "what": "Russian lawmakers approved a stablecoin tax exemption, while Brazil's Senate passed a bill to shield customers' crypto assets from corporate creditors. Both moves signal expanding institutional acceptance of crypto assets.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:45 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation"
+        },
+        {
+          "headline": "EU threatens court action against Poland and Romania over unfinished crypto rules",
+          "what": "The European Union gave Poland and Romania two months to respond to allegations they have not completed required crypto regulations. Failure to comply could result in court action.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/"
+        },
+        {
+          "headline": "OCC opens stablecoin license window for issuers ahead of GENIUS Act",
+          "what": "The Office of the Comptroller of the Currency opened a licensing pathway for stablecoin issuers as lawmakers work toward passage of the GENIUS Act, signaling regulatory readiness for supervised stablecoin programs.",
+          "coins": "stablecoins",
+          "timeUTC": "Dec 14, 2026 (prior context)",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance lays out post-quantum security plan with $10M funding",
+          "what": "Binance unveiled infrastructure upgrades, cold-wallet security improvements, and $10M in funding commitments to defend against quantum computing threats. The exchange has set early 2027 deadlines for rollout of post-quantum infrastructure.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 18:08 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+        },
+        {
+          "headline": "Base forms quantum security group with Coinbase, Ledger, Uniswap",
+          "what": "The Ethereum Layer 2 network Base announced a quantum security consortium with 33 founding members including Coinbase, Ledger, and Uniswap. The group is targeting a first-quarter 2027 rollout of quantum-resistant accounts.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 09:04 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
+        },
+        {
+          "headline": "Coinbase fast-tracks post-quantum vault upgrade",
+          "what": "Coinbase announced it is fast-tracking a post-quantum security upgrade for its custody vault, responding to cryptographic threats from advanced AI. The company's cryptography chief called the initiative 'all hands on deck.'",
+          "coins": "general",
+          "timeUTC": "Dec 15, 2026 (prior context)",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+        },
+        {
+          "headline": "Kraken parent launches xPO for tokenized private company shares",
+          "what": "Payward, Kraken's parent company, unveiled xPO, a platform for issuing SPV-backed tokens representing shares in private companies. The first three offerings are due in January 2027, extending tokenization from public equities into private markets.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 13:36 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+        },
+        {
+          "headline": "Brazil's Mercado Bitcoin reopens crypto withdrawals six weeks after hack",
+          "what": "The Brazilian exchange reopened cryptocurrency withdrawals for Bitcoin, Ethereum, and USDT, with 188 of 220 currencies unrestricted. The move came six weeks after a major hack that forced the platform offline.",
+          "coins": "Bitcoin, Ethereum, USDT",
+          "timeUTC": "Dec 17, 2026, 11:09 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385319"
+        },
+        {
+          "headline": "Uphold launches XRP yield product with Flare protocol integration",
+          "what": "Uphold introduced a new XRP yield product, but users may face days of wait time to recover wrapped tokens (FXRP) depending on how quickly Flare's vault frees assets and completes the conversion back to native XRP.",
+          "coins": "XRP",
+          "timeUTC": "Dec 17, 2026, 10:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Ledger customer data exposed again, this time through reviews vendor",
+          "what": "A data breach at Ledger's product reviews provider (Yotpo) exposed information about which hardware wallet customers purchased and when. Scammers could use this data to impersonate Ledger support staff in targeted phishing attacks.",
+          "coins": "general",
+          "timeUTC": "Dec 17, 2026, 10:43 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385337"
+        },
+        {
+          "headline": "Drift's comeback fails as victims face 1 cent on the dollar",
+          "what": "Drift Protocol, hit by a $285 million hack, announced limited recovery prospects. Velocity's claim that trading revenue would unlock partner payments did not materialize, leaving victims dependent on whatever stolen funds the foundation can recover.",
+          "coins": "Drift",
+          "timeUTC": "Dec 17, 2026, 00:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/"
+        },
+        {
+          "headline": "Crypto theft hits record $10B in 2026 as North Korean hackers lead",
+          "what": "Chainalysis reported that cryptocurrency theft in 2026 reached a record $10 billion, with suspected North Korean hackers accounting for nearly $8 billion. The release of new AI models coincided with a rise in code-related crypto exploits.",
+          "coins": "general",
+          "timeUTC": "Dec 16, 2026 (prior context)",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Solana inflation overhaul could cut staking rewards by 22% over three years",
+          "what": "Solana's proposed inflation schedule adjustment would reduce staking issuance rewards for delegators and reduce overall token dilution. Activation is still pending but would take effect over a three-year period.",
+          "coins": "SOL",
+          "timeUTC": "Dec 17, 2026, 09:47 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/"
+        },
+        {
+          "headline": "Eigen Labs proposes ending token inflation and burning ~60M tokens",
+          "what": "Eigen Labs proposed ending EIGEN token inflation by February 1 and burning nearly 60 million tokens, signaling a shift away from crypto operations to focus on artificial intelligence development.",
+          "coins": "EIGEN",
+          "timeUTC": "Dec 17, 2026, 00:48 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+        },
+        {
+          "headline": "Ripple released 3.6B XRP during one of token's toughest years",
+          "what": "Ripple unlocked and released 3.6 billion XRP during 2026, a year marked by SEC legal proceedings and price pressure. If all three January escrows complete, Ripple would need to re-lock 700 million XRP to match its 2026 monthly average release rate.",
+          "coins": "XRP",
+          "timeUTC": "Dec 17, 2026, 00:40 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/"
+        },
+        {
+          "headline": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas",
+          "what": "Bitcoin miner CleanSpark sold approximately 7,442 BTC for $372 million and received final grid operator approval (ERCOT classifications) for 585 megawatts across two Texas mining campuses.",
+          "coins": "Bitcoin",
+          "timeUTC": "Dec 17, 2026, 03:08 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "UK Retail Sales December 2026 scheduled for Friday 18 Dec, 07:00 UTC",
+      "typicalReaction": "High-impact traditional-markets data release typically triggers volatility in risk assets including crypto. Watch for movement during and shortly after the report."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annual percentage rate (for funding)",
+      "definition": "The yearly cost (or yield) of holding a leveraged position, calculated by annualizing the per-period funding rate. A 10.95% rate means if you held a leveraged long position for a full year, you'd pay roughly 11% of your position size in funding fees."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders on a perpetual contract, designed to keep the contract price aligned with the spot price. When funding is positive, longs pay shorts; when negative, shorts pay longs. Higher funding rates indicate strong bullish sentiment."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders holding long positions (betting on price up) to traders holding short positions (betting on price down). A ratio above 1 means more traders are bullish; below 1 means more are bearish."
+    },
+    {
+      "term": "Liquidations",
+      "definition": "When a leveraged trader's position loses so much value that they can no longer maintain their collateral requirement, the exchange forcibly closes (liquidates) their position. Mass liquidations can amplify price moves."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The price used to calculate profits and losses on perpetual contracts, designed to closely track the underlying spot price and prevent manipulation. It's usually a weighted average of recent trades and spot prices."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of a market's tradable assets that advanced (went up) on a given day. High breadth (like 83% of coins up) indicates broad-based strength; low breadth indicates only a few leading assets drove gains."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all open leveraged positions (longs and shorts combined) on a derivative contract at a point in time. Growing open interest often indicates rising trader confidence or conviction."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage or absolute change in total open leveraged positions from the start to the end of a period. An increase means traders are adding to their bets; a decrease means they're reducing exposure."
+    },
+    {
+      "term": "Perpetual contract (perps)",
+      "definition": "A derivative contract that lets traders bet on the future price of an asset (like Bitcoin) without an expiration date. Traders pay periodic funding fees to keep the contract price near the actual spot price."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders (aggressive buyers taking existing sell orders) to market sell orders (aggressive sellers taking existing buy orders). Above 1 means more aggressive buying; below 1 means more aggressive selling."
+    },
+    {
+      "term": "Top-trader long/short ratio",
+      "definition": "The ratio of long to short positions held by the largest traders on an exchange, calculated separately from the overall market. This shows whether institutional or whale-sized traders are bullish or bearish, often seen as predictive of near-term moves."
+    }
+  ],
+  "_source": "cli"
+}
