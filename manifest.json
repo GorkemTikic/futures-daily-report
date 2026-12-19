@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-18T00:06:25.783Z",
-  "count": 184,
+  "generatedAt": "2026-12-19T00:10:09.640Z",
+  "count": 185,
   "counts": {
-    "total": 184,
-    "market": 97,
+    "total": 185,
+    "market": 98,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-17",
+  "latest": "2026-12-18",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-18",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 2.0071172789237037,
+        "ETH": 5.4458
+      },
+      "marketSummary": "Bitcoin rose 2% and Ethereum surged 5% in an extreme-fear market amid record cryptocurrency thefts and regulatory clarity on tokenized securities.",
+      "oneLine": "Bitcoin rose 2% and Ethereum surged 5% in an extreme-fear market amid record cryptocurrency thefts and regulatory clarity on tokenized securities.",
+      "newsCount": 19,
+      "topMover": {
+        "symbol": "OUSDT",
+        "chgPct": -33.5562515872344
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-18/summary_2026-12-18.html",
+        "pdf": "reports/2026-12-18/summary_2026-12-18.pdf",
+        "md": "reports/2026-12-18/summary_2026-12-18.md"
+      }
+    },
     {
       "date": "2026-12-17",
       "kind": "market",

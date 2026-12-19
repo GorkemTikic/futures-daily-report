@@ -1,0 +1,274 @@
+{
+  "oneLine": "Bitcoin rose 2% and Ethereum surged 5% in an extreme-fear market amid record cryptocurrency thefts and regulatory clarity on tokenized securities.",
+  "caveman": "Bitcoin and Ethereum both went up today—Bitcoin by 2% and Ethereum by 5%—which was good news for people holding them, even though a lot of people are still scared about the market. The scary thing is that bad actors stole a record $10 billion in crypto this year, and most of it was North Korea stealing from companies and people. The good news: Japan's central bank raised interest rates (which sometimes helps Bitcoin), and the U.S. government said it's OK for companies to turn regular stocks into digital tokens. Everyone is also working hard to make Bitcoin safer from future computer hacking. So today was a mix of people being worried but also hopeful.",
+  "priceVolumeSummary": "Bitcoin closed at $45,715.60 and Ethereum at $1,515.04, with all major venues staying within a few dollars of each other on price. Bitcoin saw $13.5 billion in daily volume on Binance, while Ethereum was $9.2 billion.",
+  "positioningSummary": "Traders paid very high bullish funding rates to hold long positions: Bitcoin annualized at 10.14% and Ethereum at 10.95%, both unusually elevated. Bitcoin's long/short ratio was 2.28 and Ethereum's was 1.43, meaning substantially more traders were betting prices would go up than down. The largest institutional traders were even more bullish, with ratios of 2.04 for Bitcoin and 1.91 for Ethereum. Market breadth was strong, with 81.8% of all Binance perpetuals trading higher on the day. Taker pressure was mixed: Bitcoin showed slight net selling pressure (0.99 ratio) while Ethereum showed slight net buying pressure (1.01 ratio). The Fear & Greed Index remained at 10 (extreme fear), historically associated with potential buying opportunities despite near-term anxiety.",
+  "stocksSummary": "Asian equities were mixed. In Korea, semiconductor manufacturers SK Hynix led at +1.2%, Hyundai Motors jumped 2.8%, while Samsung gained only 0.5%. Hong Kong technology and AI stocks were volatile: Zhipu AI surged 8.1% but chipmaker Zhongji Innolight fell 2.8%. China saw weakness, with robotics specialist Unitree Robotics down 4.8%. U.S. movers on Binance stocks showed notable rotation: quantum-sensitive tech gained (IonQ +15.2%, QNTX +18.9%) and nuclear energy (SMR) jumped 16.8%, likely reflecting post-quantum security concerns in tech headlines; ANDD fell 24.1%. Precious metals were under pressure, with gold down 0.95% and silver down 0.85%, while crude oil edged higher (Brent +0.9%, WTI +0.6%).",
+  "movers": [
+    {
+      "symbol": "OUSDT",
+      "explanation": "No clear public cause identified for the 35.9% decline.",
+      "hasCause": false
+    },
+    {
+      "symbol": "EDENUSDT",
+      "explanation": "No clear public cause identified for the 28.9% advance.",
+      "hasCause": false
+    },
+    {
+      "symbol": "STARUSDT",
+      "explanation": "No clear public cause identified for the 24.7% advance.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+        "what": "Chainalysis reported that cryptocurrency theft surged to a record $10 billion in 2026, with North Korean-linked attackers responsible for approximately 86% of the total ($8 billion across 41 attacks). The report highlights growing security risks as sophisticated attackers increasingly target high-net-worth wallets and institutional firms.",
+        "coins": "general security / all assets",
+        "timeUTC": "2026-12-17 (reported)",
+        "source": "Chainalysis",
+        "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+      },
+      {
+        "headline": "Bank of Japan Raises Interest Rates to 31-Year High",
+        "what": "Japan's central bank raised its policy rate by 25 basis points to 1.5%, the highest level since 1995. This was the third rate hike of 2026, bringing total annual tightening to 75 basis points. Bitcoin recovered above $45,000 as markets absorbed the broader macroeconomic implications for global risk assets.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-18 (announcement)",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm"
+      },
+      {
+        "headline": "SEC Issues No-Action Letter Allowing Equiniti and Bullish to Tokenize Traditional Stock Shares",
+        "what": "The SEC's Division of Market Oversight issued no-action letters permitting Equiniti and Bullish to convert traditional company shares into digital tokens without full securities registration requirements. This follows a similar approval for WisdomTree and signals growing regulatory acceptance of tokenized equities as a path to on-chain settlement.",
+        "coins": "general / institutional adoption",
+        "timeUTC": "2026-12-18 08:02 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Japan's Ruling Parties Propose Easing Tax Reporting for Trust-Type Stablecoins",
+          "what": "Japan's ruling coalition advanced a proposal to reduce tax reporting burdens on trust-based yen stablecoins, removing barriers to making them freely transferable between external wallets. The move aims to enable open on-chain circulation of domestic stablecoin infrastructure.",
+          "coins": "JPY stablecoins / institutional",
+          "timeUTC": "2026-12-18 09:17 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092"
+        },
+        {
+          "headline": "Texas Public Utility Commission Adopts New Power Grid Fees for Bitcoin Miners and AI Data Centers",
+          "what": "The Public Utility Commission of Texas approved new generation resource adequacy rates that could raise electricity costs for large power consumers, including Bitcoin miners and AI data centers. The decision came despite opposition from the Trump family-backed mining company American Bitcoin.",
+          "coins": "BTC mining",
+          "timeUTC": "2026-12-18 06:49 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-for-bitcoin-miners-ai-data-centers"
+        },
+        {
+          "headline": "French Parliament Passes 2027 Budget Without Stablecoin Swap Tax",
+          "what": "France's parliament adopted the 2027 budget without including an immediate stablecoin swap tax, though a separate bill tabled for debate would impose capital gains tax on swaps into certain stablecoins and require wallet reporting for holdings above 50,000 euros.",
+          "coins": "USDC / stablecoins",
+          "timeUTC": "2026-12-18 05:49 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin Spot ETFs Post Net Outflow of $1.15 Billion Over Six Days as Ethereum Attracts Fresh Capital",
+          "what": "Bitcoin spot exchange-traded funds saw net redemptions of $1.15 billion over six consecutive trading days through December 17, as investor sentiment shifted. BlackRock's IBIT and other BTC funds posted withdrawals while Ethereum ETFs, particularly BlackRock's ETHA, attracted new inflows.",
+          "coins": "BTC / ETH",
+          "timeUTC": "2026-12-18 03:24 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/"
+        },
+        {
+          "headline": "Traders Short BlackRock's Bitcoin ETF (IBIT) at Record Levels as Assets Fall $30 Billion",
+          "what": "Traders held a record 51.3 million IBIT shares short as of November 30 settlement, before Bitcoin declined approximately another 25% by December 17. The elevated short interest reflects positioned bearish sentiment toward the world's largest Bitcoin ETF.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-18 03:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Binance Adds USDC-Settled Perpetual Contracts for Chip Stocks, Gold, and Silver",
+          "what": "Binance expanded its traditional-asset perpetuals offering by launching four new USDC-settled contracts, extending its partnership with Circle. The contracts allow traders to use stablecoin collateral for leveraged exposure to semiconductor stocks, gold, and silver without converting to fiat.",
+          "coins": "USDC / general",
+          "timeUTC": "2026-12-18 06:56 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+        },
+        {
+          "headline": "Binance Restricts KuCoin Transactions Following European Union Sanctions",
+          "what": "Binance issued a warning that attempted transactions involving entities under EU sanctions could trigger compliance reviews and account restrictions. The move follows the EU's regulatory action against KuCoin and reflects stricter enforcement of sanctions compliance across exchange platforms.",
+          "coins": "general",
+          "timeUTC": "2026-12-18 07:59 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions"
+        },
+        {
+          "headline": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+          "what": "Coinbase announced it has stopped sharing customer information with an identity verification provider following a security breach affecting an undisclosed number of customers. The exchange said customer funds remain secure but clarified that the breach compromised personal data used in the KYC process.",
+          "coins": "general / COIN",
+          "timeUTC": "2026-12-18 03:12 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+        },
+        {
+          "headline": "Bitget Secures Full VASP License in Dubai for Spot and Margin Crypto Trading",
+          "what": "Bitget announced regulatory approval from Dubai's Virtual Assets Regulatory Authority (VARA), enabling it to offer spot trading, margin trading (up to 5x leverage), and other services to eligible UAE residents. The license marks a major expansion for the exchange into the region.",
+          "coins": "general",
+          "timeUTC": "2026-12-18 05:02 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "FBI Warns of North Korean Hacking Campaign 'TraderTraitor' Targeting Crypto Firms with Fake Job Listings",
+          "what": "The FBI disclosed that North Korea-linked threat actors used fake job recruitment posts and fraudulent 'code review tests' to infiltrate cryptocurrency and technology companies. The TraderTraitor campaign planted malware to steal crypto and credentials, contributing to record 2026 theft figures.",
+          "coins": "general security",
+          "timeUTC": "2026-12-18 03:51 UTC",
+          "source": "FBI / Decrypt",
+          "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
+        }
+      ],
+      "Post-quantum cryptography and security": [
+        {
+          "headline": "Bitcoin Developers Revise Quantum-Era Upgrade Plan to 'Waystone' for Easier Adoption",
+          "what": "Bitcoin protocol developers dropped contentious 'tripwire' provisions and redesigned the quantum-resistant upgrade proposal as 'Waystone,' allowing optional hash-based backups to coexist with standard addresses. The revised approach prioritizes voluntary adoption of stronger cryptography rather than mandatory migration.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-18 05:27 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
+        },
+        {
+          "headline": "Bittensor Upgrades to Post-Quantum Signatures with Emergency 'Kill Switch' for Legacy Transfers",
+          "what": "The decentralized AI network announced a move of validators to post-quantum cryptography with an emergency governance switch capable of activating within five minutes to restrict transfers using legacy signatures. TAO holders can avoid wallet migration, simplifying the upgrade path.",
+          "coins": "TAO",
+          "timeUTC": "2026-12-18 05:40 UTC",
+          "source": "Cointelegraph / The Block",
+          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch"
+        },
+        {
+          "headline": "Ethereum Developers Deprioritize 20 Hegotá Proposals to Focus on Post-Quantum Migration",
+          "what": "The Ethereum developer community dropped 20 pending Hegotá (EIP) upgrade proposals to consolidate focus on post-quantum cryptographic migration. The decision reflects industry-wide concern about quantum computing threats to blockchain security.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-18 05:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
+        }
+      ],
+      "Protocol treasury and governance": [
+        {
+          "headline": "Aave Governance Considers $53 Million Treasury Contribution to Clear Kelp Market Debt on Ethereum",
+          "what": "The Aave DAO is weighing a proposal to draw up to 39,639 ETH from protocol reserves to cover the remaining $40 million shortfall on the main Ethereum market from April's exploit. December's market liquidation revenues helped close most of the funding gap.",
+          "coins": "AAVE / ETH",
+          "timeUTC": "2026-12-18 06:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt"
+        },
+        {
+          "headline": "World Liberty Financial Agrees to Pay $36,500 in Justin Sun Legal Costs After Disclosure Failure",
+          "what": "World Liberty Financial accepted a settlement to pay $36,500 in legal fees to Tron founder Justin Sun after failing to disclose its ownership ties to the UAE. Sun had sought $264,000 in sanctions over the non-disclosure.",
+          "coins": "WORLD",
+          "timeUTC": "2026-12-18 05:38 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees"
+        }
+      ],
+      "Dormant wallets and whale activity": [
+        {
+          "headline": "Four Dormant Bitcoin Addresses Move Nearly $92 Million Worth of BTC for First Time in Over a Decade",
+          "what": "Four Bitcoin addresses that received coins in 2011 and 2016 moved approximately 2,000 BTC (~$92 million at current prices) on-chain for the first time in 10+ years. The movement reflects ongoing activity among early Bitcoin holders, though on-chain analysis found no evidence of an immediate sale.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-18 04:08 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Personal Income and Outlays (PCE) December 2026 — 23 Dec 13:30 UTC",
+      "typicalReaction": "Medium-impact inflation print; crypto tends to sell off on higher-than-expected PCE due to Fed tightening expectations, but bounce if lower."
+    },
+    {
+      "event": "US Initial Jobless Claims — 24 Dec 13:30 UTC",
+      "typicalReaction": "Medium impact; weakness in labor data can support risk assets; strength can suggest Fed stays hawkish."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized funding rate",
+      "definition": "The funding rate projected for a full year, calculated by multiplying the per-period rate by the number of periods in a year. High annualized rates (above 5%) signal traders are paying heavily to hold long positions, indicating bullish sentiment."
+    },
+    {
+      "term": "Basis",
+      "definition": "The price difference between a futures contract and the spot (cash) price. A positive basis means futures trade above spot; negative basis means futures trade below. Measured at a point in time (often 00:00 UTC) or as a rolling average."
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of all trading pairs (or perpetuals) that advanced (went up) during the day. High breadth (above 70%) signals broad market strength; low breadth suggests the move is concentrated in a few assets."
+    },
+    {
+      "term": "ETF inflow / outflow",
+      "definition": "Net buying (inflow) or net selling (outflow) of an exchange-traded fund by investors. Inflows indicate confidence; outflows suggest redemptions and can precede price declines."
+    },
+    {
+      "term": "Extreme Fear",
+      "definition": "A reading of 0–25 on the Crypto Fear & Greed Index, indicating maximum market panic. Historically, readings at this level have preceded sharp reversals and buying opportunities."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "The periodic interest rate traders pay (or receive) to hold leveraged futures positions. Paid between long and short traders to keep futures prices aligned with spot price. High positive rates indicate bullish sentiment (more traders going long); negative rates indicate bearish sentiment."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "When a leveraged position closes automatically because cumulative losses exceeded the trader's collateral margin. Liquidations can trigger cascade selling and volatility spikes."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The proportion of traders betting prices will go up (long positions) compared to those betting prices will go down (short positions). A ratio above 1.0 means more longs than shorts; below 1.0 means more shorts."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits, losses, and liquidation levels on futures contracts. It differs from the last-traded price to prevent manipulation and ensures fairness across exchanges."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all unclosed derivative contracts (futures and perpetuals) across all traders in a market. Rising open interest suggests new capital entering; falling open interest suggests traders closing positions."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The day-over-day or period-over-period movement in total open interest. A large increase signals new bullish or bearish conviction; a large decrease signals reduced conviction or risk reduction."
+    },
+    {
+      "term": "Perpetuals (perps)",
+      "definition": "Leveraged futures contracts with no expiration date, allowing traders to magnify bets on price movements. Perpetuals stay open indefinitely until the trader closes or is liquidated."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Encryption methods designed to resist attacks from powerful quantum computers. Blockchain protocols are upgrading to post-quantum signatures to protect digital wallets and assets against future threats from quantum-enabled attackers."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying versus selling pressure. Ratios above 1.0 indicate more taker buying (aggressive buyers taking sellers' offers); below 1.0 indicate more taker selling (aggressive sellers hitting buyers' bids)."
+    },
+    {
+      "term": "Top position ratio",
+      "definition": "The long/short ratio specifically among the largest traders (usually the top 2–5% by position size), showing whether institutional-sized money is bullish or bearish. Divergence from the overall ratio can signal insider sentiment."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total dollar value of all trades executed during the day, expressed in the settlement currency (e.g., USD for USDT-settled perpetuals). High volume suggests active trading; low volume suggests illiquidity."
+    }
+  ],
+  "_source": "cli"
+}
