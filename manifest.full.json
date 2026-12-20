@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-19T00:10:09.640Z",
-  "count": 185,
+  "generatedAt": "2026-12-20T00:07:00.494Z",
+  "count": 186,
   "counts": {
-    "total": 185,
-    "market": 98,
+    "total": 186,
+    "market": 99,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-18",
+  "latest": "2026-12-19",
   "reports": [
+    {
+      "date": "2026-12-19",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 2.936608287430602,
+        "ETH": 3.179820219379865
+      },
+      "marketSummary": "Bitcoin and Ethereum both surged 3% with heavy trader long positioning despite extreme fear sentiment; major hacks including a $4.5 million Gala Games exploit and multiple DeFi protocol breaches raised security concerns; quantum-resistant upgrades rolled out across the ecosystem.",
+      "oneLine": "Bitcoin and Ethereum both surged 3% with heavy trader long positioning despite extreme fear sentiment; major hacks including a $4.5 million Gala Games exploit and multiple DeFi protocol breaches raised security concerns; quantum-resistant upgrades rolled out across the ecosystem.",
+      "newsCount": 13,
+      "topMover": {
+        "symbol": "JELLYJELLYUSDT",
+        "chgPct": -65.81508515815085
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-19/summary_2026-12-19.html",
+        "pdf": "reports/2026-12-19/summary_2026-12-19.pdf",
+        "md": "reports/2026-12-19/summary_2026-12-19.md"
+      }
+    },
     {
       "date": "2026-12-18",
       "kind": "market",

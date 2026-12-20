@@ -1,0 +1,209 @@
+{
+  "oneLine": "Bitcoin ve Ethereum %3'er artarken, tüccarlar yoğun şekilde yükselişe yatırım yapıyor; ancak piyasa aşırı korku içinde. Gala Games'te $4,5 milyon hack ve diğer DeFi protokolü ihlalleri güvenlik endişesi uyandırdı. Ekosistem genelinde kuantum dirençli yükseltmeler hızlanıyor.",
+  "caveman": "Cumartesi günü Bitcoin %3, Ethereum da %3 arttı. İyi haber gibi görünüyor, ama sorun şu: büyük tüccarların çoğu fiyatın daha da yükseleceğine bahse girmiş. Fiyat düşerse, hepsi aynı anda satmaya çalışacak ve fiyat çok daha çok düşer. Korkutucu kısım: Hacker'lar Gala Games'ten $4,5 milyon çaldı, başka saldırılar da var. Bitcoin artsa da, piyasa 'aşırı korku' içinde—millet bu artışın kalıcı olacağına inanmıyor. Gergin bir gün oldu.",
+  "priceVolumeSummary": "Bitcoin %2,93 yükseldi (açılış $45.715, kapanış $47.055) ve Ethereum %3,18 yükseldi (açılış $1.515, kapanış $1.563), beş büyük borsada (Binance, Bybit, OKX, Bitget, Gate) güçlü uyum gösterdi. Binance Bitcoin'de $8,3 milyar, Ethereum'da $7,3 milyar işlem hacmiyle öncü konumdaydı. Tüm borsalar genelinde Bitcoin $21,5 milyar, Ethereum $19,3 milyar birleşik işlem hacmi oluştu.",
+  "positioningSummary": "Tüccarlar ağırlıklı olarak yükselişe yatırım yapmışlardı: Binance verileri Bitcoin'de long hesapların short hesaplardan 2,37 kat fazla, Ethereum'da 1,32 kat fazla olduğunu gösteriyor. En büyük tüccarlar daha da iyimser: Bitcoin'de 2,0 kat, Ethereum'da 1,73 kat long eğilimi vardı. Finansman oranları yıllık %10,95'te yüksek kaldı, yani long pozisyonları tutmak için tüccarlar ciddi prim ödüyordu. Bitcoin'de açık pozisyonlar hafif arttı (Bybit'te %1,97), Ethereum'da düştü (Bybit'te %1,63). Piyasa genişliği Binance perpetuals'ta %69,7 ile güçlü yükselişi gösteriyor. Alıcı/satıcı oranları daha agresif alımları işaret ediyor (Bitcoin'de 1,02, Ethereum'da 1,05). Fiyat artışına rağmen, korku/açgözlülük endeksi önceki günün 10'undan 12'ye (aşırı korku) kötüleşti ve bu tüccarların bu yükselişe güvenmediklerini gösteriyor.",
+  "stocksSummary": "Hisse senedi piyasaları hafta sonu kapalıydı, spot nakit oturumu olmadı. ABD hisse senetleri ve emtialar üzerindeki kripto perpetuals karışık aktivite gösterdi. Binance 18 Aralık'ta yariiletken hisse senetleri ve kıymetli metaller için yeni USDC-ödenekli perpetual sözleşmeler duyurdu. Asya borsaları (Kore, Hong Kong, Çin) da hafta sonu kapalıydı.",
+  "movers": [
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "explanation": "%65,8 düştü, kamu tarafından bildirilen açık bir neden yok.",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "%40,1 yükseldi, kamu tarafından bildirilen açık bir neden yok.",
+      "hasCause": false
+    },
+    {
+      "symbol": "OUSDT",
+      "explanation": "%30,9 düştü, kamu tarafından bildirilen açık bir neden yok.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Gala Games, son Fusionist saldırı modeline bağlı exploit'ten $4,5 milyon kaybetti",
+        "what": "Bir saldırgan, Gala'nın köprüyü duraklatma girişimi tersine çevrildikten sonra Gala Games'in Ethereum köprüsünden $4,5 milyon çekti. Araştırmacılar saldırıyı son Fusionist exploit'lerinde görülen tekrarlanabilir bir modelle bağlantılandırdı ve platformlar arasında tekrarlanabilir bir güvenlik açığını işaret ediyor.",
+        "coins": "Gala (blockchain oyun platformu)",
+        "timeUTC": "06:52 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+      },
+      {
+        "headline": "Bitcoin geliştiricileri Waystone kuantum planını revize etti; uyuşuk adresler $92 milyon gönderdi",
+        "what": "Bitcoin çekirdek geliştiricileri topluluk geri bildirimine dayalı olarak Waystone kuantum dirençli yükseltmesinden Tripwire bileşenini kaldırdı. Ayrı olarak, on yıldan daha uzun süre hareketsiz kalan Bitcoin adresleri yaklaşık $92 milyon transfer etti, bu da kuantum güvenlik endişelerinin eski madeni paraları korunan cüzdanlara taşıması için sahipleri motive ettiğini gösteriyor.",
+        "coins": "Bitcoin",
+        "timeUTC": "17:50 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+      },
+      {
+        "headline": "Denetlenmiş DeFi protokolleri Panoptic ve EVAA ayrı exploit'lerden $1,5 milyondan fazla kaybetti",
+        "what": "İki güvenlik denetlenmiş merkezi olmayan finansman protokolü önceki güvenlik incelemelerine rağmen exploit'lerden kaybetti, birlikte $1,5 milyondan fazla zarar gördü. Olaylar geleneksel güvenlik denetimlerinin karmaşık DeFi sistemlerindeki tüm yeni saldırı vektörlerini yakalayamayacağını gösteriyor.",
+        "coins": "Panoptic, EVAA (DeFi protokolleri)",
+        "timeUTC": "10:07 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Gala Games, son Fusionist saldırı modeline bağlı exploit'ten $4,5 milyon kaybetti",
+          "what": "Bir saldırgan, Gala'nın köprüyü duraklatma girişimi tersine çevrildikten sonra Gala Games'in Ethereum köprüsünden $4,5 milyon çekti. Araştırmacılar saldırıyı son Fusionist exploit'lerinde görülen tekrarlanabilir bir modelle bağlantılandırdı ve platformlar arasında tekrarlanabilir bir güvenlik açığını işaret ediyor.",
+          "coins": "Gala",
+          "timeUTC": "06:52 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+        },
+        {
+          "headline": "Denetlenmiş DeFi protokolleri Panoptic ve EVAA ayrı exploit'lerden $1,5 milyondan fazla kaybetti",
+          "what": "İki güvenlik denetlenmiş merkezi olmayan finansman protokolü önceki güvenlik incelemelerine rağmen exploit'lerden kaybetti, birlikte $1,5 milyondan fazla zarar gördü. Olaylar geleneksel güvenlik denetimlerinin karmaşık DeFi sistemlerindeki tüm yeni saldırı vektörlerini yakalayamayacağını gösteriyor.",
+          "coins": "Panoptic, EVAA",
+          "timeUTC": "10:07 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Japonya Bitcoin ETF'lerine izin verebilir ama NISA vergi avantajlı yatırım programından hariç tutabilir",
+          "what": "Japonya'nın muhalefet koalisyonu Bitcoin ETF'lerine düzenlenmiş fonlarda izin vermeyi teklif etti, ama yatırım fonu kurallarında önerilen değişiklik kripto fonlarını NISA'dan (vergi avantajlı tasarruf programı) hariç tutabilir. Bu, vergi-ücretsiz büyüme hesapları arayan Japon perakende yatırımcıları için Bitcoin ETF'lerinin kurumsal çekiciliğini sınırlayacaktır.",
+          "coins": "Bitcoin",
+          "timeUTC": "07:56 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Canton Network, hızlı yükseltiş başlatmasından 11 gün sonra kuantum-sonrası imzaları aktive etti",
+          "what": "Canton Network, kuantum tehdit endişelerine yanıt olarak hızlandırılmış 11 günlük yükseltiş sonra kuantum dirençli kripto imzalarını aktive etti. Mevcut Canton sahibi yeni imzalara erişmek için varlıklarını uyumlu cüzdanlara manuel olarak taşımalıdır—geçiş otomatik değildir.",
+          "coins": "Canton",
+          "timeUTC": "11:28 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+        },
+        {
+          "headline": "Base ve Arbitrum 2027'ye kadar kuantum-güvenli kripto cüzdanlar için yarışıyor",
+          "what": "Ethereum ölçekleme ağları Base ve Arbitrum, 2027'ye kadar kuantum dirençli cüzdan yükseltmelerini uygulama konusunda ışık hızında hareket ediyor. Her iki ağ da gelecekteki kuantum bilgisayarlarından olası tehditlere karşı varlıkları koruma amaçlı endüstri çapında girişimin parçası.",
+          "coins": "Base, Arbitrum (Ethereum layer-2 ağları)",
+          "timeUTC": "03:14 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+        },
+        {
+          "headline": "Bitcoin geliştiricileri Waystone kuantum yükseltme planını revize etti",
+          "what": "Bitcoin çekirdek geliştiricileri topluluğun gereksiz karmaşıklık eklediği geri bildirimine dayalı olarak Waystone kuantum dirençli yükseltme önerisinden Tripwire bileşenini kaldırdı. Revizyon, çözümü aşırı mühendislemeden kuantum dirençliliğe giden yolu kolaylaştırmayı amaçlıyor.",
+          "coins": "Bitcoin",
+          "timeUTC": "17:50 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+        },
+        {
+          "headline": "Flare yıl sonunda iki XRP ödeme yolunu sonlandırıyor",
+          "what": "Flare, XRP için iki eski ödeme yolunu sonlandırıyor ve işlevselliği Core Vault'a taşıyor. Kullanıcılar yıl sonundan önce yeni yollara etkin bir şekilde geçmelidir, aksi takdirde işlevselliği kaybederler; geçiş otomatik değildir.",
+          "coins": "XRP, Flare",
+          "timeUTC": "03:06 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Bitcoin opsiyonları bu Noeli 16 saat arayla sona eriyor—hedge'iniz ne zaman biter?",
+          "what": "CME'nin standart Aralık Bitcoin vadeli işlemleri ve aylık opsiyonları Noel Arifesi'nde belirli bir UTC saatinde sona erirken, Deribit'in ters Bitcoin opsiyonları 16 saat sonra sona eriyor. Hedge tutan tüccarlar hangi mekanizmanın sona ereceğini bilmeli ve pozisyonları uygun şekilde devirmeleri ya da kapatmaları gerekir.",
+          "coins": "Bitcoin",
+          "timeUTC": "06:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/"
+        },
+        {
+          "headline": "TeraWulf, Kentucky elektrik maliyetlerini dengelemek için $100 milyon teklif ediyor",
+          "what": "Bitcoin madenciliği şirketi TeraWulf, Kentucky'deki büyük endüstriyel enerji kullanıcıları için kış elektrik faturalarının yaklaşık $100 milyon'unu karşılamak için bir anlaşma müzakere etti, bölgedeki madencilik operasyonel maliyetlerini etkin bir şekilde azalttı. Anlaşma, madencilik operasyonlarının bölgesel elektrik şirketleriyle artan pazarlık gücünü gösteriyor.",
+          "coins": "Bitcoin (madencilik)",
+          "timeUTC": "04:06 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/"
+        },
+        {
+          "headline": "Solana, tokenize edilmiş hisse ticareti 28 kat büyümesine rağmen pazar payı kaybetti",
+          "what": "Solana ekosistemi, geç saatli tokenize edilmiş hisse ticareti hacminde inanılmaz 28 kat büyüme gördü, ancak ağ rakiplere genel pazar payı kaybetti. Bulgu, bireysel yüksek hacimli özellikler ile daha geniş ekosistem momentum'u arasında bir kopukluğu vurguluyor.",
+          "coins": "Solana, Tesla, Nvidia (tokenize edilmiş hisse senetleri)",
+          "timeUTC": "08:56 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Personal Income and Outlays (PCE) December 2026 — Wed 23 Dec, 13:30 UTC",
+      "typicalReaction": "Orta etkili ekonomik veri; PCE enflasyon sinyalleri için yakından izlenler. Beklentileri aşan bir okuma, faiz istikrarına güveni artırabilir ve Bitcoin da dahil olmak üzere güvenli liman varlıklarına olan talebi azaltabilir."
+    },
+    {
+      "event": "US Initial Jobless Claims for the week ending Dec 24 — Thu 24 Dec, 13:30 UTC",
+      "typicalReaction": "Orta etkili istihdam verisi; zayıf hasar başvuruları ekonomik güveni destekler ve güvenli liman varlıklarına olan talebi azaltabilir. Yayın, geleneksel pazarlarda tatil iskeleti ekibiyle Noel Arifesi'nde yapılır."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Yıllık oranlandırılmış",
+      "definition": "Yıllık oran olarak ifade edilir. Örneğin, haftalık %0,03 finansman oranı yıllık olarak kabaca %1,56 olur. Kripto borsaları, karşılaştırmayı kolaylaştırmak için finansman oranlarını yıllık yüzde olarak verir."
+    },
+    {
+      "term": "Genişlik",
+      "definition": "Belirli bir gün içinde yükselen varlıkların toplam piyasaya karşı yüzde değeri. Yüksek genişlik (çoğu varlık yukarıda) geniş güç anlamına gelir; düşük genişlik (çoğu varlık aşağıda) piyasa genelinde geniş zayıflık anlamına gelir."
+    },
+    {
+      "term": "Exploit",
+      "definition": "Akıllı kontrat veya protokoldeki bir güvenlik açığı ve saldırganın bunu keşfedip para çalmak veya sistemi bozmak için kullanması. Exploits hem denetlenmiş hem de denetlenmemiş kodda oluşabilir."
+    },
+    {
+      "term": "Aşırı korku",
+      "definition": "Kripto korku/açgözlülük endeksinde en düşük seviye (0-25), piyasa katılımcılarının gelecek fiyatlar hakkında çok endişeli olduğunu ve fiyatlar düşerse satacağını gösterir. Genellikle potansiyel karşıt alım fırsatı olarak kabul edilir."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Perpetual (kaldıraçlı) vadeli işlem sözleşmelerinde long ve short tüccarlar arasında periyodik ödeme. Pozitif olduğunda, long tüccarlar short'ları öder; negatif olduğunda bunun tersi. Yüksek finansman oranları tüccarların ağır şekilde fiyat artışına bahse girdiğini gösterir."
+    },
+    {
+      "term": "Long pozisyon",
+      "definition": "Varlık fiyatının yükseleceğine yapılan bahis; tüccar varlığı satın alır veya borç alır, daha sonra daha yüksek bir fiyattan satmak amacıyla tutar. Karşıtı short pozisyon (fiyatın düşeceğine yapılan bahis)."
+    },
+    {
+      "term": "Long/short oranı",
+      "definition": "Piyasada long pozisyon tutan tüccarların short pozisyon tutanlara oranı. 2,0 oranı long tutanların short tutanların iki katı olduğu anlamına gelir. Yüksek oranlar iyimser duyguyu gösterir ancak fiyat düşerse tasfiye riski vardır."
+    },
+    {
+      "term": "İşaret fiyatı",
+      "definition": "Perpetual vadeli işlem sözleşmelerinde kar/zararı hesaplamak için kullanılan referans fiyat, tipik olarak borsalar arasındaki fiyatların ağırlıklı ortalaması. Gerçek spot fiyattan çok uzaklaşmaktan alım-satımı önler."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Belirli bir anda bir piyasada açık olan tüm kaldıraçlı pozisyonların (long ve short toplam) toplam değeri. Açık pozisyonun artması artan tüccar inancını gösterir; azalması pozisyonların kapatılmakta olduğunu gösterir."
+    },
+    {
+      "term": "Açık pozisyon değişimi",
+      "definition": "Belirli bir dönemdeki (genellikle 24 saat) toplam açık pozisyondaki yüzde artış veya azalış. Pozitif değişim daha fazla kaldıracın piyasaya girdiği anlamına gelir; negatif değişim kaldıracın unwinding yapıldığını gösterir."
+    },
+    {
+      "term": "Perpetual sözleşme",
+      "definition": "Son kullanma tarihi olmayan kaldıraçlı vadeli işlem sözleşmesi, tüccarların long veya short pozisyonları süresiz tutmasına izin verir. Perpetuals, sözleşme fiyatını spot fiyata bağlı tutmak için finansman oranlarını kullanır."
+    },
+    {
+      "term": "Short pozisyon",
+      "definition": "Varlık fiyatının düşeceğine yapılan bahis; tüccar varlığı borç alır, satar ve daha düşük bir fiyattan geri satın alıp cebine koymayı umarak tekrar iade eder. Karşıtı long pozisyon."
+    },
+    {
+      "term": "Alıcı/satıcı oranı",
+      "definition": "Pazar alım emirlerinin pazar satım emirlerine oranı (alıcı taker'lar satıcı taker'lara). 1,0'in üzerinde bir oran daha agresif alım işlemlerinin gerçekleştiğini anlamına gelir; 1,0'in altında daha agresif satış. Momentum ölçmek için kullanılır."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "7175e4fb2812da55"
+}

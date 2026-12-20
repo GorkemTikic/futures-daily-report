@@ -1,0 +1,208 @@
+{
+  "oneLine": "Bitcoin and Ethereum both surged 3% with heavy trader long positioning despite extreme fear sentiment; major hacks including a $4.5 million Gala Games exploit and multiple DeFi protocol breaches raised security concerns; quantum-resistant upgrades rolled out across the ecosystem.",
+  "caveman": "On Saturday, Bitcoin went up about 3% and Ethereum went up about 3%. That sounds good, but here's the problem: most of the big traders are betting the price will keep going UP. If the price drops instead, they'll all panic and try to sell at the same time, which would crash the price even further. The scary part: hackers stole $4.5 million from something called Gala Games, and other hacks happened too. Even though Bitcoin was rising, the market is in 'extreme fear'—people don't trust that this price gain will stick around. It was a tense day.",
+  "priceVolumeSummary": "Bitcoin rose 2.93% (opening $45,715, closing $47,055) and Ethereum rose 3.18% (opening $1,515, closing $1,563) with strong agreement across all five major exchanges (Binance, Bybit, OKX, Bitget, Gate). Binance led volume at $8.3 billion in Bitcoin and $7.3 billion in Ethereum, with combined volumes across all venues reaching approximately $21.5 billion and $19.3 billion respectively.",
+  "positioningSummary": "Traders were heavily long: Binance data shows 2.37 times more long accounts than short accounts in Bitcoin, and 1.32 times in Ethereum. The largest traders were even more bullish, with 2.0x long bias in Bitcoin and 1.73x in Ethereum. Funding rates remained elevated at 10.95% annualized, meaning traders paid significant premiums to maintain long positions. Open interest rose slightly for Bitcoin (up 1.97% at Bybit) but fell for Ethereum (down 1.63% at Bybit). Market breadth was strongly bullish at 69.7% of Binance perpetuals up for the day. Taker buy/sell ratios showed more aggressive buying (1.02 in Bitcoin, 1.05 in Ethereum). Despite price gains, the fear/greed index actually worsened to 12 (extreme fear) from 10 the prior day, signaling traders do not trust this rally yet.",
+  "stocksSummary": "Equity markets were closed for the weekend; no spot cash sessions occurred. Crypto perpetuals on US stocks and commodities saw mixed activity. Binance announced new USDC-settled perpetual contracts for semiconductor stocks and precious metals on December 18. Asian equity markets (Korea, Hong Kong, China) were also closed for the weekend.",
+  "movers": [
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "explanation": "Collapsed 65.8% with no clear public cause reported.",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "Surged 40.1% with no clear public cause reported.",
+      "hasCause": false
+    },
+    {
+      "symbol": "OUSDT",
+      "explanation": "Plummeted 30.9% with no clear public cause reported.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Gala Games loses $4.5 million to exploit linked to recent Fusionist attack pattern",
+        "what": "An attacker drained $4.5 million from Gala Games' Ethereum bridge after Gala's attempt to pause the bridge was reversed. Researchers linked the attack to a reproducible pattern seen in recent Fusionist exploits, suggesting a replicable vulnerability across platforms.",
+        "coins": "Gala (blockchain gaming platform)",
+        "timeUTC": "06:52 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+      },
+      {
+        "headline": "Bitcoin developers revise Waystone quantum plan; dormant addresses move $92 million",
+        "what": "Bitcoin core developers removed the Tripwire component from their Waystone quantum-resistant upgrade following community feedback. Separately, dormant Bitcoin addresses inactive for over a decade transferred nearly $92 million, indicating quantum security concerns are prompting holders of old coins to migrate to protected wallets.",
+        "coins": "Bitcoin",
+        "timeUTC": "17:50 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+      },
+      {
+        "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+        "what": "Two security-audited decentralized finance protocols suffered exploits despite prior security reviews, losing over $1.5 million combined. The incidents underscore that traditional security audits cannot catch all novel attack vectors in complex DeFi systems.",
+        "coins": "Panoptic, EVAA (DeFi protocols)",
+        "timeUTC": "10:07 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Gala Games loses $4.5 million to exploit linked to recent Fusionist attack pattern",
+          "what": "An attacker drained $4.5 million from Gala Games' Ethereum bridge after Gala's attempt to pause the bridge was reversed. Researchers linked the attack to a reproducible pattern seen in recent Fusionist exploits, suggesting a replicable vulnerability across platforms.",
+          "coins": "Gala",
+          "timeUTC": "06:52 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+        },
+        {
+          "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "what": "Two security-audited decentralized finance protocols suffered exploits despite prior security reviews, losing over $1.5 million combined. The incidents underscore that traditional security audits cannot catch all novel attack vectors in complex DeFi systems.",
+          "coins": "Panoptic, EVAA",
+          "timeUTC": "10:07 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Japan could allow Bitcoin ETFs but exclude them from NISA tax-advantaged growth investing program",
+          "what": "Japan's ruling coalition proposed allowing Bitcoin ETFs in regulated funds, but a proposed amendment to investment-trust rules could exclude crypto funds from NISA (the tax-advantaged savings program). This would limit the institutional appeal of Bitcoin ETFs for retail Japanese investors seeking tax-free growth accounts.",
+          "coins": "Bitcoin",
+          "timeUTC": "07:56 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "what": "Canton Network completed activation of post-quantum cryptographic signatures after an accelerated 11-day rollout in response to quantum-threat concerns. Existing Canton holders must manually migrate their assets to compatible wallets to access the new signatures—migration is not automatic.",
+          "coins": "Canton",
+          "timeUTC": "11:28 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+        },
+        {
+          "headline": "Base and Arbitrum race to quantum-proof crypto wallets by 2027",
+          "what": "Ethereum scaling networks Base and Arbitrum are both pushing to implement quantum-resistant wallet upgrades ahead of 2027. Both networks are part of an industry-wide initiative to protect assets against potential threats from future quantum computers.",
+          "coins": "Base, Arbitrum (Ethereum layer-2 networks)",
+          "timeUTC": "03:14 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+        },
+        {
+          "headline": "Bitcoin developers revise Waystone quantum upgrade plan",
+          "what": "Bitcoin core developers removed the Tripwire component from their Waystone quantum-resistant upgrade proposal following community feedback that it added unnecessary complexity. The revision aims to streamline the path to quantum resistance without over-engineering the solution.",
+          "coins": "Bitcoin",
+          "timeUTC": "17:50 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+        },
+        {
+          "headline": "Flare retires two XRP payment routes at year-end",
+          "what": "Flare is discontinuing two legacy payment routes for XRP and migrating functionality to the Core Vault. Users must actively switch to the new routes by year-end or face loss of functionality; the migration is not automatic.",
+          "coins": "XRP, Flare",
+          "timeUTC": "03:06 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Bitcoin options expire 16 hours apart this Christmas—when does your hedge end?",
+          "what": "CME's standard December Bitcoin futures and monthly options expire on Christmas Eve at a specific UTC hour, while Deribit's inverse Bitcoin options expire 16 hours later. Traders holding hedges need to be aware of which venue's expiry they're exposed to and ensure positions roll or close appropriately.",
+          "coins": "Bitcoin",
+          "timeUTC": "06:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/"
+        },
+        {
+          "headline": "TeraWulf offers $100 million to offset Kentucky power costs for Bitcoin miners",
+          "what": "Bitcoin mining company TeraWulf negotiated an agreement to cover approximately $100 million of winter electricity bills for large industrial power users in Kentucky, effectively reducing mining operational costs in the region. The deal demonstrates mining operations' growing bargaining power with regional utilities.",
+          "coins": "Bitcoin (mining)",
+          "timeUTC": "04:06 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/"
+        },
+        {
+          "headline": "Solana lost market share despite tokenized stock trading growing 28-fold",
+          "what": "Solana's ecosystem saw explosive 28-fold growth in after-hours tokenized stock trading volume, but the network lost overall market share to competitors. The finding highlights a disconnect between individual high-volume features and broader ecosystem momentum.",
+          "coins": "Solana, Tesla, Nvidia (tokenized stocks)",
+          "timeUTC": "08:56 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Personal Income and Outlays (PCE) December 2026 — Wed 23 Dec, 13:30 UTC",
+      "typicalReaction": "Medium-impact economic data; PCE is closely watched for inflation signals. Stronger-than-expected reading could boost confidence in rate stability and reduce haven-asset demand including Bitcoin."
+    },
+    {
+      "event": "US Initial Jobless Claims for the week ending Dec 24 — Thu 24 Dec, 13:30 UTC",
+      "typicalReaction": "Medium-impact employment data; weaker claims support economic confidence and can reduce haven-asset demand. Release occurs on Christmas Eve with holiday skeleton crew at traditional markets."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized",
+      "definition": "Expressed as an annual rate. For example, a weekly funding rate of 0.03% annualized becomes roughly 1.56% per year. Crypto exchanges quote funding rates in annualized percentages to make them easier to compare."
+    },
+    {
+      "term": "Breadth",
+      "definition": "The percentage of assets in a market rising versus falling on a given day. High breadth (most assets up) suggests broad strength; low breadth (most assets down) suggests broad weakness across the market."
+    },
+    {
+      "term": "Exploit",
+      "definition": "A vulnerability in a smart contract or protocol that an attacker discovers and uses to steal funds or disrupt the system. Exploits can occur in both audited and unaudited code."
+    },
+    {
+      "term": "Extreme fear",
+      "definition": "The lowest level on the crypto fear/greed index (0-25), indicating market participants are very anxious about future prices and likely to sell if prices decline. Often considered a potential contrarian buying opportunity."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long and short traders in perpetual (leveraged) futures contracts. When positive, long traders pay shorts; when negative, the reverse occurs. High funding rates indicate traders are heavily betting on price increases."
+    },
+    {
+      "term": "Long position",
+      "definition": "A bet that the price of an asset will rise; the trader buys or borrows the asset expecting to sell it at a higher price later. The opposite is a short position (a bet that price will fall)."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders holding long positions to those holding short positions in a market. A ratio of 2.0 means twice as many traders are long as short. High ratios indicate bullish sentiment but also risk of liquidations if price falls."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits and losses in perpetual futures contracts, typically a weighted average of prices across exchanges. It prevents manipulation by diverging too far from the actual spot price."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of all open leveraged positions (longs and shorts combined) in a market at a given moment. Rising open interest suggests growing trader conviction; falling open interest suggests positions are being closed."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage increase or decrease in total open interest over a specific period (usually 24 hours). Positive change means more leverage is entering the market; negative change means leverage is unwinding."
+    },
+    {
+      "term": "Perpetual contract",
+      "definition": "A leveraged futures contract with no expiration date, allowing traders to hold long or short positions indefinitely. Perpetuals use funding rates to keep the contract price tethered to the spot price."
+    },
+    {
+      "term": "Short position",
+      "definition": "A bet that the price of an asset will fall; the trader borrows the asset, sells it, and hopes to buy it back at a lower price to return it and pocket the difference. The opposite is a long position."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders to market sell orders (buy takers to sell takers). A ratio above 1.0 means more aggressive buying is happening; below 1.0 means more aggressive selling. Used to gauge momentum."
+    }
+  ],
+  "_source": "cli"
+}

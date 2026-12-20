@@ -1,0 +1,209 @@
+{
+  "oneLine": "比特币和以太坊均上涨3%，尽管市场极度恐慌，但大型交易者仍保持大量多头头寸；包括Gala Games被盗450万美元以及多个DeFi协议漏洞在内的重大黑客事件引发了安全担忧；整个生态系统推出了抗量子计算升级。",
+  "caveman": "周六，比特币上涨约3%，以太坊也上涨约3%。听起来不错，但这里有个问题：大多数大交易商都在赌价格会继续往上走。如果价格反而下跌了，他们就会集体惊慌失措，同时砸盘抛售，结果价格会跌得更深。最可怕的是：黑客从Gala Games这个项目偷走了450万美元，还有其他黑客事件也在发生。虽然比特币在上升，但市场陷入了\"极度恐慌\"——人们根本不相信这次涨幅能坚持住。这是不安的一天。",
+  "priceVolumeSummary": "比特币上涨2.93%（开盘$45,715，收盘$47,055），以太坊上涨3.18%（开盘$1,515，收盘$1,563），五大交易所（Binance、Bybit、OKX、Bitget、Gate）的走势高度一致。Binance的交易量领先，比特币成交83亿美元，以太坊成交73亿美元，所有交易所合计交易量分别约达215亿美元和193亿美元。",
+  "positioningSummary": "交易者大量做多：Binance数据显示，比特币多头账户数是空头的2.37倍，以太坊为1.32倍。大户交易者的看涨情绪更甚，比特币多头倍数为2.0倍，以太坊为1.73倍。融资利率维持高位，年化为10.95%，说明交易者为维持多头头寸支付了可观的溢价。比特币持仓量略增（Bybit增1.97%），以太坊持仓量下降（Bybit跌1.63%）。市场广度显示强势看涨，Binance永续合约中69.7%的品种当日上涨。成交买卖比显示买盘更积极（比特币1.02，以太坊1.05）。尽管价格上扬，恐惧贪婪指数反而从前一天的10恶化至12（极度恐慌），说明交易者对这轮上涨缺乏信心。",
+  "stocksSummary": "股市周末休盘，现货交易未进行。美股和商品的加密永续合约出现混合走势。Binance在12月18日推出了USDC结算的半导体股票和贵金属永续合约。亚洲股市（韩国、香港、中国）也周末休市。",
+  "movers": [
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "explanation": "下跌65.8%，未见明确公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "上涨40.1%，未见明确公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "OUSDT",
+      "explanation": "暴跌30.9%，未见明确公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Gala Games遭漏洞被盗450万美元，与近期Fusionist攻击模式相关",
+        "what": "一名攻击者在Gala暂停以太坊桥的操作被逆转后，从Gala Games的以太坊桥中窃取了450万美元。研究人员将此次攻击与近期Fusionist漏洞中发现的可重现模式相关联，表明这是一个可在多个平台复现的漏洞。",
+        "coins": "Gala（区块链游戏平台）",
+        "timeUTC": "06:52 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+      },
+      {
+        "headline": "比特币开发者修订Waystone量子计划；沉寂地址转移9200万美元",
+        "what": "比特币核心开发者根据社区反馈，从Waystone抗量子升级中移除了Tripwire组件。与此同时，沉寂超十年的比特币地址转移了接近9200万美元，表明对量子安全的担忧促使旧币持有者迁移至受保护的钱包。",
+        "coins": "比特币",
+        "timeUTC": "17:50 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+      },
+      {
+        "headline": "经审计的DeFi协议Panoptic和EVAA在各自漏洞中损失超150万美元",
+        "what": "两个经过安全审计的去中心化金融协议尽管接受过此前的安全审查，仍遭漏洞攻击，合计损失超过150万美元。这些事件表明，传统安全审计无法发现复杂DeFi系统中的所有新型攻击向量。",
+        "coins": "Panoptic、EVAA（DeFi协议）",
+        "timeUTC": "10:07 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Gala Games遭漏洞被盗450万美元，与近期Fusionist攻击模式相关",
+          "what": "一名攻击者在Gala暂停以太坊桥的操作被逆转后，从Gala Games的以太坊桥中窃取了450万美元。研究人员将此次攻击与近期Fusionist漏洞中发现的可重现模式相关联，表明这是一个可在多个平台复现的漏洞。",
+          "coins": "Gala",
+          "timeUTC": "06:52 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+        },
+        {
+          "headline": "经审计的DeFi协议Panoptic和EVAA在各自漏洞中损失超150万美元",
+          "what": "两个经过安全审计的去中心化金融协议尽管接受过此前的安全审查，仍遭漏洞攻击，合计损失超过150万美元。这些事件表明，传统安全审计无法发现复杂DeFi系统中的所有新型攻击向量。",
+          "coins": "Panoptic、EVAA",
+          "timeUTC": "10:07 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "日本可能允许比特币ETF，但将其排除在NISA税优增长投资项目之外",
+          "what": "日本执政联盟提议允许比特币ETF在监管基金中交易，但一项投资信托规则修正案可能将加密基金排除在NISA（税优储蓄计划）之外。这将限制比特币ETF对寻求免税增长账户的散户日本投资者的机构吸引力。",
+          "coins": "比特币",
+          "timeUTC": "07:56 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Canton Network在加速推出11天后激活后量子签名",
+          "what": "Canton Network经过11天加速部署后完成了后量子密码签名的激活。现有Canton持有者必须手动将资产迁移至兼容钱包以访问新签名——迁移非自动进行。",
+          "coins": "Canton",
+          "timeUTC": "11:28 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+        },
+        {
+          "headline": "Base和Arbitrum竞争在2027年前实现抗量子加密钱包",
+          "what": "以太坊二层扩展网络Base和Arbitrum都在推进在2027年前实现抗量子钱包升级。两个网络都参与了保护资产免受未来量子计算机威胁的行业范围内倡议。",
+          "coins": "Base、Arbitrum（以太坊二层网络）",
+          "timeUTC": "03:14 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+        },
+        {
+          "headline": "比特币开发者修订Waystone量子升级计划",
+          "what": "比特币核心开发者根据社区反馈移除了Waystone抗量子升级方案中的Tripwire组件，因为该组件增加了不必要的复杂性。此次修订旨在简化通往量子抗性的路径，避免过度工程化。",
+          "coins": "比特币",
+          "timeUTC": "17:50 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+        },
+        {
+          "headline": "Flare在年底停用两条XRP支付路线",
+          "what": "Flare正在停用两条XRP传统支付路线，并将功能迁移到Core Vault。用户必须在年底前主动切换到新路线，否则将失去功能；迁移非自动进行。",
+          "coins": "XRP、Flare",
+          "timeUTC": "03:06 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "比特币期权在圣诞节相隔16小时到期——你的对冲何时结束？",
+          "what": "CME的标准12月比特币期货和月度期权在圣诞夜的特定UTC时间到期，而Deribit的反向比特币期权则晚16小时到期。持有对冲头寸的交易者需要注意自己所处交易所的到期时间，并确保头寸适当地展期或平仓。",
+          "coins": "比特币",
+          "timeUTC": "06:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/"
+        },
+        {
+          "headline": "TeraWulf提供1亿美元抵消肯塔基州比特币矿工的电力成本",
+          "what": "比特币矿业公司TeraWulf与肯塔基州大型工业用电户谈妥协议，覆盖约1亿美元的冬季电费，有效降低该地区的矿业运营成本。该协议表明矿业运营在与地区电力公司的谈判中砍价能力不断提升。",
+          "coins": "比特币（挖矿）",
+          "timeUTC": "04:06 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/"
+        },
+        {
+          "headline": "Solana在代币化股票交易增长28倍的情况下仍失去了市场份额",
+          "what": "Solana生态在盘后代币化股票交易量上实现了爆炸性的28倍增长，但该网络总体市场份额却被竞争对手蚕食。这一发现突出了单个高交易量功能与更广泛生态动能之间的脱节。",
+          "coins": "Solana、Tesla、Nvidia（代币化股票）",
+          "timeUTC": "08:56 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Personal Income and Outlays (PCE) December 2026 — Wed 23 Dec, 13:30 UTC",
+      "typicalReaction": "中等影响经济数据；PCE被密切关注作为通胀信号。高于预期的数据可能提升对利率稳定性的信心，并降低包括比特币在内的避险资产需求。"
+    },
+    {
+      "event": "US Initial Jobless Claims for the week ending Dec 24 — Thu 24 Dec, 13:30 UTC",
+      "typicalReaction": "中等影响就业数据；申请人数较少将支持经济信心并可能降低避险资产需求。该数据在圣诞夜发布，传统市场此时人员骨干。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化",
+      "definition": "表示为年利率。例如，周融资利率0.03%年化后约为年1.56%。加密交易所以年化百分比报价融资利率，以便更容易比较。"
+    },
+    {
+      "term": "宽度",
+      "definition": "市场中上升资产与下跌资产的百分比。高宽度（大多数资产上升）表明市场强势；低宽度（大多数资产下跌）表明市场普遍弱势。"
+    },
+    {
+      "term": "漏洞",
+      "definition": "智能合约或协议中的一个漏洞，攻击者发现并利用它来窃取资金或破坏系统。漏洞可发生在已审计和未审计的代码中。"
+    },
+    {
+      "term": "极度恐慌",
+      "definition": "加密恐惧贪婪指数的最低级别（0-25），表明市场参与者对未来价格非常担忧，如果价格下跌可能会抛售。通常被视为潜在的逆向买入机会。"
+    },
+    {
+      "term": "融资利率",
+      "definition": "永续（杠杆）期货合约中多头和空头交易者之间的定期支付。当融资利率为正时，多头交易者向空头支付；为负时则相反。高融资利率表明交易者大幅看涨。"
+    },
+    {
+      "term": "多头头寸",
+      "definition": "赌资产价格上升的头寸；交易者购买或借入资产，期望稍后以更高价格卖出。相反是空头头寸（赌价格下跌）。"
+    },
+    {
+      "term": "多空比",
+      "definition": "市场中持多头头寸与持空头头寸的交易者比例。比值2.0表示多头交易者是空头的两倍。高比值表明看涨情绪，但如果价格下跌也存在爆仓风险。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "永续期货合约中用于计算盈亏的参考价格，通常是各交易所价格的加权平均。它通过与现货价格不偏离过远来防止操纵。"
+    },
+    {
+      "term": "持仓量",
+      "definition": "市场在特定时刻所有未平仓杠杆头寸（多头和空头合计）的总价值。持仓量上升表明交易者信心增强；下降表明头寸被平仓。"
+    },
+    {
+      "term": "持仓量变化",
+      "definition": "特定时期（通常24小时）内持仓量总量的百分比增减。正向变化表明更多杠杆进入市场；负向变化表明杠杆在解除。"
+    },
+    {
+      "term": "永续合约",
+      "definition": "没有到期日期的杠杆期货合约，允许交易者无限期持有多头或空头头寸。永续合约使用融资利率将合约价格与现货价格挂钩。"
+    },
+    {
+      "term": "空头头寸",
+      "definition": "赌资产价格下跌的头寸；交易者借入资产、卖出，并希望以更低价格买回并返还以获利。相反是多头头寸。"
+    },
+    {
+      "term": "成交买卖比",
+      "definition": "市场买单与卖单的比例（买方成交者与卖方成交者）。比值高于1.0表明买盘更积极；低于1.0表明卖盘更积极。用于评估动能。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "7175e4fb2812da55"
+}
