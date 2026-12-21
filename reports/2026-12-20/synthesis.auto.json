@@ -1,0 +1,191 @@
+{
+  "oneLine": "Bitcoin and Ethereum fell 1.4% on December 20 amid extreme fear and weak breadth, as quantum security debates, regulatory confirmations, and exchange exploits highlighted rising market stress.",
+  "caveman": "Bitcoin and Ethereum both dropped 1.4% on Saturday, December 20. Most other cryptocurrencies fell too—only 1 out of 5 went up. Everyone was extremely scared (the fear level hit its highest point). Someone hacked a bridge and stole $5 million in fake Dogecoin. The government picked new leaders for the agencies that oversee stocks and crypto. Computer scientists are working hard to protect Bitcoin wallets from quantum computers, which could break old security. It was a scary, declining day overall.",
+  "priceVolumeSummary": "Bitcoin fell consistently to around $46,410 across all five major exchanges with no significant deviation between venues. Binance dominated volume at $8.4 billion for Bitcoin and $6.3 billion for Ethereum, well ahead of other exchanges.",
+  "positioningSummary": "Funding rates remained elevated—Bybit at 10.95% for both Bitcoin and Ethereum—suggesting traders still expected higher prices despite the decline. Bitcoin open interest fell 3.2% on Bybit, signaling liquidation pressure. On Binance, Bitcoin shows mixed trader sentiment: long/short ratio at 1.89 (more longs), top traders even more bullish at 2.06, but taker buy/sell ratio nearly balanced at 1.025. Ethereum long/short at 1.19 with top-trader ratio at 1.79. Market breadth was weak: only 19.4% of Binance perpetuals rose. Fear and Greed index stands at 13 (Extreme Fear), one notch up from 12.",
+  "stocksSummary": "No equity sessions (Saturday). In 24-hour commodity derivatives: precious metals gained modestly (gold +0.45%, silver +1.05%, palladium +1.75%), while natural gas fell 1.4%.",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "No clear public cause found.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "No clear public cause found.",
+      "hasCause": false
+    },
+    {
+      "symbol": "AKEUSDT",
+      "explanation": "No clear public cause found.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+        "what": "An exploiter compromised the doge.gay bridge, minting an enormous quantity of unbacked DOGE tokens and selling them for $5 million in real cryptocurrency before vanishing. The attack follows a recent pattern of bridge exploits where attackers mint massive token quantities and escape with proceeds.",
+        "coins": "DOGE",
+        "timeUTC": "2026-12-20 20:33 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+      },
+      {
+        "headline": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of systemic risk",
+        "what": "Two competing quantum-resistance proposals have split Bitcoin developers. One co-author warns that the approach carries systemic risk to the network. The debate reflects growing urgency to protect Bitcoin from quantum computing threats, but developers disagree on the best path forward.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-20 17:12 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
+      },
+      {
+        "headline": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+        "what": "The U.S. Senate voted to confirm President Trump's picks for SEC and CFTC leadership. The confirmations clear the way for new regulatory directions on crypto and prediction markets, potentially reshaping oversight frameworks in early 2027.",
+        "coins": "general",
+        "timeUTC": "2026-12-20 13:33 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "what": "The U.S. Senate voted to confirm President Trump's picks for SEC and CFTC leadership. The confirmations clear the way for new regulatory directions on crypto and prediction markets, potentially reshaping oversight frameworks in early 2027.",
+          "coins": "general",
+          "timeUTC": "2026-12-20 13:33 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+          "what": "An exploiter compromised the doge.gay bridge, minting an enormous quantity of unbacked DOGE tokens and selling them for $5 million in real cryptocurrency before vanishing. The attack follows a recent pattern of bridge exploits where attackers mint massive token quantities and escape with proceeds.",
+          "coins": "DOGE",
+          "timeUTC": "2026-12-20 20:33 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+        },
+        {
+          "headline": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+          "what": "New analysis shows North Korean hackers can now move stolen stablecoins across bridges and mixers in minutes using automation—but faster freezes locked up a record share of stolen assets on Oct 29. Despite speed improvements, law enforcement interdiction has also accelerated.",
+          "coins": "general",
+          "timeUTC": "2026-12-20 11:34 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
+        },
+        {
+          "headline": "[Context from Dec 19] Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "what": "Two supposedly audited DeFi protocols suffered major exploits in a single day, losing $1.5+ million combined. The incidents highlight that security audits do not catch all novel vulnerabilities in complex smart contracts.",
+          "coins": "general",
+          "timeUTC": "2026-12-19 15:47 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+        },
+        {
+          "headline": "[Context from Dec 19] Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+          "what": "Gala Games lost $4.5 million to an attacker who exploited its Ethereum bridge. The hacker paused the bridge in a failed defense, but the attacker reactivated it and drained remaining funds. The attack follows the same pattern as the recent Fusionist exploit.",
+          "coins": "general",
+          "timeUTC": "2026-12-19 10:19 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of systemic risk",
+          "what": "Two competing quantum-resistance proposals have split Bitcoin developers. One co-author warns that the approach carries systemic risk to the network. The debate reflects growing urgency to protect Bitcoin from quantum computing threats, but developers disagree on the best path forward.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-20 17:12 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
+        },
+        {
+          "headline": "ONDO drops 14% as late founder's mother wins Delaware ruling in fight for control of tokenization firm",
+          "what": "A Delaware court ruled that Kathleen Allman, mother of late Ondo founder Nathan Allman, validly appointed herself CEO and formed the board. The legal victory deepens the ownership dispute following the founder's death in May 2026, though the interim CEO remains in place and trial is ahead.",
+          "coins": "ONDO",
+          "timeUTC": "2026-12-20 21:08 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
+        },
+        {
+          "headline": "Microsoft accelerates post-quantum encryption development: Reuters",
+          "what": "Microsoft will advance its transition to hybrid post-quantum cryptography to end-2027, up from its previous 2029 target. The acceleration reflects industry-wide urgency to protect digital infrastructure from future quantum computer threats.",
+          "coins": "general",
+          "timeUTC": "2026-12-20 13:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-18",
+    "summary": "US spot Bitcoin ETFs posted $12.55 million net inflow on Friday (the last trading day before the weekend report date), ending a six-day outflow streak but still down $902 million for the week. BlackRock's FBTC led with $29.73 million inflow, while Grayscale's BTCW saw $13.23 million outflow. Ethereum ETFs outperformed with $43 million net inflow, led by BlackRock's ETHA ($37.9M) and Grayscale's ETHE ($9.6M), lifting total Ethereum ETF AUM to $7.50 billion.",
+    "source": "Farside Investors, SoSoValue",
+    "url": "https://en.cryptonomist.ch/2026/12/19/us-crypto-etf-flows/"
+  },
+  "calendarNotes": [
+    {
+      "event": "US Core PCE Price Index m/m (Wed Dec 23, 13:30 UTC) — Forecast 0.2%, previous 0.3%",
+      "typicalReaction": "High-impact inflation data can shift market risk sentiment. Lower-than-expected inflation may ease Fed rate-cut fears."
+    },
+    {
+      "event": "US Final GDP q/q (Wed Dec 23, 13:30 UTC) — Forecast 4.3%, previous 4.3%",
+      "typicalReaction": "If growth surprises lower, may weaken dollar and reduce rate expectations; crypto often benefits from dovish shifts."
+    },
+    {
+      "event": "FOMC Minutes December 2026 (Wed Dec 30, 19:00 UTC)",
+      "typicalReaction": "Central bank guidance on 2027 rate outlook can drive broader market repricing, including crypto sentiment."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The time period used for calculating daily price change—either the UTC calendar day or a rolling 24-hour window."
+    },
+    {
+      "term": "Breadth",
+      "definition": "The percentage of all tradable contracts on an exchange that rose in price during the day. High breadth (many coins up) suggests broad market strength; low breadth (few coins up) suggests weakness."
+    },
+    {
+      "term": "Fear and Greed Index",
+      "definition": "A sentiment meter from 0–100 showing whether traders are extremely fearful (0–24), fearful (25–44), neutral (45–55), greedy (56–75), or extremely greedy (76–100). Extreme fear means most traders are very scared."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long (betting up) and short (betting down) positions on perpetual contracts. High positive funding means longs are paying shorts, suggesting over-leverage on the upside; high negative funding means shorts are paying longs."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The dollar value of long positions (bets that price will rise) divided by short positions (bets that price will fall). Above 1.0 means more traders are bullish; below 1.0 means more are bearish."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used by exchanges to calculate trader profit/loss on perpetual contracts, often a weighted average of spot and futures prices to prevent gaming."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total dollar value of all open long and short positions across all traders. Rising OI suggests new money entering; falling OI suggests positions being closed (often during liquidations)."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage rise or fall in total open interest over a time period. Falling OI during a price drop often signals forced liquidations and capitulation."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying vs. selling on an exchange. Above 1.0 means more traders are aggressively buying (taking sell orders); below 1.0 means more are aggressively selling (taking buy orders). Close to 1.0 indicates balanced sentiment."
+    },
+    {
+      "term": "Top-position ratio",
+      "definition": "The long/short ratio among the largest traders (whales) on an exchange. Can diverge significantly from the ratio of all traders and often leads retail sentiment changes."
+    },
+    {
+      "term": "Volume (USD)",
+      "definition": "The total dollar value of all trades executed during a time period. Higher volume suggests more activity and potentially higher price confidence."
+    }
+  ],
+  "_source": "cli"
+}

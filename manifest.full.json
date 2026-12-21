@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-20T00:07:00.494Z",
-  "count": 186,
+  "generatedAt": "2026-12-21T00:06:34.426Z",
+  "count": 187,
   "counts": {
-    "total": 186,
-    "market": 99,
+    "total": 187,
+    "market": 100,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-19",
+  "latest": "2026-12-20",
   "reports": [
+    {
+      "date": "2026-12-20",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -1.3558601636382956,
+        "ETH": -1.4123
+      },
+      "marketSummary": "Bitcoin and Ethereum fell 1.4% on December 20 amid extreme fear and weak breadth, as quantum security debates, regulatory confirmations, and exchange exploits highlighted rising market stress.",
+      "oneLine": "Bitcoin and Ethereum fell 1.4% on December 20 amid extreme fear and weak breadth, as quantum security debates, regulatory confirmations, and exchange exploits highlighted rising market stress.",
+      "newsCount": 11,
+      "topMover": {
+        "symbol": "SKYAIUSDT",
+        "chgPct": 51.104485702669756
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-20/summary_2026-12-20.html",
+        "pdf": "reports/2026-12-20/summary_2026-12-20.pdf",
+        "md": "reports/2026-12-20/summary_2026-12-20.md"
+      }
+    },
     {
       "date": "2026-12-19",
       "kind": "market",
