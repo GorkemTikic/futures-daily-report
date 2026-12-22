@@ -1,33 +1,215 @@
 {
-  "oneLine": "来自5个交易所的市场数据；本次运行未能生成新闻综合报告。",
-  "caveman": "",
-  "priceVolumeSummary": "请参见下方交易所表格。（本次运行未生成自动分析——数据直接显示。）",
-  "positioningSummary": "请参见下方头寸表格。",
-  "stocksSummary": "",
+  "oneLine": "比特币和以太坊周一跌幅3%，市场笼罩极度恐慌情绪，尽管资金费率温和为正且机构资金持续建仓，但70%的山寨币出现下跌。",
+  "caveman": "周一，比特币和以太坊都跌了大约3%。人们对加密货币非常害怕——尽管一家叫MicroStrategy的大公司在下跌期间买了6830万美元的比特币，来表明他们仍然相信比特币。政府通过了一项关于预测市场的新规则，香港要求加密交易所加强安全防护。那一天，每10种加密货币中只有3种上涨。尽管纽约的常规股市略有上升，但那天市场气氛很紧张。",
+  "priceVolumeSummary": "比特币和以太坊价格在五大交易所保持高度同步，分别在44,950美元和1,483美元附近窄幅震荡。币安的交易量最大，比特币成交量106亿美元，以太坊成交量71亿美元，其次是欧易。",
+  "positioningSummary": "比特币出现了矛盾信号：资金费率温和为正，年化1.34%，未平仓头寸增长1.71%，但交易者倾向于做空（Taker比率0.954意味着卖盘多于买盘）。在所有交易者中，多头头寸超过空头头寸2.3倍，在最大持仓者中为1.96倍。以太坊面临更大压力，未平仓头寸下跌5.63%，资金费率仅为0.71%年化；多空比为1.43倍，但Taker买盘略强（0.982），表明散户交易者抵抗了抛售。在币安所有永续合约中，70%的币种下跌，尽管传统股市表现积极，但这反映出市场悲观情绪浓厚。",
+  "stocksSummary": "亚洲股市表现出色，人工智能和汽车股涨幅领先，尽管加密货币普遍下跌：香港快手上涨10.6%，智谱AI上涨5.3%，小红书上涨8.2%，首尔现代汽车涨幅8.2%。这种强势与加密货币的抛售形成鲜明对比，表明投资者向传统股票和人工智能板块轮动。",
   "movers": [
     {
       "symbol": "HOMEUSDT",
-      "explanation": "本次运行无分析数据。",
+      "explanation": "HOME暴涨112.7%，成交量8.44亿美元——没有明确的公开原因解释这次飙升。",
       "hasCause": false
     },
     {
       "symbol": "SKYAIUSDT",
-      "explanation": "本次运行无分析数据。",
+      "explanation": "SKYAI从0.11美元暴跌至0.05美元，跌幅54.5%，成交量4.24亿美元——没有公开公告解释这次崩跌。",
       "hasCause": false
     },
     {
       "symbol": "INITUSDT",
-      "explanation": "本次运行无分析数据。",
+      "explanation": "INIT下跌42.2%，成交量4.87亿美元——新闻中没有记录明确的外部原因。",
       "hasCause": false
     }
   ],
   "news": {
-    "topThree": [],
-    "groups": {}
+    "topThree": [
+      {
+        "headline": "伊朗誓言打破美国海军封锁，比特币跌向45000美元",
+        "what": "伊朗与美国关系紧张升级推高油价，比特币随之下跌，市场参与者还消化了美国1月可能再次加息的预期。地缘政治风险和更紧的货币政策前景对风险资产造成了压力。",
+        "coins": "BTC",
+        "timeUTC": "05:36 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade"
+      },
+      {
+        "headline": "美国国会通过法案禁止战争和死亡相关的预测市场投注",
+        "what": "跨党派《死亡投注禁止法案》在众议院通过，提交特朗普总统办公桌，禁止对军事冲突和死亡事件的投注。游戏行业警告称这可能削弱州和部落对体育博彩监管的权力。",
+        "coins": "general",
+        "timeUTC": "10:20 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death"
+      },
+      {
+        "headline": "香港要求加密经纪商加强安全措施，否则暂停提现",
+        "what": "香港监管部门在多家加密交易所遭到黑客攻击后收紧了加密提现保障措施。经纪商面临加强安全协议的压力，否则可能面临提现限制。",
+        "coins": "general",
+        "timeUTC": "03:17 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国司法部查封48个涉嫌加密庞氏骗局的网站",
+          "what": "美国司法部的反诈中心特别工作组查封了48个涉嫌用于针对美国人进行加密货币诈骗的网站。这次行动针对运营冒充加密投资机会的投资骗局的运营者。",
+          "coins": "general",
+          "timeUTC": "10:33 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
+        },
+        {
+          "headline": "参议院连夜投票确认美证交会和美期交会专员",
+          "what": "参议院在连夜投票中确认了四名加密货币聚焦监管机构的新任专员：共和党的Steven Levine和Nathan Anonick，以及民主党的Kristin Johnson和Matthew Rowland。这些任命将为预测市场和数字资产监管制定议程。",
+          "coins": "general",
+          "timeUTC": "19:21 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "MicroStrategy(MSTR)购入1500个比特币，比特币金库持有量升至855,000枚",
+          "what": "MicroStrategy公司在市场下跌期间以平均45,533美元的价格购入了1500个比特币，耗资6830万美元，周度比特币购买量增加至三倍。该公司在年末假期交易期间继续其激进的比特币金库积累策略。",
+          "coins": "BTC",
+          "timeUTC": "02:17 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+        },
+        {
+          "headline": "BitMine经过76周连续购买后达成以太坊供应量5%的目标",
+          "what": "BitMine沉浸式科技公司达成了其既定的5%以太坊持仓目标，持有610万个ETH，经过17个月的持续积累后暂停了常规购买计划。该公司的质押业务现已占其以太坊持仓的大部分。",
+          "coins": "ETH",
+          "timeUTC": "21:47 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Arch网络以3500万美元收购加密量化交易公司Velox",
+          "what": "Arch网络宣布收购加密货币量化交易公司Velox，该交易估值Arch为2亿美元。Arch计划推出代币并扩展至期权和外汇交易。",
+          "coins": "general",
+          "timeUTC": "03:38 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339"
+        },
+        {
+          "headline": "韩国Kakao Pay与Coinbase合作推进韩元稳定币计划",
+          "what": "Kakao Pay和Coinbase宣布合作，共同探索战略举措并研究扩大韩元计价稳定币全球市场接入的方式。这一举措扩大了亚洲第二大经济体的区块链支付接入范围。",
+          "coins": "general",
+          "timeUTC": "18:53 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
+        },
+        {
+          "headline": "MoonPay将在1月推出稳定币关联Visa借记卡",
+          "what": "MoonPay宣布计划从1月开始推出与稳定币关联的Visa借记卡，针对企业及其客户。公司还从支付公司Kulipa聘请了前管理层。",
+          "coins": "general",
+          "timeUTC": "20:40 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "以太坊早期账户持有者在6年沉寂后转移1.52亿美元的ETH",
+          "what": "一名以太坊原始投资者从2020年以来一直处于沉寂状态的钱包转移了100,000个ETH（价值约1.52亿美元），分散至20个新地址。这笔转移引发了关于投资者在6年后转移历史持仓动机的猜测。",
+          "coins": "ETH",
+          "timeUTC": "20:39 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
+        },
+        {
+          "headline": "Zilliqa区块链被冻结；以太坊提取预期在1月4日前后",
+          "what": "Zilliqa宣布其区块链已被冻结，预计将在1月4日前后开放一比一的以太坊提取机制。被困在智能合约中的代币持有者需要经历手动审查流程。",
+          "coins": "ZIL",
+          "timeUTC": "21:47 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Solana验证者需要108,000个SOL来抵消投票费用",
+          "what": "12月网络数据显示，Solana验证者面临年化费用接近271个SOL，以5%收益率计，单靠手续费收入的平衡点约需108,000个SOL的质押。这一分析突出了维护网络不断上升的运营成本。",
+          "coins": "SOL",
+          "timeUTC": "06:47 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/"
+        },
+        {
+          "headline": "MicroStrategy主席Michael Saylor称破解比特币密钥需要4000万亿年，反对强制性后量子升级",
+          "what": "MicroStrategy董事长Michael Saylor主张破解比特币密码学需要4000万亿年，并表示比特币可以为未来的量子威胁做好准备，无须强制持币人转移代币。他反对对网络进行强制性后量子签名升级。",
+          "coins": "BTC",
+          "timeUTC": "23:47 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273"
+        }
+      ]
+    }
   },
   "etfFlows": null,
-  "calendarNotes": [],
-  "glossary": [],
+  "calendarNotes": [
+    {
+      "event": "Core PCE Price Index m/m and Final GDP q/q on Wednesday 23 Dec at 13:30 UTC",
+      "typicalReaction": "通胀和增长数据若改变美联储利率预期，可能影响加密货币价格。若通胀高于预期（预测0.2% vs 前值0.3%），市场可能定价更高的利率，这通常对包括加密货币在内的风险资产形成压力。"
+    },
+    {
+      "event": "FOMC Minutes release on Wednesday 30 Dec at 19:00 UTC",
+      "typicalReaction": "美联储政策委员会纪要常会澄清央行对利率和经济状况的看法。鸽派信号（暗示降息）倾向于支持加密货币，而鹰派信号（暗示加息）通常对价格形成压力。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化",
+      "definition": "指将在较短期间内测得的利率按照一年周期折算出的利率。例如，周度资金费率年化后告诉你按这个费率一年的成本是多少。"
+    },
+    {
+      "term": "恐惧与贪婪指数",
+      "definition": "衡量市场情绪的指标，范围从0（极度恐惧）到100（极度贪婪），基于价格波动性、市场动力和交易者行为。极度恐惧意味着人们非常害怕亏钱。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "在永续期货中，做多者和做空者之间的周期性费用。正资金费率意味着多头支付空头，表示看涨交易者更多；负资金费率意味着空头支付多头，表示看跌交易者更多。"
+    },
+    {
+      "term": "多空比",
+      "definition": "看涨交易者（多头）与看跌交易者（空头）的比较。2.3比1的比率意味着每1个空头交易者对应2.3个多头交易者；比率越高越有利于看涨方。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "永续期货交易中使用的参考价格，介于最后成交价和指数价格之间，用于计算盈亏和清算。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "当日上涨币种与下跌币种的百分比。30%上涨、70%下跌意味着只有3成币种走高，表明存在广泛的抛售压力。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "所有交易者在永续期货中尚未平仓的合约总数。未平仓头寸增加表示更多交易者建仓；未平仓头寸减少表示交易者平仓。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "当日未平仓合约总数的百分比增减。在下跌行情中未平仓头寸增加可能表示交易者急于做空来对冲进一步下跌；未平仓头寸减少可能表示被强制平仓。"
+    },
+    {
+      "term": "永续合约",
+      "definition": "永不到期的期货合约衍生品，允许交易者通过杠杆对价格波动进行投机。与普通期货不同，永续合约无到期日期，交易者可以持续持仓至主动平仓。"
+    },
+    {
+      "term": "Taker买卖比",
+      "definition": "积极的市场买单与积极的卖单数量的比较。高于1.0表示积极买盘更多；低于1.0表示积极卖盘更多。显示市场攻击性是否有利于看涨或看跌方。"
+    },
+    {
+      "term": "头部持仓比",
+      "definition": "仅在最大交易者之间的多空比（非所有交易者）。显示大资金在做什么；1.96比1的比率意味着最大交易者倾向于多头持仓比例近2比1。"
+    },
+    {
+      "term": "交易量",
+      "definition": "当日执行的所有交易的总美元价值。交易量越高表示活动越频繁，通常意味着价格走势更为可靠。"
+    }
+  ],
   "_source": "cli-zh",
-  "_from": "7a8841b6fd6eebc6"
+  "_from": "3b858d6a6be9e9ad"
 }

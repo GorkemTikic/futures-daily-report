@@ -3,11 +3,11 @@
   "kind": "market",
   "dateLong": "Monday, 21 December 2026",
   "coversUTC": "2026-12-21 00:00–23:59 UTC",
-  "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-  "newsCount": 0,
+  "oneLine": "Bitcoin and Ethereum fell 3% Monday as extreme fear sentiment took hold, with 70% of altcoins declining despite modestly positive funding rates and institutional buyers stepping in.",
+  "newsCount": 14,
   "macro": {
-    "BTC": -2.992222677036434,
-    "ETH": -3.5143624823146027
+    "BTC": -3.0005816333125126,
+    "ETH": -2.742
   },
   "topMover": {
     "symbol": "HOMEUSDT",
@@ -20,14 +20,12 @@
     "Bitget",
     "Gate"
   ],
-  "generatedAtUTC": "22 Dec 00:00 UTC",
+  "generatedAtUTC": "22 Dec 01:00 UTC",
   "languages": [
     "en",
     "tr",
     "zh"
   ],
-  "status": "degraded",
-  "degradedReasons": [
-    "narrative fell back to data-only (CLI-only backend)"
-  ]
+  "status": "ok",
+  "degradedReasons": []
 }

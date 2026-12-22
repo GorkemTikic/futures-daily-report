@@ -1,12 +1,12 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-22T00:08:56.055Z",
+  "generatedAt": "2026-12-22T01:11:57.171Z",
   "count": 188,
   "counts": {
     "total": 188,
     "market": 101,
     "divergence": 87,
-    "degraded": 1
+    "degraded": 0
   },
   "latest": "2026-12-21",
   "reports": [
@@ -18,12 +18,12 @@
       "dangerCount": null,
       "widest": null,
       "macro": {
-        "BTC": -2.992222677036434,
-        "ETH": -3.5143624823146027
+        "BTC": -3.0005816333125126,
+        "ETH": -2.742
       },
-      "marketSummary": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "newsCount": 0,
+      "marketSummary": "Bitcoin and Ethereum fell 3% Monday as extreme fear sentiment took hold, with 70% of altcoins declining despite modestly positive funding rates and institutional buyers stepping in.",
+      "oneLine": "Bitcoin and Ethereum fell 3% Monday as extreme fear sentiment took hold, with 70% of altcoins declining despite modestly positive funding rates and institutional buyers stepping in.",
+      "newsCount": 14,
       "topMover": {
         "symbol": "HOMEUSDT",
         "chgPct": 112.72845953002613
@@ -40,10 +40,8 @@
         "tr",
         "zh"
       ],
-      "status": "degraded",
-      "degradedReasons": [
-        "narrative fell back to data-only (CLI-only backend)"
-      ],
+      "status": "ok",
+      "degradedReasons": [],
       "flagged": [],
       "files": {
         "html": "reports/2026-12-21/summary_2026-12-21.html",
