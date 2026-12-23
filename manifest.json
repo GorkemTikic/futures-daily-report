@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-22T01:11:57.171Z",
-  "count": 188,
+  "generatedAt": "2026-12-23T00:09:01.757Z",
+  "count": 189,
   "counts": {
-    "total": 188,
-    "market": 101,
+    "total": 189,
+    "market": 102,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-21",
+  "latest": "2026-12-22",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-22",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 6.643407116889234,
+        "ETH": 3.996852024995449
+      },
+      "marketSummary": "Bitcoin rose 6.6% and Ethereum 4% on Tuesday, 22 December, with 68% of Binance perpetuals up; a court ruling against Galaxy Digital, regulatory pressure on prediction markets, and Circle's $300M derivatives investment mixed bullish momentum with institutional uncertainty.",
+      "oneLine": "Bitcoin rose 6.6% and Ethereum 4% on Tuesday, 22 December, with 68% of Binance perpetuals up; a court ruling against Galaxy Digital, regulatory pressure on prediction markets, and Circle's $300M derivatives investment mixed bullish momentum with institutional uncertainty.",
+      "newsCount": 14,
+      "topMover": {
+        "symbol": "SKYAIUSDT",
+        "chgPct": 148.61028976936728
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-22/summary_2026-12-22.html",
+        "pdf": "reports/2026-12-22/summary_2026-12-22.pdf",
+        "md": "reports/2026-12-22/summary_2026-12-22.md"
+      }
+    },
     {
       "date": "2026-12-21",
       "kind": "market",

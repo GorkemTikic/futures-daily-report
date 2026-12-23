@@ -1,0 +1,277 @@
+{
+  "oneLine": "12月22日周二，比特币上涨6.6%，以太坊上涨4%，币安永续合约中68%合约上涨；但法院判罚Galaxy Digital、监管机构施压预测市场，以及Circle投资3亿美元涉足衍生品交易，使涨势中混入了机构层面的不确定性。",
+  "caveman": "比特币涨了约6.6%，以太坊涨了4%，这对买的人来说不错。币安上大多数其他币也都涨了——差不多三分之二。但这天既有好消息又有坏消息：法院判Galaxy Digital赔1亿美元，因为他们毁约了；政府在起诉加州关于预测市场的事；还有一家大公司Circle投了3亿美元进一个新的交易平台。同时，亚洲的科技股和芯片股全跌了。虽然币价涨了，但大家都有点害怕。这一天涨中有忧，不安定，但也没那么吓人。",
+  "priceVolumeSummary": "五大交易所——币安、OKX、Bybit、Bitget 和 Gate.io ——对价格走势一致。比特币接近48000美元（从开盘45028美元上涨6.6%），以太坊接近1547美元（从开盘1487美元上涨4.0%）。币安交易量领先，比特币和以太坊的美元交易对累计成交额分别达155亿美元和92亿美元。",
+  "positioningSummary": "资金费率维持正值，比特币年化费率10.95%，各交易所水平相似，表明交易者看好后市。Bybit未平仓头寸有所下降（比特币-10.5%、以太坊-1.4%），说明尽管价格上涨，部分杠杆仍被平仓。币安上，多头大幅超过空头：比特币多空比3.08比1，以太坊1.99比1——都显示看涨倾向。大户交易者的看多度更高（顶级交易员比率分别为比特币2.07、以太坊2.10）。Taker买卖比都是0.96，表明尽管价格上升，激进卖方略占上风。市场涨跌面很宽：币安永续合约中68%合约以上涨收盘。",
+  "stocksSummary": "亚洲股市大幅下跌：SK海力士下跌4.1%，三星下跌2.3%，科斯达克200指数下跌2.8%。香港芯片和AI个股跌幅更陡——智谱AI下跌14.5%，兆易创新下跌9.4%，中际芯光下跌11.3%，MiniMax下跌8.7%。中国宇树科技下跌2.5%，中芯国际下跌6.3%。美股同样走低：标普500下跌0.38%，纳斯达克下跌1.06%。油价（布伦特油和WTI原油）上涨约3%，现货黄金涨0.3%。技术类股票大幅下跌，尤其是半导体领域，反映出机构对芯片行业在竞争激烈和经济压力下的盈利能力感到担忧。",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "上涨148.6%，交易量5.91亿美元；无明显公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "龙虾USDT",
+      "explanation": "上涨59.4%，交易量9970万美元；无明显公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "OUSDT",
+      "explanation": "下跌34.9%，交易量1.178亿美元；无明显公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "特拉华州法院判命Galaxy Digital赔BitGo 1亿美元，因失败的并购",
+        "what": "特拉华州衡平法院裁定Galaxy Digital \"不当毁约\"，该公司2021年5月宣布的12亿美元并购协议于2022年8月终止。Galaxy需支付1亿美元（合同约定的终止费）加利息；Galaxy表示将上诉。",
+        "coins": "BitGo（机构资产托管）",
+        "timeUTC": "03:03 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+      },
+      {
+        "headline": "美国CFTC起诉加州，阻止禁止Kalshi预测市场",
+        "what": "美国商品期货交易委员会（CFTC）对加州及州检察长Rob Bonta提起诉讼，原因是加州试图禁止加密交易所Kalshi的体育事件合约。CFTC主张事件合约属于联邦衍生品，需CFTC监管；加州指控Kalshi从事无牌赌博。这是CFTC第13起针对某州司法权的诉讼。",
+        "coins": "预测市场（Kalshi）",
+        "timeUTC": "12:36 UTC",
+        "source": "CFTC",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+      },
+      {
+        "headline": "Circle投入3亿美元至Variational衍生品平台",
+        "what": "USDC发行方Circle宣布与衍生品平台Variational建立战略合作：Series B融资中投资1亿美元现金，加上2亿美元合资企业承诺，共同为Circle的Arc区块链带来零售和机构衍生品业务。Variational的Omni平台自2025年初以来已处理超过5500亿美元的名义交易。",
+        "coins": "USDC、Arc区块链、衍生品",
+        "timeUTC": "11:14 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "美国CFTC起诉加州，阻止禁止Kalshi预测市场",
+          "what": "美国商品期货交易委员会（CFTC）对加州及州检察长Rob Bonta提起诉讼，原因是加州试图禁止加密交易所Kalshi的体育事件合约。CFTC主张事件合约属于联邦衍生品，需CFTC监管；加州指控Kalshi从事无牌赌博。这是CFTC第13起针对某州司法权的诉讼。",
+          "coins": "Kalshi、预测市场",
+          "timeUTC": "12:36 UTC",
+          "source": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Circle投入3亿美元至Variational衍生品平台",
+          "what": "USDC发行方Circle宣布与衍生品平台Variational建立战略合作：Series B融资中投资1亿美元现金，加上2亿美元合资企业承诺。Variational的Omni平台自2025年初以来已处理超过5500亿美元的名义交易，整合了现货和衍生品交易，涉及股票、石油和其他资产。",
+          "coins": "USDC、衍生品",
+          "timeUTC": "11:14 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+        },
+        {
+          "headline": "Stacks推进抗量子安全升级至2027年第一季度主网",
+          "what": "Stacks Labs宣布了2月份的主网目标，该功能要求进行第二次抗量子签名才能从比特币提现——相比早前的计划有所加快。这是整个加密货币行业保护自身免受未来量子计算威胁的广泛举措的一部分。",
+          "coins": "Stacks（STX）、比特币安全",
+          "timeUTC": "09:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027"
+        },
+        {
+          "headline": "Gemini扩展预测市场清算所服务至外部交易所",
+          "what": "Gemini的衍生品清算所将在2027年1月为首个外部交易所客户提供服务，取代之前由Polymarket拥有的清算提供商。这一举措扩展了Gemini在面对机构投资者对预测市场基础设施日益增长的兴趣时的基础设施提供能力。",
+          "coins": "预测市场、Gemini",
+          "timeUTC": "15:36 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Bybit在欧盟以外也限制KuCoin转账",
+          "what": "Bybit在其全球平台上限制了与KuCoin之间的转账（不仅是欧盟监管账户），将欧盟制裁的影响扩展到了该集团以外的客户。币安、OKX、Hyperliquid 和 SwissBorg 等其他交易所也实施了类似的限制。",
+          "coins": "KuCoin、Bybit",
+          "timeUTC": "14:20 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/"
+        },
+        {
+          "headline": "Stripe将稳定币业务转入受监管银行（Bridge）",
+          "what": "美国货币监理局（OCC）批准Bridge接收Stripe的稳定币准备金和债务，纳入正式的银行结构。对美元赎回的获取权将取决于发行人条款和提现服务，使准备金托管集中在银行规则下。",
+          "coins": "稳定币、Stripe",
+          "timeUTC": "20:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Eclipse区块链宣布关闭；用户需在2月15日前开始提现ETH",
+          "what": "Eclipse Labs（一条以太坊第二层区块链）宣布将关闭该区块链。用户必须在2027年2月15日前通过官方桥接启动以太坊提现，这是以太坊第二层解决方案持续整合的一部分。",
+          "coins": "以太坊、第二层",
+          "timeUTC": "15:35 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+        },
+        {
+          "headline": "Metis以太坊桥恢复运营；发现1.2025万代币资金缺口",
+          "what": "Metis表示其以太坊桥在中断后已恢复在线运营。该网络发现了1.2025万代币的资金缺口（假设Andromeda侧链的全额赎回），包括三个未支付索赔，其代币已被销毁。",
+          "coins": "Metis（METIS）、以太坊",
+          "timeUTC": "11:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/"
+        }
+      ],
+      "Science and research": [
+        {
+          "headline": "Zcash在Anthropic发布抗量子密码学研究后上涨25%",
+          "what": "在AI研究公司Anthropic发表密码学研究后，Zcash从约600美元跳至约750美元。该研究考察了Zcash如何保护自身免受量子攻击的方式。Anthropic测试了12个使用不同抗量子密码学技术的实验性Zcash账本版本，称Zcash为\"迄今为止部署的最复杂的密码学\"。",
+          "coins": "Zcash（ZEC）",
+          "timeUTC": "17:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Paribu因热钱包事件暂停提现",
+          "what": "土耳其交易所Paribu在发生热钱包事件后暂停了提现。创始人Yasin Oral表示客户资金是安全的，大部分资产储存在冷钱包（离线安全存储）中。",
+          "coins": "Paribu",
+          "timeUTC": "19:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+        },
+        {
+          "headline": "[背景，12月21日] 美国司法部查封\"PO财富分享\"加密庞氏骗局背后的48个域名",
+          "what": "美国司法部的诈骗中心特别工作组关闭了48个网站，这些网站据称被用来针对美国人进行加密庞氏骗局（PO财富分享和Vantapeak）。该骗局收取20%的提现费用，用新投资者的存款向早期投资者支付。",
+          "coins": "诈骗（非合法项目）",
+          "timeUTC": "12月21日 14:33 UTC",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Core PCE Price Index m/m (US inflation measure, forecast 0.2%, previous 0.3%) — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "美国高影响力经济数据发布；预期传统股票和债券市场波动较大，这些波动经常波及加密市场。"
+    },
+    {
+      "event": "Final GDP q/q (US economic growth, forecast 4.3%, previous 4.3%) — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "美国高影响力经济数据发布；若预期被修正，可能推动风险偏好和商品价格变动。"
+    },
+    {
+      "event": "US Personal Income and Outlays & Initial Jobless Claims — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "美国劳动力市场健康度的高影响力数据发布；关注股市和风险偏好的波动。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化",
+      "definition": "把短期收益率换算成一年的收益率来看，让人好理解一年能赚多少。比如一周赚1%，年化就大约是52%——这是推测，不是保证。"
+    },
+    {
+      "term": "看空",
+      "definition": "预期价格会下跌；悲观的市场前景。"
+    },
+    {
+      "term": "涨跌面（市场涨跌面）",
+      "definition": "市场中上涨的币/资产与下跌的币/资产的比例。高涨跌面（比如70%上涨）表示大多数东西都涨了；低涨跌面表示跌幅集中在少数资产。"
+    },
+    {
+      "term": "看多",
+      "definition": "预期价格会上升；乐观的市场前景。"
+    },
+    {
+      "term": "冷钱包",
+      "definition": "离线保存加密货币的钱包（不连接互联网），非常难被黑客入侵。用来储存大额资金。"
+    },
+    {
+      "term": "衍生品",
+      "definition": "金融合约，其价值以另一样东西为基础——比如比特币期货合约（赌比特币未来的价格，不是买卖真正的比特币）。"
+    },
+    {
+      "term": "事件合约",
+      "definition": "赌一个真实世界的事件是否会发生的合约或衍生品（比如\"某候选人会赢得选举吗？\"）。在美国监管机构之间有法律争议。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续合约（永不过期的加密期货）中交易者之间定期支付的费用。正费率表示多头（看多者）向空头（看空者）支付，起到平衡的作用；负费率则相反。"
+    },
+    {
+      "term": "热钱包",
+      "definition": "在线且连接到互联网的加密货币钱包，交易速度快但容易被黑客入侵。用于小额资金或活跃交易。"
+    },
+    {
+      "term": "杠杆",
+      "definition": "借钱来扩大头寸的规模，同时放大利润和亏损。10倍杠杆意味着你用10倍于自己的钱来下注，所以如果价格反向波动10%，你可能全部亏损。"
+    },
+    {
+      "term": "强制平仓/爆仓",
+      "definition": "当杠杆头寸因亏损超过交易者的保证金而被强制平仓时。头寸被卖出以收回借款，通常对交易者来说是亏损的。"
+    },
+    {
+      "term": "多头/多头头寸",
+      "definition": "赌价格会上升的行为；持有资产希望它升值。与空头相反。"
+    },
+    {
+      "term": "多空比",
+      "definition": "预期价格上升的交易者数量（多头）除以预期价格下降的交易者数量（空头）。比率2.0表示多头是空头的两倍——看多的倾向明显。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "永续合约的参考价格，用来计算利润/亏损并判断是否爆仓。它与最后成交价略有不同，以防止价格操纵。"
+    },
+    {
+      "term": "并购协议",
+      "definition": "两家公司合并的具有约束力的合同；破坏协议通常需要支付终止费。"
+    },
+    {
+      "term": "未平仓头寸量/未平仓合约",
+      "definition": "市场中未结算的总头寸价值或数量。高未平仓头寸意味着大额交易在进行中；上升的未平仓头寸通常表示新资金进入；下降的未平仓头寸表示头寸正被平仓。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "某个时期内（通常是一天）未平仓头寸的百分比或美元增减。可以反映交易者是否变得更加看多或看空。"
+    },
+    {
+      "term": "永续/永续合约",
+      "definition": "没有到期日期的加密期货合约；交易价格接近现货价格（当前市场价格），并支付资金费率以保持价格对齐。交易者用它来赌价格涨跌。"
+    },
+    {
+      "term": "抗量子密码学",
+      "definition": "为抵抗未来量子计算机攻击而设计的数学技术，因为现在的加密可能被量子计算机破解。比特币等加密货币正在探索抗量子升级。"
+    },
+    {
+      "term": "空头/空头头寸",
+      "definition": "赌价格会下跌的行为；卖出你没有的资产（先借来），希望之后能便宜买回。与多头相反。"
+    },
+    {
+      "term": "现货ETF",
+      "definition": "持有真实比特币或以太坊（不是期货）的交易所交易基金，所以价格跟踪真实资产。面向零售投资者提供；通常被用作衡量机构和散户采用度的指标。"
+    },
+    {
+      "term": "稳定币",
+      "definition": "设计来保持价值稳定的加密货币，通常与美元挂钩（1个稳定币 = 1美元）。用来存储价值而不用担心大幅波动。"
+    },
+    {
+      "term": "Taker买卖比",
+      "definition": "市场买单（激进买入）与卖单（激进卖出）的比例。高于1.0表示激进买方更多；低于1.0表示激进卖方更多。显示激进交易者在推动哪个方向。"
+    },
+    {
+      "term": "终止费",
+      "definition": "一方破坏合约时应支付的罚款（比如并购协议）。提前约定，通常用来弥补另一方的损失和错失的机会。"
+    },
+    {
+      "term": "大户比率/顶级交易员比率",
+      "definition": "交易所中最大、最资深的交易员的多空比。通常比普通交易员的情绪指标更有预测性，因为大资金通常更了解市场。"
+    },
+    {
+      "term": "交易所/平台",
+      "definition": "交易所或交易平台（比如币安、OKX、Bybit、Bitget、Gate.io）。不同交易所的价格和交易量经常略有不同。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "128c6666aae539f8"
+}

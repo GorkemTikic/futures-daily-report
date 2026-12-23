@@ -1,0 +1,276 @@
+{
+  "oneLine": "Bitcoin rose 6.6% and Ethereum 4% on Tuesday, 22 December, with 68% of Binance perpetuals up; a court ruling against Galaxy Digital, regulatory pressure on prediction markets, and Circle's $300M derivatives investment mixed bullish momentum with institutional uncertainty.",
+  "caveman": "Bitcoin rose about 6.6% and Ethereum rose 4%, which was good for people holding them. Most other cryptocurrencies were up too—about two out of three coins on Binance. But the day mixed good with worry: a court ordered Galaxy Digital to pay $100 million because they broke a deal with another company, the government sued California over prediction market rules, and a big company (Circle) invested $300 million in a new trading platform. Asian tech stocks and chip makers fell at the same time. Even though prices rose, most people felt afraid about the future. It was a day with gains but uncertainty—not calm, but not deeply worrying either.",
+  "priceVolumeSummary": "All five major venues (Binance, OKX, Bybit, Bitget, Gate) agreed on Bitcoin's price near $48,000 (up 6.6% from $45,028 open) and Ethereum near $1,547 (up 4.0% from $1,487 open). Binance led absolute volume with $15.5B in Bitcoin and $9.2B in Ethereum trading across all USD pairs.",
+  "positioningSummary": "Funding rates stayed positive at 10.95% annualized for Bitcoin and similar across exchanges, suggesting traders expected prices to rise. Open interest fell on Bybit (Bitcoin -10.5%, Ethereum -1.4%), signaling some leverage was unwound despite price gains. On Binance, long positions heavily outnumbered shorts: Bitcoin at 3.08 to 1, Ethereum at 1.99 to 1—both bullish-leaning. The largest traders were even more heavily long (Bitcoin 2.07, Ethereum 2.10 ratios among top traders). Taker buy/sell ratios of 0.96 on both showed slightly more aggressive selling than buying, despite prices rising. Market breadth was broad: 68% of Binance perpetual contracts closed higher on the day.",
+  "stocksSummary": "Asian stock markets declined sharply: South Korea's SK Hynix fell 4.1%, Samsung dropped 2.3%, and the KOSPI index (KODEX 200) fell 2.8%. Hong Kong saw steeper losses in chip and AI names—Zhipu AI fell 14.5%, GigaDevice 9.4%, Zhongji Innolight 11.3%, and MiniMax 8.7%. China's Unitree Robotics fell 2.5% and CXMT 6.3%. US markets also declined: S&P 500 -0.38%, Nasdaq -1.06%. Oil (Brent and WTI crude) rose about 3%, while spot gold gained 0.3%. The broad tech selloff, especially in semiconductors, suggests institutional concerns about chip sector profitability amid competitive and economic pressures.",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "Jumped 148.6% with $591M volume; no clear public cause identified.",
+      "hasCause": false
+    },
+    {
+      "symbol": "龙虾USDT",
+      "explanation": "Rose 59.4% with $99.7M volume; no clear public cause identified.",
+      "hasCause": false
+    },
+    {
+      "symbol": "OUSDT",
+      "explanation": "Fell 34.9% with $117.8M volume; no clear public cause identified.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Delaware court orders Galaxy Digital to pay BitGo $100 million for failed merger",
+        "what": "Delaware Court of Chancery ruled Galaxy Digital \"wrongfully repudiated\" its $1.2B merger agreement announced in May 2021 and terminated in August 2022. Galaxy must pay $100M (the contractual termination fee) plus interest; Galaxy said it would appeal.",
+        "coins": "BitGo (institutional custody)",
+        "timeUTC": "03:03 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+      },
+      {
+        "headline": "CFTC sues California to block prediction market ban on Kalshi",
+        "what": "CFTC filed suit against California and AG Rob Bonta after California sought to ban sports event contracts by crypto exchange Kalshi. CFTC argues event contracts are federal derivatives requiring CFTC oversight; California alleges Kalshi operates as unlicensed gambling. This is the CFTC's 13th state lawsuit on jurisdiction.",
+        "coins": "Prediction markets (Kalshi)",
+        "timeUTC": "12:36 UTC",
+        "source": "CFTC",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+      },
+      {
+        "headline": "Circle commits $300 million to Variational derivatives platform",
+        "what": "USDC issuer Circle announced a strategic partnership with derivatives platform Variational: $100M cash investment in Series B, plus $200M joint venture commitment to bring retail and institutional derivatives to Circle's Arc blockchain. Variational's Omni platform processed over $550B in notional trades since early 2025.",
+        "coins": "USDC, Arc blockchain, derivatives",
+        "timeUTC": "11:14 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC sues California to block prediction market ban on Kalshi",
+          "what": "CFTC filed suit against California and AG Rob Bonta after California sought to ban sports event contracts by crypto exchange Kalshi. CFTC argues event contracts are federal derivatives requiring CFTC oversight; California alleges Kalshi operates as unlicensed gambling. This is the CFTC's 13th state lawsuit on jurisdiction.",
+          "coins": "Kalshi, prediction markets",
+          "timeUTC": "12:36 UTC",
+          "source": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Circle commits $300 million to Variational derivatives platform",
+          "what": "USDC issuer Circle announced a strategic partnership with derivatives platform Variational: $100M cash investment in Series B, plus $200M joint venture. Variational's Omni platform processed over $550B in notional trades since early 2025, integrating spot and derivatives across stocks, oil, and other assets.",
+          "coins": "USDC, derivatives",
+          "timeUTC": "11:14 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+        },
+        {
+          "headline": "Stacks advances post-quantum security upgrade to Q1 2027 mainnet",
+          "what": "Stacks Labs announced a February mainnet target for a vault feature that requires a second, quantum-resistant signature for Bitcoin withdrawals—moving up from earlier timelines. This is part of the broader cryptocurrency industry push to protect against future quantum computing threats.",
+          "coins": "Stacks (STX), Bitcoin security",
+          "timeUTC": "09:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027"
+        },
+        {
+          "headline": "Gemini expands prediction market clearinghouse to external exchanges",
+          "what": "Gemini's derivatives clearinghouse will serve its first external exchange client in January 2027, replacing a Polymarket-owned clearing provider. The move expands Gemini's infrastructure offering beyond its own platform amid growing institutional interest in prediction market infrastructure.",
+          "coins": "Prediction markets, Gemini",
+          "timeUTC": "15:36 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Bybit extends KuCoin transfer restrictions beyond the EU",
+          "what": "Bybit restricted transfers to and from KuCoin on its global platform (not just EU-regulated accounts), extending the impact of European Union sanctions to customers outside the bloc. Other exchanges including Binance, OKX, Hyperliquid, and SwissBorg have implemented similar restrictions.",
+          "coins": "KuCoin, Bybit",
+          "timeUTC": "14:20 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/"
+        },
+        {
+          "headline": "Stripe moves stablecoin business into regulated bank (Bridge)",
+          "what": "The Office of the Comptroller of the Currency (OCC) approved Bridge to move Stripe's stablecoin reserves and liabilities into a formal banking structure. Access to dollar redemptions will depend on issuer terms and withdrawal services, centralizing reserve custody under banking rules.",
+          "coins": "Stablecoins, Stripe",
+          "timeUTC": "20:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Eclipse blockchain announces shutdown; users must start ETH withdrawals by February 15",
+          "what": "Eclipse Labs (an Ethereum Layer 2 blockchain) announced the blockchain will shut down. Users must initiate Ethereum withdrawals through the official bridge by 15 February 2027, part of an ongoing consolidation of Ethereum Layer 2 solutions.",
+          "coins": "Ethereum, Layer 2",
+          "timeUTC": "15:35 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+        },
+        {
+          "headline": "Metis Ethereum bridge restored; 12,025-token funding gap identified",
+          "what": "Metis said its Ethereum bridge returned online after a halt. The network identified a 12,025-token funding gap (assuming full redemption on Andromeda sidechain), including three unpaid claims whose tokens have been burned.",
+          "coins": "Metis (METIS), Ethereum",
+          "timeUTC": "11:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/"
+        }
+      ],
+      "Science and research": [
+        {
+          "headline": "Zcash surges 25% after Anthropic publishes post-quantum cryptography research",
+          "what": "Zcash jumped from ~$600 to ~$750 after AI research firm Anthropic published cryptography research examining how Zcash could protect itself against quantum attacks. Anthropic tested 12 experimental Zcash ledger versions using different post-quantum cryptographic techniques, calling Zcash 'perhaps the most sophisticated cryptography ever deployed.'",
+          "coins": "Zcash (ZEC)",
+          "timeUTC": "17:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Paribu halts withdrawals after hot wallet incident",
+          "what": "Turkish exchange Paribu halted withdrawals following a hot wallet incident. Founder Yasin Oral said customer funds are safe and the majority of assets are stored in cold wallets (offline secure storage).",
+          "coins": "Paribu",
+          "timeUTC": "19:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+        },
+        {
+          "headline": "[CONTEXT, Dec 21] DOJ seizes 48 domains behind 'PO Wealth Sharing' crypto Ponzi scheme",
+          "what": "The U.S. Department of Justice's Scam Center Strike Force shut down 48 websites allegedly used to target Americans with a crypto Ponzi-style scheme (PO Wealth Sharing and Vantapeak). The scheme charged 20% withdrawal fees and paid early investors with deposits from newer recruits.",
+          "coins": "Scams (not a legitimate project)",
+          "timeUTC": "14:33 UTC, Dec 21",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Core PCE Price Index m/m (US inflation measure, forecast 0.2%, previous 0.3%) — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "High-impact US economic release; expect volatility in both traditional stock and bond markets, which often spill into crypto."
+    },
+    {
+      "event": "Final GDP q/q (US economic growth, forecast 4.3%, previous 4.3%) — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "High-impact US economic release; could move risk appetite and commodity prices if forecast is revised."
+    },
+    {
+      "event": "US Personal Income and Outlays & Initial Jobless Claims — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "High-impact releases on US labor market health; watch for volatility in equities and risk appetite."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized",
+      "definition": "A short-term rate scaled up to show what a full year would look like. If you earn 1% in one week, annualized would show roughly 52% for a year—it's a projection, not a promise."
+    },
+    {
+      "term": "Bearish",
+      "definition": "Expecting prices to fall; pessimistic outlook."
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of coins or assets in a market that went up vs. down on the day. High breadth (say, 70% up) means most things rose; low breadth means declines were concentrated in a few assets."
+    },
+    {
+      "term": "Bullish",
+      "definition": "Expecting prices to rise; optimistic outlook."
+    },
+    {
+      "term": "Cold wallet",
+      "definition": "Cryptocurrency storage that is offline (not connected to the internet), making it very hard to hack. Used for large amounts."
+    },
+    {
+      "term": "Derivatives",
+      "definition": "Financial contracts whose value is based on something else—like a Bitcoin futures contract (a bet on Bitcoin's future price, not actual Bitcoin)."
+    },
+    {
+      "term": "Event contract",
+      "definition": "A bet or derivative on whether a real-world event will happen (e.g., 'Will candidate X win the election?'). Legally disputed between US regulators."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders in perpetual contracts (crypto futures that never expire). Positive funding means long (bullish) traders pay shorts (bearish traders), encouraging balance; negative funding is the reverse."
+    },
+    {
+      "term": "Hot wallet",
+      "definition": "Cryptocurrency storage that is online and connected to the internet, making it faster to trade but easier to hack. Used for smaller amounts or active trading."
+    },
+    {
+      "term": "Leverage",
+      "definition": "Borrowing money to increase the size of a position, multiplying both gains and losses. 10x leverage means you're betting with 10 times your own money, so you can lose everything if the price moves 10% against you."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "When a leveraged position is forcibly closed because losses exceeded the trader's deposit. The position is sold to recover the borrowed funds, often at a loss to the trader."
+    },
+    {
+      "term": "Long / Long position",
+      "definition": "A bet that price will rise; owning an asset hoping it goes up. Opposite of short."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The number of traders betting on price rises (long) divided by those betting on price falls (short). A ratio of 2.0 means twice as many longs as shorts—bullish bias."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price for a perpetual (futures) contract, used to calculate profits/losses and determine liquidation. It differs slightly from the last traded price to prevent manipulation."
+    },
+    {
+      "term": "Merger agreement",
+      "definition": "A binding contract to combine two companies; breaking it usually requires payment of a termination fee."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value or number of open positions (unsettled contracts) in a market. High open interest means large bets are in play; rising open interest often signals new money entering; falling open interest suggests positions are being closed."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage or dollar increase or decrease in open interest over a time period (usually a day). Can signal whether traders are becoming more or less bullish."
+    },
+    {
+      "term": "Perp / perpetual / perpetual contract",
+      "definition": "A crypto futures contract with no expiry date; it trades near the spot price (the current market price) and pays a funding rate to keep them aligned. Used by traders to bet on price movements."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "definition": "Mathematical techniques designed to resist attacks from future quantum computers, which could break today's encryption. Cryptocurrencies like Bitcoin are exploring quantum-resistant upgrades."
+    },
+    {
+      "term": "Short / Short position",
+      "definition": "A bet that price will fall; selling an asset you don't own (borrowing it first), hoping to buy it back cheaper. Opposite of long."
+    },
+    {
+      "term": "Spot ETF",
+      "definition": "An exchange-traded fund that holds actual Bitcoin or Ethereum (not futures), so it tracks the real asset price. Available to retail investors; often used as a proxy for institutional and retail adoption."
+    },
+    {
+      "term": "Stablecoin",
+      "definition": "A cryptocurrency designed to hold a steady value, usually pegged to the US dollar (1 stablecoin = $1). Used to store value without volatility."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders (aggressive buying) to sell orders (aggressive selling). Above 1.0 means more aggressive buying; below 1.0 means more aggressive selling. Indicates which direction aggressive traders are pushing."
+    },
+    {
+      "term": "Termination fee",
+      "definition": "A penalty payment owed when one party breaks a contract (e.g., a merger agreement). Agreed in advance and usually covers the other party's losses and missed opportunity."
+    },
+    {
+      "term": "Top trader ratio",
+      "definition": "The long-to-short ratio among the largest, most sophisticated traders on an exchange. Often more predictive than average trader sentiment because big money is usually more informed."
+    },
+    {
+      "term": "Venue",
+      "definition": "A trading exchange or platform (e.g., Binance, OKX, Bybit, Bitget, Gate). Different venues often have slightly different prices and volume."
+    }
+  ],
+  "_source": "cli"
+}

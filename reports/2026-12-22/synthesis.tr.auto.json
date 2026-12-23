@@ -1,0 +1,277 @@
+{
+  "oneLine": "Bitcoin %6,6, Ethereum %4 yükseldi; 22 Aralık Salı günü Binance vadeli işlemlerinin %68'i kazançlı kapandı. Galaxy Digital'e karşı mahkeme kararı, tahmin piyasaları üzerindeki düzenleme baskısı ve Circle'ın 300 milyon dolarlık türev yatırımı boğa hareketini kurumsal belirsizlikle karıştırdı.",
+  "caveman": "Bitcoin yaklaşık %6,6 arttı ve Ethereum %4 arttı - bu para tutanlar için iyiydi. Diğer kripto paralar da çoğu yükseldi: Binance'deki paraların üçte ikisi yükselişte kapandı. Ama gün karışık oldu: mahkeme Galaxy Digital şirketine 100 milyon dolar ödemesini emretti çünkü başka bir şirketle yapılan anlaşmayı bozmuşlar; hükümet Kaliforniya eyaletini tahmin piyasası kuralları konusunda mahkemeye verdi; ve büyük bir şirket (Circle) yeni bir ticaret platformuna 300 milyon dolar koydu. Aynı zamanda Asya'daki teknoloji şirketleri ve çip üreticileri düştü. Fiyatlar yükselmiş olsa da, insanlar gelecek konusunda korkuyordu. Kazançlar vardı ama emin değildi - huzurlu bir gün değildi, ama çok da endişe verici değildi.",
+  "priceVolumeSummary": "Beş büyük borsa (Binance, OKX, Bybit, Bitget, Gate) Bitcoin fiyatını 48,000 dolar civarında kabul etti (%6,6 artış, açılış 45,028 dolardan) ve Ethereum'u 1,547 dolar civarında (açılış 1,487 dolardan %4 artış). Binance tüm USD çiftlerinde Bitcoin'de 15,5 milyar dolar, Ethereum'da 9,2 milyar dolar işlem hacmiyle öncü konumdaydı.",
+  "positioningSummary": "Finansman oranları Bitcoin'de yıllık %10,95 olarak pozitif kaldı ve borsalarda benzer seyretti; bu, tüccarların fiyatların yükseleceğini beklediğini gösteriyor. Bybit'te açık pozisyon düştü (Bitcoin -%10,5, Ethereum -%1,4); fiyat artışına rağmen bazı kaldıraçlı pozisyonlar kapatıldığını işaret ediyor. Binance'te uzun pozisyonlar kısa pozisyonları bastırdı: Bitcoin'de 3,08'e 1 oranında, Ethereum'da 1,99'a 1 oranında - her ikisi de boğa yönlü. En büyük tüccarlar daha da ağır şekilde uzun tarafındaydı (Bitcoin 2,07, Ethereum 2,10 oranı). Taker alım/satış oranları her ikisinde de 0,96'ydı; bu, fiyatlar yükselmesine rağmen agresif satışın biraz daha fazla olduğunu gösteriyor. Pazar genişliği geniş seyretti: Binance vadeli işlemlerin %68'i günü kazançla kapattı.",
+  "stocksSummary": "Asya borsaları keskin şekilde düştü: Güney Kore'nin SK Hynix %4,1 düştü, Samsung %2,3 düştü ve KOSPI endeksi (KODEX 200) %2,8 düştü. Hong Kong'da çip ve yapay zeka şirketlerinde daha derin kayıplar yaşandı - Zhipu AI %14,5 düştü, GigaDevice %9,4, Zhongji Innolight %11,3 ve MiniMax %8,7. Çin'de Unitree Robotics %2,5 düştü ve CXMT %6,3 düştü. ABD borsaları da düştü: S&P 500 -%0,38, Nasdaq -%1,06. Petrol (Brent ve WTI ham petrol) yaklaşık %3 yükseldi, spot altın %0,3 kazandı. Geniş teknoloji satışı, özellikle yarı iletken sektöründe, kurumsal oyuncuların çip sektörü karlılığı konusunda endişeli olduğunu gösteriyor.",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "%148,6 sıçradı ve 591 milyon dolar hacim gördü; herkese açık bilinen bir neden tanımlanamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "龙虾USDT",
+      "explanation": "%59,4 yükseldi ve 99,7 milyon dolar hacim gördü; herkese açık bilinen bir neden tanımlanamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "OUSDT",
+      "explanation": "%34,9 düştü ve 117,8 milyon dolar hacim gördü; herkese açık bilinen bir neden tanımlanamadı.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Delaware mahkemesi Galaxy Digital'i BitGo adına 100 milyon dolar ödemekle yükümlü tuttu",
+        "what": "Delaware İcra Mahkemesi Galaxy Digital'in 1,2 milyar dolarlık birleşme anlaşmasını \"haksız şekilde iptal ettiğine\" karar verdi; anlaşma Mayıs 2021'de ilan edilmiş ve Ağustos 2022'de feshedilmişti. Galaxy, 100 milyon dolar (sözleşme fesih cezası) artı faiz ödeyecek; Galaxy temyize gideceğini duyurdu.",
+        "coins": "BitGo (kurumsal saklama)",
+        "timeUTC": "03:03 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+      },
+      {
+        "headline": "CFTC, Kaliforniya'yı Kalshi tahmin piyasası yasağını bloke etmek için mahkemeye verdi",
+        "what": "CFTC, Kaliforniya'nın kripto borsası Kalshi'nin spor etkinliği sözleşmelerini yasaklamaya çalışmasından sonra Kaliforniya ve Başsavcı Rob Bonta'ya dava açtı. CFTC, etkinlik sözleşmelerinin CFTC denetimi gerektiren federal türev ürünleri olduğunu iddia ediyor; Kaliforniya, Kalshi'nin lisanssız kumar işleri yürüttüğünü ileri sürüyor. Bu CFTC'nin yetki konusundaki 13. eyalet davası.",
+        "coins": "Tahmin piyasaları (Kalshi)",
+        "timeUTC": "12:36 UTC",
+        "source": "CFTC",
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+      },
+      {
+        "headline": "Circle, Variational türev platformuna 300 milyon dolar ayırdı",
+        "what": "USDC ihraçcısı Circle, türev platformu Variational ile stratejik ortaklık açıkladı: Series B'de 100 milyon dolar nakit yatırım artı Circle'ın Arc blokzinciri üzerine perakende ve kurumsal türev getirmek için 200 milyon dolar ortaklık taahhüdü. Variational'ın Omni platformu 2025'in başından bu yana 550 milyardan fazla notional işlem işlemiştir.",
+        "coins": "USDC, Arc blokzinciri, türevler",
+        "timeUTC": "11:14 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "CFTC, Kaliforniya'yı Kalshi tahmin piyasası yasağını bloke etmek için mahkemeye verdi",
+          "what": "CFTC, Kaliforniya'nın kripto borsası Kalshi'nin spor etkinliği sözleşmelerini yasaklamaya çalışmasından sonra Kaliforniya ve Başsavcı Rob Bonta'ya dava açtı. CFTC, etkinlik sözleşmelerinin CFTC denetimi gerektiren federal türev ürünleri olduğunu iddia ediyor; Kaliforniya, Kalshi'nin lisanssız kumar işleri yürüttüğünü ileri sürüyor. Bu CFTC'nin yetki konusundaki 13. eyalet davası.",
+          "coins": "Kalshi, tahmin piyasaları",
+          "timeUTC": "12:36 UTC",
+          "source": "CFTC",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Circle, Variational türev platformuna 300 milyon dolar ayırdı",
+          "what": "USDC ihraçcısı Circle, türev platformu Variational ile stratejik ortaklık duyurdu: Series B'de 100 milyon dolar yatırım artı 200 milyon dolar ortaklık taahhüdü. Variational'ın Omni platformu 2025'in başından bu yana 550 milyardan fazla notional işlem işlemiştir ve hisse senetleri, petrol ve diğer varlıklar arasında spot ve türevleri birleştirmektedir.",
+          "coins": "USDC, türevler",
+          "timeUTC": "11:14 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+        },
+        {
+          "headline": "Stacks, kuantum-sonrası güvenlik yükseltmesini Q1 2027 mainnet'e ilerletdi",
+          "what": "Stacks Labs, Bitcoin çekim işlemleri için kuantum-dirençli ikinci bir imza gerektiren vault özelliği için Şubat mainnet hedefini duyurdu; bu, daha önceki zaman çizelgelerinden ileri bir taşıdır. Bu, kripto para sektörü genelinin gelecekteki kuantum bilgisayar tehditlerine karşı korunma çabasının bir parçasıdır.",
+          "coins": "Stacks (STX), Bitcoin güvenliği",
+          "timeUTC": "09:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027"
+        },
+        {
+          "headline": "Gemini, tahmin piyasası takas merkezini dış borsalara genişletdi",
+          "what": "Gemini'nin türev takas merkezi Ocak 2027'de ilk dış borsa müşterisine hizmet verecek; bu, Polymarket'e ait bir takas sağlayıcının yerini alacak. Hamle, tahmin piyasası altyapısına yönelik artan kurumsal ilgi arasında Gemini'nin altyapı sunumunu kendi platformunun ötesine genişletiyor.",
+          "coins": "Tahmin piyasaları, Gemini",
+          "timeUTC": "15:36 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Bybit, KuCoin transfer kısıtlamalarını AB dışına genişletti",
+          "what": "Bybit, küresel platformunda KuCoin'e ve KuCoin'den transfer işlemlerini kısıtladı (sadece AB'ye uyumlu hesaplar değil); bu da Avrupa Birliği yaptırımlarının blok dışındaki müşterilere olan etkisini genişletti. Binance, OKX, Hyperliquid ve SwissBorg dahil diğer borsalar benzer kısıtlamalar uygulamıştır.",
+          "coins": "KuCoin, Bybit",
+          "timeUTC": "14:20 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/"
+        },
+        {
+          "headline": "Stripe, stablecoin işini düzenlenmiş banka (Bridge) içine taşıdı",
+          "what": "Para Denetleme Ofisi (OCC), Bridge'in Stripe'ın stablecoin rezervlerini ve yükümlülüklerini resmi bir bankacılık yapısına taşımasını onayladı. Dolar geri ödemelerine erişim, ihraçcı şartlarına ve geri çekim hizmetlerine bağlı olacak; bu, rezerv saklama hizmetlerini bankacılık kuralları altında merkezileştiriyor.",
+          "coins": "Stablecoinler, Stripe",
+          "timeUTC": "20:50 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Eclipse blokzinciri kapatılıyor; kullanıcılar 15 Şubat'a kadar ETH çekim işlemlerini başlatmalı",
+          "what": "Eclipse Labs (Ethereum Layer 2 blokzinciri) blokzincirin kapatılacağını duyurdu. Kullanıcılar, resmi köprü aracılığıyla 15 Şubat 2027'ye kadar Ethereum çekim işlemlerini başlatmalıdır; bu, Ethereum Layer 2 çözümlerinin devam eden konsolidasyonunun bir parçasıdır.",
+          "coins": "Ethereum, Layer 2",
+          "timeUTC": "15:35 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+        },
+        {
+          "headline": "Metis Ethereum köprüsü geri yüklendi; 12,025 jeton finansman açığı tanımlandı",
+          "what": "Metis, Ethereum köprüsünün durdurma sonrası yeniden çevrimiçi olduğunu söyledi. Ağ, 12,025 jetonluk bir finansman açığı tanımladı (Andromeda yan zinciride tam geri ödeme varsayımı); buna üç ödenmemiş talep dahil olup, ilgili jetonlar yakılmıştır.",
+          "coins": "Metis (METIS), Ethereum",
+          "timeUTC": "11:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/"
+        }
+      ],
+      "Science and research": [
+        {
+          "headline": "Zcash, Anthropic kuantum-sonrası kripto araştırması yayınladıktan sonra %25 sıçradı",
+          "what": "Zcash, yapay zeka araştırma şirketi Anthropic kuantum saldırılarına karşı Zcash'in kendini nasıl koruyabileceğini incelemek için kripto araştırması yayınladıktan sonra yaklaşık 600 dolardan 750 dolara sıçradı. Anthropic, farklı kuantum-sonrası kripto tekniklerini kullanan 12 deneysel Zcash defteri versiyonunu test etti ve Zcash'i \"belki de şimdiye kadar konuşlandırılan en sofistike kriptografi\" olarak adlandırdı.",
+          "coins": "Zcash (ZEC)",
+          "timeUTC": "17:51 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Paribu, sıcak cüzdan olayından sonra çekim işlemlerini durdurdu",
+          "what": "Türk borsası Paribu, sıcak cüzdan olayının ardından çekim işlemlerini durdurdu. Kurucu Yasin Oral, müşteri fonlarının güvende olduğunu ve varlıkların çoğunluğunun soğuk cüzdanlarda (çevrimdışı güvenli depolama) saklandığını söyledi.",
+          "coins": "Paribu",
+          "timeUTC": "19:42 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident"
+        },
+        {
+          "headline": "[BAĞLAM, 21 Ara] DOJ, 'PO Wealth Sharing' kripto Ponzi şemasının arkasındaki 48 alanı ele geçirdi",
+          "what": "ABD Adalet Bakanlığı'nın Dolandırıcılık Merkezi Görev Gücü, Amerikalıları kripto Ponzi tarzı şemaya (PO Wealth Sharing ve Vantapeak) hedef almak için kullanılan 48 web sitesini kapattı. Şema %20 çekim ücreti talep etti ve erken yatırımcıları yeni katılanlardan gelen mevduatlarla ödedi.",
+          "coins": "Dolandırıcılık (meşru bir proje değil)",
+          "timeUTC": "14:33 UTC, 21 Ara",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Core PCE Price Index m/m (US inflation measure, forecast 0.2%, previous 0.3%) — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "ABD'den yüksek etkili ekonomik veri; hem geleneksel hisse senedi hem de tahvil piyasalarında oynaklık beklenir; bu, kripto piyasalarına da sıçrayabilir."
+    },
+    {
+      "event": "Final GDP q/q (US economic growth, forecast 4.3%, previous 4.3%) — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "ABD'den yüksek etkili ekonomik veri; tahmin revize edilirse risk iştahı ve emtia fiyatlarını hareket ettirebilir."
+    },
+    {
+      "event": "US Personal Income and Outlays & Initial Jobless Claims — 13:30 UTC, Wednesday 23 December",
+      "typicalReaction": "ABD işgücü piyasası sağlığı üzerinde yüksek etkili veri; hisse senetleri ve risk iştahında oynaklık izleyin."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Yıllıklandırılmış",
+      "definition": "Kısa vadeli bir oran, bir tam yılın nasıl görüneceğini gösterecek şekilde büyütülmüş. Bir haftada %1 kazanç yaparsanız, yıllıklandırılmış oran kabaca bir yıl için %52 gösterir - bu bir projeksiyon, bir söz değildir."
+    },
+    {
+      "term": "Boğa yönlü (Bearish)",
+      "definition": "Fiyatların düşeceğini bekleme; karamsar görünüş."
+    },
+    {
+      "term": "Pazar genişliği",
+      "definition": "Bir piyasadaki para birimlerinin veya varlıkların gün içinde yükselenlere karşı düşenlerin yüzdesi. Yüksek genişlik (örneğin, %70 yükseliş) çoğu şeyin yükseldiğini anlamına gelir; düşük genişlik, düşüşlerin birkaç varlıkta yoğunlaştığını anlamına gelir."
+    },
+    {
+      "term": "Boğa yönlü",
+      "definition": "Fiyatların yükseleceğini bekleme; iyimser görünüş."
+    },
+    {
+      "term": "Soğuk cüzdan",
+      "definition": "İnternete bağlı olmayan, çevrimdışı kripto para saklama; hacklenmesi çok zor. Büyük miktarlar için kullanılır."
+    },
+    {
+      "term": "Türevler",
+      "definition": "Değeri başka bir şeye dayanan finansal sözleşmeler - örneğin Bitcoin vadeli işlem sözleşmesi (Bitcoin'in gerçek fiyatı değil, gelecekteki fiyatına bir bahis)."
+    },
+    {
+      "term": "Olay sözleşmesi",
+      "definition": "Gerçek dünya olayının gerçekleşip gerçekleşmeyeceğine bir bahis veya türev (örneğin, 'Aday X seçimi kazanacak mı?'). ABD düzenleyicileri tarafından yasal olarak tartışmalı."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Vadeli işlem sözleşmelerinde (süresi dolmayan kripto vadeli işlemler) tüccarlar arasında periyodik ödeme. Pozitif finansman, uzun (boğa yönlü) tüccarların kısa (ayı yönlü) tüccarları ödediği anlamına gelir; bu dengeyi teşvik eder. Negatif finansman bunun tersidir."
+    },
+    {
+      "term": "Sıcak cüzdan",
+      "definition": "İnternete bağlı ve çevrimiçi kripto para saklama; ticaret yapmak daha hızlı ama hacklenmesi daha kolay. Küçük miktarlar veya aktif ticaret için kullanılır."
+    },
+    {
+      "term": "Kaldıraç",
+      "definition": "Pozisyonun boyutunu artırmak için borç para almak, kazançları ve kayıpları çarparak. 10x kaldıraç, kendi paranızın 10 katı oranında bahis yaptığınız anlamına gelir; fiyat %10 ters hareket ederse her şeyi kaybedebilirsiniz."
+    },
+    {
+      "term": "Tasfiye",
+      "definition": "Kayıplar tüccarın depozitini aştığında kaldıraçlı bir pozisyon zorla kapatılması. Pozisyon ödünç alınan fonları geri almak için satılır, genellikle tüccar için bir kayıp olur."
+    },
+    {
+      "term": "Uzun / Uzun pozisyon",
+      "definition": "Fiyatın yükseleceğine bir bahis; fiyatın yükselmesini umarak bir varlığa sahip olmak. Kısa pozisyonun tersi."
+    },
+    {
+      "term": "Uzun/kısa oranı",
+      "definition": "Fiyatın yükselişine bahis yapan tüccarların sayısının (uzun) fiyatın düşüşüne bahis yapanların sayısına (kısa) bölünmesi. 2,0 oranı iki kat daha fazla uzun olduğu anlamına gelir - boğa yönlü eğilim."
+    },
+    {
+      "term": "İşaretleme fiyatı",
+      "definition": "Vadeli işlem sözleşmesi için referans fiyat, kar/zararı hesaplamak ve tasfiyeyi belirlemek için kullanılır. Son işlem fiyatından biraz farklıdır; bunu manipülasyonu önlemek için yapılır."
+    },
+    {
+      "term": "Birleşme anlaşması",
+      "definition": "İki şirketi birleştirmek için yapılan bağlayıcı sözleşme; onu bozmak genellikle bir fesih cezası ödemeyi gerektirir."
+    },
+    {
+      "term": "Açık pozisyon",
+      "definition": "Bir piyasada açık kalmış toplam değer veya pozisyon sayısı (ödenmemiş sözleşmeler). Yüksek açık pozisyon, büyük bahislerin oyunda olduğu anlamına gelir; artan açık pozisyon, yeni paranın girdiğini gösterir; düşen açık pozisyon, pozisyonların kapatıldığını gösterir."
+    },
+    {
+      "term": "Açık pozisyon değişimi",
+      "definition": "Belirli bir süre içinde açık pozisyonda yüzdelik veya dolar artış veya azalış (genellikle bir gün). Tüccarların daha boğa veya ayı yönlü hale gelip gelmediğini gösterebilir."
+    },
+    {
+      "term": "Vadeli işlem / Perpetual / Vadeli işlem sözleşmesi",
+      "definition": "Son kullanma tarihi olmayan kripto vadeli işlem sözleşmesi; spot fiyata (mevcut piyasa fiyatı) yakın işlem görür ve onları hizalanmış tutmak için finansman oranı öder. Tüccarlar tarafından fiyat hareketlerine bahis yapmak için kullanılır."
+    },
+    {
+      "term": "Kuantum-sonrası kripto",
+      "definition": "Gelecekteki kuantum bilgisayarlarının saldırılarına direnmek için tasarlanmış matematiksel teknikler; kuantum bilgisayarları bugünün şifrelemesini kırabilir. Bitcoin gibi kripto paralar kuantum-dirençli yükseltmeleri araştırıyor."
+    },
+    {
+      "term": "Kısa / Kısa pozisyon",
+      "definition": "Fiyatın düşeceğine bir bahis; sahip olmadığınız bir varlığı satma (önce ödünç alır), daha ucuza geri almayı umarak. Uzun pozisyonun tersi."
+    },
+    {
+      "term": "Spot ETF",
+      "definition": "Gerçek Bitcoin veya Ethereum'u tutan değiş tokuş yapılan fon (vadeli işlem değil); bu nedenle gerçek varlık fiyatını takip eder. Perakende yatırımcılar için mevcuttur; genellikle kurumsal ve perakende kabulün vekili olarak kullanılır."
+    },
+    {
+      "term": "Stablecoin",
+      "definition": "Sabit bir değeri tutmak için tasarlanmış kripto para; genellikle ABD dolarına sabitlenir (1 stablecoin = 1 dolar). Oynaklık olmadan değer depolamak için kullanılır."
+    },
+    {
+      "term": "Taker alım/satış oranı",
+      "definition": "Piyasa alım emrinin (agresif alış) satış emirlerine (agresif satış) oranı. 1,0'ın üzerinde daha agresif alışı anlamına gelir; 1,0'ın altında daha agresif satışı anlamına gelir. Agresif tüccarların hangi yöne ittiğini gösterir."
+    },
+    {
+      "term": "Fesih ücreti",
+      "definition": "Bir taraf sözleşmeyi bozduğunda ödenmesi gereken ceza (örneğin, birleşme anlaşması). Önceden kararlaştırılır ve genellikle diğer tarafın zararlarını ve kaçırılan fırsatını kapsar."
+    },
+    {
+      "term": "En büyük tüccar oranı",
+      "definition": "Bir borsadaki en büyük, en sofistike tüccarlar arasında uzun/kısa oranı. Ortalama tüccar duygudan daha sık tahmin edilir çünkü büyük para genellikle daha iyi bilgilendirilir."
+    },
+    {
+      "term": "Mekan",
+      "definition": "Bir ticaret borsası veya platformu (örneğin Binance, OKX, Bybit, Bitget, Gate). Farklı mekanlar genellikle biraz farklı fiyatlar ve hacim görür."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "128c6666aae539f8"
+}
