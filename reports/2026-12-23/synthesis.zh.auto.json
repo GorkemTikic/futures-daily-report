@@ -1,0 +1,216 @@
+{
+  "oneLine": "比特币和以太坊在12月23日分别下跌2%和1.3%，原因是通胀数据符合预期、交易所被黑客入侵增加了不确定性，以及现货ETF资金外流表明机构抛售。",
+  "caveman": "12月23日星期三，比特币价格下跌2%，以太坊下跌约1.3%。美国政府发布的通胀和经济增长数据与人们预期的一致，但交易者没有松一口气，反而开始抛售。一个叫Paribu的加密货币交易所被黑客入侵，1360万美元在短短12分钟内被盗。比特币和以太坊投资基金（称为ETF）的资金流出，这些基金是普通人投资的方式。同时，大交易者仍然认为价格最终会上涨，但大多数小型加密货币保持不变。这是紧张、担忧的一天。",
+  "priceVolumeSummary": "五大交易所（币安、Bybit、欧易、Bitget和Gate）报价几乎一致（比特币约$47,070，以太坊约$1,526），显示价格高度一致。币安成交量领先，比特币成交额为$11.1 billion，以太坊为$6.5 billion，是大多数其他交易所的两倍多。",
+  "positioningSummary": "币安的资金费率保持在年化10.95%的高位（意思是多头交易者需要支付空头来持有头寸），尽管价格下跌，这显示多头情绪持续。比特币未平仓头寸增长5.4%，表明交易者在开仓或展期。在币安，多头合约数量是空头的1.94倍（多空比），最大的交易者更加看涨，比例达2.34倍。比特币的吃单买卖比为1.04，以太坊为0.99，显示买卖压力几乎平衡。市场广度几乎均匀分布：币安永续合约中49.3%收高。",
+  "stocksSummary": "亚洲股市表现温和强劲。韩国股市（交易时间00:00–06:30 UTC）上涨1.93%，SK Hynix上涨1.51%，三星上涨2.45%。香港股市（01:30–08:00 UTC）涨跌互现，其中MiniMax大幅上涨12.52%，中集创新光下跌3.69%。中国股市（01:30–07:00 UTC）中，宇树科技下跌3.69%，CXMT下跌1.03%。美国股市（13:30–20:00 UTC）反弹：标普500指数代理上涨0.79%，纳斯达克指数代理上涨1.13%。",
+  "movers": [
+    {
+      "symbol": "DIAUSDT",
+      "explanation": "DIA代币飙升77.4%，成交额$468 million；未发现明显的公开催化剂。",
+      "hasCause": false
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "explanation": "KOMA代币涨幅28.5%，成交额$50 million；未发现明确的新闻原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI代币暴跌28.4%，成交额为$536 million；未找到公开解释。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "美国通胀和增长数据尽管符合预期，仍引发加密货币大幅抛售",
+        "what": "美国公布第三季度GDP增长4.3%（环比不变）和11月核心PCE通胀0.2%月环比，两项都符合13:30 UTC的预期。尽管数据符合预期，比特币在早盘交易中还是大幅下跌至$46,000附近，表明交易者已经很紧张，并以数据发布作为退出的触发点。市场数据后来显示比特币的通胀抛售幅度是正常水平的两倍。",
+        "coins": "BTC, ETH",
+        "timeUTC": "13:30 on 2026-12-23",
+        "source": "CryptoSlate, Cointelegraph",
+        "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/"
+      },
+      {
+        "headline": "土耳其交易所Paribu因热钱包被黑客攻击损失$13.6M；提款暂停后恢复",
+        "what": "黑客通过39笔交易在短短12分钟内（北京时间约03:24–03:36，12月22日晚UTC）从Paribu的交易热钱包中盗取$13.6 million。CEO Yasin Oral表示交易所的安全系统已阻止进一步的未授权访问。被盗资金中约$9.9 million被追踪到以太坊区块链钱包。Paribu承诺赔偿所有损失，并表示大多数客户资产存放在冷钱包（离线存储）中。",
+        "coins": "Multi-asset",
+        "timeUTC": "03:24–03:36 Beijing time 2026-12-22 (reported 2026-12-23)",
+        "source": "Cryptonomist, KuCoin News",
+        "url": "https://en.cryptonomist.ch/2026/12/23/paribu-hot-wallet-theft/"
+      },
+      {
+        "headline": "CFTC起诉加州以保护Kalshi体育赛事合约不被州禁止",
+        "what": "美国商品期货交易委员会（CFTC）对加州提起诉讼，以阻止该州禁止Kalshi体育赛事预测合约的企图。加州总检察长Bonta在12月2日对Kalshi提起诉讼，声称该平台正在提供违反州法律的非法赌博。CFTC辩称体育合约符合联邦衍生品（掉期）的资格，应由联邦而非州监管。这是CFTC就此问题提起的第13起州级诉讼。",
+        "coins": "Prediction markets",
+        "timeUTC": "2026-12-23",
+        "source": "CryptoSlate, YogoNet",
+        "url": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "以太坊开发者支持PQ Orbit后量子安全升级",
+          "what": "以太坊核心开发者支持了一项名为PQ Orbit的提议，该提议将在网络中增加量子抗性验证器签名，以防止未来的量子计算威胁。升级将允许较小的验证器参与，但可能会增加他们的奖励波动。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
+        },
+        {
+          "headline": "乌克兰总统签署加密货币市场监管和税收法",
+          "what": "Zelenskyy总统签署了将从2027年7月开始监管乌克兰加密货币市场的立法，要求加密货币业务获得授权并为投资者利润引入税收框架。",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
+        },
+        {
+          "headline": "法国为比特币持有者提供税收特赦但要求钱包历史",
+          "what": "法国宣布为比特币持有者推出税收特赦计划，自2027年1月1日起生效，提供减少的罚款但要求申请人提供托管账户的交易记录和自持币的宣誓历史。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-23",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/"
+        },
+        {
+          "headline": "美国议员警告金融和加密公司量子计算风险",
+          "what": "美国众议院领导人向金融机构发出警告，涉及量子计算和AI驱动的安全风险上升，称量子就绪是金融体系的\"必须完成的使命\"。",
+          "coins": "BTC, multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "美国现货比特币和以太坊ETF合计流出$109.8M",
+          "what": "比特币现货ETF净流出$77.3 million（Bitwise IBIT流入+$8.3M被Grayscale BITB -$45M和ARK ARKB -$30.5M抵消）。以太坊现货ETF亏损$32.5 million，全部来自ETHA。流出结束了以太坊基金三个交易日的流入连胜。",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-23",
+          "source": "KuCoin News, The Crypto Basic",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-77-3m-and-32-5m-respectively"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "以太坊基金会测试AI是否能实现网络升级",
+          "what": "以太坊基金会在五个主要以太坊客户端上测试了17个AI模型，以衡量它们实现新网络升级的能力。该研究审视AI是否能协助协议开发和协调。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
+        },
+        {
+          "headline": "加密钱包追踪器Cielo在收购交易机器人五个月后关闭",
+          "what": "拥有超过75万用户的钱包追踪平台Cielo宣布关闭。用户需在1月20日之前提取资金并导出数据。",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Paribu热钱包失窃额定为$13.6M，提款恢复",
+          "what": "土耳其交易所Paribu确认其热钱包中$13.6 million被通过12分钟内完成的39笔交易盗取。交易所承诺赔偿所有客户损失，并指出大多数资产存放在冷钱包中。",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph, Cryptonomist",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "加密货币制裁在2026年达到历史高位，流入下降32%至$60B",
+          "what": "TRM Labs报告称，2026年流向受制裁实体的加密货币流入下降32%至近$60 billion，原因是非法金融网络日益重叠，监管执法加强。",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-23",
+    "summary": "美国现货比特币ETF净流出$77.3 million，以太坊ETF净流出$32.5 million，合计流出$109.8 million。比特币的流出由Grayscale BITB（流出$45M）和ARK ARKB（流出$30.5M）驱动，部分被Bitwise IBIT流入（流入$8.3M）抵消。以太坊的流出全部来自ETHA（流出$32.5M）。",
+    "source": "KuCoin News",
+    "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-77-3m-and-32-5m-respectively"
+  },
+  "calendarNotes": [
+    {
+      "event": "U.S. Core PCE m/m (November) released at 13:30 UTC: actual 0.2%, forecast 0.2% — matched expectations",
+      "typicalReaction": "数据符合预期，通常无害，但交易者用数据发布作为退出的触发点"
+    },
+    {
+      "event": "U.S. Final GDP q/q (Q3) released at 13:30 UTC: actual 4.3%, forecast 4.3% — unchanged from second estimate",
+      "typicalReaction": "符合预期；结合通胀数据，表明没有迫在眉睫的政策冲击"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基数",
+      "definition": "衡量价格变化和成交量的时间框架或参考期间（例如，\"utc-day\"表示从00:00到23:59 UTC测量的变化）。"
+    },
+    {
+      "term": "冷钱包",
+      "definition": "一种加密货币存储方法，资产离线保存（未连接到互联网），使其更难被盗但访问速度更慢。"
+    },
+    {
+      "term": "ETF（交易所交易基金）",
+      "definition": "追踪比特币或以太坊的投资基金，像股票一样在交易所交易；普通投资者获得加密货币敞口的常见方式。"
+    },
+    {
+      "term": "ETF净流量",
+      "definition": "给定日期内进入或流出投资基金的总资金；正流量表示流入（买入），负流量表示流出（卖出）。"
+    },
+    {
+      "term": "恐惧与贪婪指数",
+      "definition": "一种情绪指标，范围从0–100，衡量交易者是否极端恐惧（0–25）、恐惧（25–45）、中立（45–55）、贪婪（55–75）或极端贪婪（75–100）。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续期货合约中多头（看涨）和空头（看跌）交易者之间的定期支付；高费率意味着多头向空头支付，暗示看涨情绪过热。"
+    },
+    {
+      "term": "热钱包",
+      "definition": "一种加密货币存储方法，资金保存在交易所或在线服务中以便快速访问和交易；比离线存储更便捷但更容易被黑客入侵。"
+    },
+    {
+      "term": "多空比",
+      "definition": "比较多头（押注价格上涨）头寸数量与空头（押注价格下跌）头寸数量的指标；比率高于1表示更多交易者看涨。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "永续期货合约中用于计算资金支付和按市价计算的盈亏的参考价格；通常与实际最后交易价略有不同。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "市场资产在给定日期上升与下降的百分比；接近50/50的分布暗示不决。"
+    },
+    {
+      "term": "未平仓头寸（OI）",
+      "definition": "市场中所有未平仓（未关闭）多头和空头头寸的总价值；未平仓头寸增加意味着交易者在建仓，减少意味着他们在退出。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "一段时间内总未平仓头寸的百分比增减；正值意味着开仓比平仓多。"
+    },
+    {
+      "term": "永续合约",
+      "definition": "追踪资产现货价格但允许交易者使用杠杆的衍生品合约；可无限期持有（不同于期货，期货有到期日）。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "积极买入与积极卖出的衡量指标；高于1表示市场买单更多（看涨），低于1表示市场卖单更多（看跌）。"
+    },
+    {
+      "term": "成交量",
+      "definition": "一段时间内市场中执行的所有交易的总价值；成交量越高表示流动性更好和信念更强。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "5584b0f4c8b4d251"
+}

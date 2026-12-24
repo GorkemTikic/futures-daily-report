@@ -1,0 +1,215 @@
+{
+  "oneLine": "Bitcoin and Ethereum fell 2–1.3% on December 23 as inflation data matched expectations, exchange hacks added uncertainty, and spot ETF outflows signaled institutional selling.",
+  "caveman": "On Wednesday, December 23, the price of Bitcoin dropped 2% and Ethereum dropped about 1.3%. The U.S. government released inflation and economic growth data that turned out to be about what people expected, but instead of feeling relieved, traders sold. A crypto exchange called Paribu got hacked and $13.6 million was stolen in just 12 minutes. Money flowed OUT of Bitcoin and Ethereum investment funds (called ETFs) that regular people use to invest. At the same time, big traders still thought prices would go up eventually, but most of the smaller cryptocurrencies stayed flat. It was a nervous, worried kind of day.",
+  "priceVolumeSummary": "All five major exchanges—Binance, Bybit, OKX, Bitget, and Gate—reported nearly identical prices (Bitcoin around $47,070, Ethereum around $1,526), showing strong price agreement. Binance dominated volume with $11.1 billion for Bitcoin and $6.5 billion for Ethereum, more than double most other venues.",
+  "positioningSummary": "Funding rates stayed elevated at 10.95% annualized on Binance (meaning long traders pay shorts to hold positions), suggesting persistent bullish sentiment despite the price drop. Bitcoin open interest grew 5.4% despite the decline, indicating traders were opening new positions or rolling existing ones. On Binance, there were 1.94 times more long contracts than short contracts (long-to-short ratio), and the largest traders were even more bullish at 2.34 times. The taker buy-to-sell ratio was 1.04 for Bitcoin and 0.99 for Ethereum, showing nearly balanced buying and selling pressure. Market breadth was split almost evenly: 49.3% of Binance perpetuals closed higher.",
+  "stocksSummary": "Asian stock markets showed moderate strength. South Korean markets (trading 00:00–06:30 UTC) rose 1.93%, with SK Hynix up 1.51% and Samsung up 2.45%. Hong Kong (01:30–08:00 UTC) was mixed but highlighted by MiniMax surging 12.52% and Zhongji Innolight falling 3.69%. Chinese markets (01:30–07:00 UTC) saw Unitree Robotics down 3.69% and CXMT down 1.03%. U.S. markets (13:30–20:00 UTC) rallied: the S&P 500 proxy gained 0.79% and the Nasdaq proxy gained 1.13%.",
+  "movers": [
+    {
+      "symbol": "DIAUSDT",
+      "explanation": "DIA token surged 77.4% with $468 million in volume; no clear public catalyst identified.",
+      "hasCause": false
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "explanation": "KOMA token jumped 28.5% on $50 million volume; no clear news cause found.",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI token crashed 28.4% on heavy $536 million volume; no public explanation identified.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "U.S. inflation and growth data trigger sharp crypto selloff despite matching forecasts",
+        "what": "The U.S. released Q3 GDP growth at 4.3% (unchanged) and November core PCE inflation at 0.2% month-over-month, both matching expectations at 13:30 UTC. Despite the data matching forecasts, Bitcoin fell sharply toward $46,000 in the morning session, suggesting that traders were already nervous and used the data release as a trigger to exit. Market data later revealed Bitcoin's inflation selloff was twice as severe as normal.",
+        "coins": "BTC, ETH",
+        "timeUTC": "13:30 on 2026-12-23",
+        "source": "CryptoSlate, Cointelegraph",
+        "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/"
+      },
+      {
+        "headline": "Turkish exchange Paribu loses $13.6M in hot wallet hack; withdrawals halted then resumed",
+        "what": "Hackers stole $13.6 million from Paribu's active trading wallet via 39 transactions in just 12 minutes (around 03:24–03:36 Beijing time, Dec 22 evening UTC). CEO Yasin Oral said the exchange's security systems blocked further unauthorized access. About $9.9 million of the stolen funds were traced to Ethereum blockchain wallets. Paribu pledged to cover all losses and said most customer assets were held in cold storage (offline wallets).",
+        "coins": "Multi-asset",
+        "timeUTC": "03:24–03:36 Beijing time 2026-12-22 (reported 2026-12-23)",
+        "source": "Cryptonomist, KuCoin News",
+        "url": "https://en.cryptonomist.ch/2026/12/23/paribu-hot-wallet-theft/"
+      },
+      {
+        "headline": "CFTC sues California to protect Kalshi's sports-event contracts from state ban",
+        "what": "The U.S. Commodity Futures Trading Commission (CFTC) filed a lawsuit against California to block the state's attempt to ban Kalshi's sports-event prediction contracts. California Attorney General Bonta had sued Kalshi on December 2 claiming the platform was offering illegal gambling under state law. The CFTC argues that sports contracts qualify as federal derivatives (swaps) and should be regulated federally, not by states. This is the CFTC's 13th state lawsuit on the same issue.",
+        "coins": "Prediction markets",
+        "timeUTC": "2026-12-23",
+        "source": "CryptoSlate, YogoNet",
+        "url": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Ethereum developers back PQ Orbit for post-quantum security upgrade",
+          "what": "Ethereum core developers endorsed a proposal called PQ Orbit that would add quantum-resistant validator signatures to the network, protecting it against future quantum computing threats. The upgrade would let smaller validators participate but could increase their reward fluctuations.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
+        },
+        {
+          "headline": "Ukraine president signs crypto market regulation and taxation law",
+          "what": "President Zelenskyy signed legislation that will regulate Ukraine's crypto market starting July 2027, requiring authorization for crypto businesses and introducing a tax framework for investors' profits.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
+        },
+        {
+          "headline": "France offers Bitcoin holders tax amnesty but demands wallet history",
+          "what": "France announced a tax amnesty program for Bitcoin holders starting January 1, 2027, offering reduced penalties but requiring applicants to provide exchange records for hosted accounts and sworn histories for self-held coins.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-23",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/"
+        },
+        {
+          "headline": "U.S. lawmakers warn financial and crypto firms about quantum computing risks",
+          "what": "U.S. House leaders issued warnings to financial institutions about heightened quantum computing and AI-driven security risks, calling quantum readiness a 'no-fail mission' for the financial system.",
+          "coins": "BTC, multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "U.S. spot Bitcoin and Ethereum ETFs post combined $109.8M outflow",
+          "what": "Bitcoin spot ETFs saw net outflows of $77.3 million (Bitwise IBIT inflow +$8.3M offset by Grayscale BITB -$45M and ARK ARKB -$30.5M). Ethereum spot ETFs lost $32.5 million, all from ETHA. The outflows ended a three-session inflow streak for Ethereum funds.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-23",
+          "source": "KuCoin News, The Crypto Basic",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-77-3m-and-32-5m-respectively"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Ethereum Foundation tests whether AI can implement network upgrades",
+          "what": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new network upgrades. The research examines whether AI can assist in protocol development and coordination.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
+        },
+        {
+          "headline": "Crypto wallet tracker Cielo shuts down five months after trading bot acquisition",
+          "what": "Cielo, a wallet tracking platform with over 750,000 users, announced it is shutting down. Users have until January 20 to withdraw funds and export their data.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+          "what": "Turkish exchange Paribu confirmed $13.6 million in theft from its hot wallet via 39 transactions completed in 12 minutes. The exchange pledged to cover all customer losses, noting that most assets were held in cold storage.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph, Cryptonomist",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Crypto sanctions reached record levels in 2026, inflows fell 32% to $60B",
+          "what": "TRM Labs reported that crypto inflows to sanctioned entities fell 32% year-over-year to nearly $60 billion in 2026, as illicit financial networks increasingly overlap and regulatory enforcement tightened.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-23",
+    "summary": "U.S. spot Bitcoin ETFs recorded net outflows of $77.3 million and Ethereum ETFs recorded net outflows of $32.5 million, for a combined outflow of $109.8 million. Bitcoin's outflow was driven by Grayscale BITB ($45M out) and ARK ARKB ($30.5M out), partially offset by Bitwise IBIT inflow ($8.3M in). Ethereum's outflow was entirely from ETHA ($32.5M out).",
+    "source": "KuCoin News",
+    "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-77-3m-and-32-5m-respectively"
+  },
+  "calendarNotes": [
+    {
+      "event": "U.S. Core PCE m/m (November) released at 13:30 UTC: actual 0.2%, forecast 0.2% — matched expectations",
+      "typicalReaction": "Data matched forecasts, so normally benign, but traders used the release as an exit trigger"
+    },
+    {
+      "event": "U.S. Final GDP q/q (Q3) released at 13:30 UTC: actual 4.3%, forecast 4.3% — unchanged from second estimate",
+      "typicalReaction": "Matched expectations; combined with inflation data, suggested no immediate policy shock"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The timeframe or reference period for measuring price changes and volume (e.g., 'utc-day' means changes measured from 00:00 to 23:59 UTC)."
+    },
+    {
+      "term": "Cold wallet",
+      "definition": "A cryptocurrency storage method where assets are held offline (not connected to the internet), making them much harder to steal but slower to access."
+    },
+    {
+      "term": "ETF (Exchange-Traded Fund)",
+      "definition": "An investment fund that tracks Bitcoin or Ethereum, traded like stocks on exchanges; popular way for regular investors to get crypto exposure."
+    },
+    {
+      "term": "ETF net flows",
+      "definition": "The total money moving into or out of investment funds on a given day; positive flows mean inflows (buying), negative flows mean outflows (selling)."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A sentiment gauge from 0–100 measuring whether traders are extremely fearful (0–25), fearful (25–45), neutral (45–55), greedy (55–75), or extremely greedy (75–100)."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long (bullish) and short (bearish) traders in perpetual futures contracts; high rates mean longs are paying shorts, suggesting overheated bullish betting."
+    },
+    {
+      "term": "Hot wallet",
+      "definition": "A cryptocurrency storage method where funds are kept on an exchange or online service for quick access and trading; more convenient but more vulnerable to hacking than offline storage."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "A measure comparing the number of long (bet on price going up) positions to short (bet on price going down) positions; a ratio above 1 means more traders are bullish."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used in perpetual futures contracts to calculate funding payments and mark-to-market profit/loss; often differs slightly from the actual last trade price."
+    },
+    {
+      "term": "Market breadth",
+      "definition": "The percentage of a market's assets that are rising vs. falling on a given day; a split near 50/50 suggests indecision."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total value of all open (not closed) long and short positions in a market; rising OI means traders are building positions, falling OI means they are exiting."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage increase or decrease in total open interest over a time period; positive means more new positions were opened than closed."
+    },
+    {
+      "term": "Perpetual contract (perps)",
+      "definition": "A derivatives contract that tracks the spot price of an asset but lets traders use leverage; can be held indefinitely (unlike futures, which expire)."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying vs. aggressive selling; above 1 means more market buy orders (bullish), below 1 means more market sell orders (bearish)."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total value of all trades executed in a market over a time period; higher volume suggests more liquidity and conviction."
+    }
+  ],
+  "_source": "cli"
+}

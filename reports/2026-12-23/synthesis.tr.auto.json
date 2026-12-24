@@ -1,0 +1,216 @@
+{
+  "oneLine": "Bitcoin ve Ethereum 23 Aralık'ta sırasıyla %2 ve %1,3 düştü; enflasyon verileri beklentileri karşıladığı halde, borsa hack'i endişe yarattı ve spot ETF'lerden para çıkışı kurumsal satışı işaret etti.",
+  "caveman": "Çarşamba, 23 Aralık'ta Bitcoin'in fiyatı %2 düştü, Ethereum %1,3 düştü. Amerika hükümeti enflasyon ve ekonomik büyüme verilerini açıkladı—bu veriler beklenenler gibiydi, ama tüccarlar merak ederek sattılar. Paribu adlı bir kripto borsasına saldırı yapıldı ve 13,6 milyon dolar 12 dakikada çalındı. Bitcoin ve Ethereum yatırım fonlarından (ETF'ler denir) para çıkış yaşandı—insanlar satıyordu. Oysa büyük tüccarlar fiyatların sonunda yükseleceğini düşünüyordu. Küçük kripto paralar pek değişmedi. Hepsi endişeli ve kaygılı bir gündü.",
+  "priceVolumeSummary": "Beş büyük borsa—Binance, Bybit, OKX, Bitget ve Gate—neredeyse aynı fiyatları (Bitcoin çevresinde 47.070 dolar, Ethereum çevresinde 1.526 dolar) gösterdi, fiyat uyumunun güçlü olduğunu ortaya koymaktadır. Binance Bitcoin için 11,1 milyar dolar ve Ethereum için 6,5 milyar dolar hacmi ile egemenliğini gösterdi; bu diğer çoğu mekanın iki katından fazladır.",
+  "positioningSummary": "Binance'de finans oranları %10,95'te yüksek kaldı (uzun pozisyon tutanlar kısa pozisyonu tutanları ödüyor anlamına gelir), fiyat düşmesine rağmen devam eden yükseliş eğilimini göstermiştir. Bitcoin açık pozisyon hacmi düşüşe rağmen %5,4 arttı; bu tüccarların yeni pozisyonlar açtığını veya mevcut olanları devrettiklerini göstermektedir. Binance'de uzun sözleşmeleri kısa sözleşmelerden 1,94 kat daha fazla vardı (uzun/kısa oranı), en büyük tüccarlar 2,34 katında daha da yükseliş gösterdiler. Alıcı/satıcı oranı Bitcoin için 1,04 ve Ethereum için 0,99 idi, neredeyse dengeli alış-satış baskısını göstermiştir. Pazar genişliği neredeyse eşit şekilde bölündü: Binance daimi vadeli işlem sözleşmelerinin %49,3'ü daha yüksek kapandı.",
+  "stocksSummary": "Asya hisse senedi piyasaları orta düzeyde güç gösterdi. Güney Kore piyasaları (işlem saati 00:00–06:30 UTC) %1,93 yükseldi; SK Hynix %1,51 arttı ve Samsung %2,45 arttı. Hong Kong (01:30–08:00 UTC) karışık gitti ama MiniMax'ın %12,52 sıçraması ve Zhongji Innolight'ın %3,69 düşüşü dikkat çekti. Çin piyasalarında (01:30–07:00 UTC) Unitree Robotics %3,69 düştü ve CXMT %1,03 düştü. ABD piyasaları (13:30–20:00 UTC) yükselişe geçti: S&P 500 proxy'si %0,79 kazandı ve Nasdaq proxy'si %1,13 kazandı.",
+  "movers": [
+    {
+      "symbol": "DIAUSDT",
+      "explanation": "DIA token 468 milyon dolar hacim ile %77,4 sıçradı; açık bir neden bulunmadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "explanation": "KOMA token 50 milyon dolar hacim ile %28,5 sıçradı; net bir haber nedeni bulunamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI token ağır 536 milyon dolar hacim ile %28,4 düştü; kamuya açık bir açıklama bulunamadı.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "ABD enflasyon ve büyüme verisi beklentilere uymasına rağmen keskin kripto satışını tetikledi",
+        "what": "ABD 3. çeyrek GSYİH büyümesini %4,3'te (değişmemiş) ve Kasım ayı çekirdek PCE enflasyonunu ayda %0,2'de açıkladı; her ikisi de 13:30 UTC'de beklentileri karşıladı. Veriler tahminleri eşleştirmesine rağmen, Bitcoin sabah seansında keskin bir şekilde 46.000 dolara doğru düştü; bu tüccarların zaten endişeli olduğunu ve veri açıklamasını çıkış tetiklemesi olarak kullandığını göstermiştir. Pazar verileri daha sonra Bitcoin'in enflasyon satışının normalden iki kat daha şiddetli olduğunu ortaya çıkardı.",
+        "coins": "BTC, ETH",
+        "timeUTC": "13:30 on 2026-12-23",
+        "source": "CryptoSlate, Cointelegraph",
+        "url": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/"
+      },
+      {
+        "headline": "Türk borsası Paribu sıcak cüzdan hack'inde 13,6 milyon dolar kaybetti; çekilişler durduruldu sonra yeniden başladı",
+        "what": "Bilgisayar korsanları Paribu'nun aktif ticaret cüzdanından 39 işlemle sadece 12 dakikada 13,6 milyon dolar çaldılar (yaklaşık 03:24–03:36 Pekin saati, 22 Aralık akşamı UTC). CEO Yasin Oral, borsanın güvenlik sistemlerinin daha fazla yetkisiz erişimi engellediğini söyledi. Çalınan fonların yaklaşık 9,9 milyonu Ethereum blockchain cüzdanlarında izlendi. Paribu tüm kayıpları karşılayacağını ve müşteri varlıklarının çoğunun soğuk depolamada (çevrimdışı cüzdanlar) tutulduğunu söyledi.",
+        "coins": "Multi-asset",
+        "timeUTC": "03:24–03:36 Beijing time 2026-12-22 (reported 2026-12-23)",
+        "source": "Cryptonomist, KuCoin News",
+        "url": "https://en.cryptonomist.ch/2026/12/23/paribu-hot-wallet-theft/"
+      },
+      {
+        "headline": "CFTC, Kalshi'nin spor olayı sözleşmelerini devlet yasaklamasından korumak için Kaliforniya'yı dava etti",
+        "what": "ABD Emtia Vadeli İşlem Ticaret Komisyonu (CFTC), Kalshi'nin spor olayı tahmin sözleşmelerini yasaklama girişimini engellemek için Kaliforniya'ya dava açtı. Kaliforniya Başsavcısı Bonta, 2 Aralık'ta platformun eyalet yasasına göre yasa dışı kumara sunduğunu iddia ederek Kalshi'ye dava açmıştı. CFTC, spor sözleşmelerinin federal türev (swap) olarak nitelendirileceğini ve eyaletler tarafından değil federal olarak düzenlenmesi gerektiğini savunuyor. Bu, CFTC'nin aynı konuda 13. eyalet davası.",
+        "coins": "Prediction markets",
+        "timeUTC": "2026-12-23",
+        "source": "CryptoSlate, YogoNet",
+        "url": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Ethereum geliştiricileri kuantum sonrası güvenlik yükseltmesi için PQ Orbit'i destekliyor",
+          "what": "Ethereum temel geliştiricileri, ağa kuantum dirençli doğrulayıcı imzaları ekleyecek PQ Orbit adlı bir öneriyi onayladı; bu bunu gelecekteki kuantum bilgisayar tehditlerine karşı korumuştur. Yükseltme daha küçük doğrulayıcıların katılmasına izin verirdi ancak ödül dalgalanmalarını artırabilir.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade"
+        },
+        {
+          "headline": "Ukrayna başkanı kripto pazar düzenlemesi ve vergilendirme yasasını imzaladı",
+          "what": "Başkan Zelenskyy, Ukrayna'nın kripto pazarını 2027 Temmuz'dan itibaren düzenleyecek, kripto işletmeleri için yetki gerektiren ve yatırımcıların karları için bir vergi çerçevesi tanıtan yasaları imzaladı.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law"
+        },
+        {
+          "headline": "Fransa Bitcoin sahiplerine vergi affı sunuyor ancak cüzdan geçmişini talep ediyor",
+          "what": "Fransa, 1 Ocak 2027'de başlayacak Bitcoin sahipleri için bir vergi affı programı duyurdu; indirgenmiş cezalar sunuyor ancak başvuranların barındırılan hesaplar için borsa kayıtlarını ve kendi tuttuğu paralar için yeminli geçmişleri sağlamasını talep ediyor.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-23",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/"
+        },
+        {
+          "headline": "ABD milletvekillleri mali ve kripto firmalarını kuantum bilgisayar riskleri konusunda uyarıyor",
+          "what": "ABD Meclis liderleri, finansal kurumlara artan kuantum bilgisayar ve yapay zeka güvenlik risklerine karşı uyarı verdi; kuantum hazırlığını finansal sistem için 'başarısızlık olmayan bir görev' olarak adlandırdı.",
+          "coins": "BTC, multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "ABD spot Bitcoin ve Ethereum ETF'leri birleştirilmiş 109,8 milyon dolar çıkış gösterdi",
+          "what": "Bitcoin spot ETF'leri net 77,3 milyon dolar çıkış gördü (Bitwise IBIT akışı +8,3 milyon ile Grayscale BITB -45 milyon ve ARK ARKB -30,5 milyon dengelendi). Ethereum spot ETF'leri 32,5 milyon dolar kaybetti; hepsi ETHA'dan. Çıkışlar, Ethereum fonları için üç seansın giriş akışını sona erdirdi.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-23",
+          "source": "KuCoin News, The Crypto Basic",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-77-3m-and-32-5m-respectively"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Ethereum Vakfı, yapay zekanın ağ yükseltmelerini uygulayıp uygulayamayacağını test ediyor",
+          "what": "Ethereum Vakfı, beş önemli Ethereum istemcisi arasında 17 yapay zeka modelini test etti; yeni ağ yükseltmelerini uygulama yeteneklerini ölçmek için. Araştırma, yapay zekanın protokol geliştirme ve koordinasyonuna yardımcı olup olamayacağını inceliyor.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
+        },
+        {
+          "headline": "Kripto cüzdan takipçisi Cielo, işlem botu satın alınmasından beş ay sonra kapanıyor",
+          "what": "750.000'den fazla kullanıcısı olan bir cüzdan izleme platformu olan Cielo, kapanacağını duyurdu. Kullanıcıların 20 Ocak'a kadar para çekmeleri ve verilerini dışa aktarmaları var.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Paribu sıcak cüzdan hırsızlığını 13,6 milyonla koyuyor çekişler yeniden başlarken",
+          "what": "Türk borsası Paribu, sıcak cüzdanından 12 dakikada tamamlanan 39 işlem yoluyla 13,6 milyon dolar hırsızlığını doğruladı. Borsa tüm müşteri kayıplarını karşılamak için söz verdi; çoğu varlığın soğuk depolamada tutulduğunu not etti.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "Cointelegraph, Cryptonomist",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Kripto yaptırımları 2026'da rekor seviyelere ulaştı, giriş %32 düştü 60 milyar dolara",
+          "what": "TRM Labs, yasa dışı finansal ağlar giderek üst üste gelmesini ve düzenleyici uygulamayı sıkılaştırdıkça, 2026'da yaptırım uygulanan kuruluşlara kripto giriş yıldan yıla %32 düştüğünü ve yaklaşık 60 milyar dolara ulaştığını bildirdi.",
+          "coins": "Multi-asset",
+          "timeUTC": "2026-12-23",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-23",
+    "summary": "ABD spot Bitcoin ETF'leri net 77,3 milyon dolar çıkış kaydetti, Ethereum ETF'leri net 32,5 milyon dolar çıkış kaydetti; birleştirilmiş çıkış 109,8 milyondur. Bitcoin'in çıkışı Grayscale BITB (45 milyon dış) ve ARK ARKB (30,5 milyon dış) tarafından driven olup, Bitwise IBIT akışı (8,3 milyon iç) tarafından kısmen dengelendi. Ethereum'un çıkışı tamamen ETHA'dan (32,5 milyon dış).",
+    "source": "KuCoin News",
+    "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-recorded-net-outflows-of-77-3m-and-32-5m-respectively"
+  },
+  "calendarNotes": [
+    {
+      "event": "U.S. Core PCE m/m (November) released at 13:30 UTC: actual 0.2%, forecast 0.2% — matched expectations",
+      "typicalReaction": "Veriler tahminleri eşleştirdi, bu yüzden normalde tehlikesiz, ama tüccarlar açıklamayı çıkış tetiklemesi olarak kullandı"
+    },
+    {
+      "event": "U.S. Final GDP q/q (Q3) released at 13:30 UTC: actual 4.3%, forecast 4.3% — unchanged from second estimate",
+      "typicalReaction": "Beklentileri karşıladı; enflasyon verileri ile birleştirildiğinde, acil bir politika şokunu göstermedi"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Bazis",
+      "definition": "Fiyat değişiklikleri ve hacmi ölçmek için zaman çerçevesi veya referans dönemi (örneğin, 'utc-gün' 00:00 ile 23:59 UTC arasında ölçülen değişiklikleri anlamına gelir)."
+    },
+    {
+      "term": "Soğuk Cüzdan",
+      "definition": "Kripto para varlıklarının çevrimdışı (internet'e bağlı olmayan) tutulduğu bir depolama yöntemi; çalınması çok daha zor ama erişimi daha yavaştır."
+    },
+    {
+      "term": "ETF (Borsada İşlem Gören Fon)",
+      "definition": "Bitcoin veya Ethereum'u takip eden bir yatırım fonu; borsalarda hisse senetleri gibi alınıp satılır, insanların kripto'ya yatırım yapmasının yaygın bir yoludur."
+    },
+    {
+      "term": "ETF Net Akışları",
+      "definition": "Belirli bir günde yatırım fonlarından içeri veya dışarı akan toplam para; pozitif akışlar giriş (alış), negatif akışlar çıkış (satış) anlamına gelir."
+    },
+    {
+      "term": "Korku ve Açgözlülük Endeksi",
+      "definition": "Tüccarların aşırı korkulu (0–25), korkulu (25–45), tarafsız (45–55), açgözlü (55–75) veya aşırı açgözlü (75–100) olup olmadığını ölçen 0–100 arasında bir duygu ölçüsü."
+    },
+    {
+      "term": "Finans Oranı",
+      "definition": "Daimi vadeli işlem sözleşmelerinde uzun (yükseliş eğilimli) ve kısa (düşüş eğilimli) tüccarlar arasında dönemsel bir ödeme; yüksek oranlar uzunların kısaya ödediğini, aşırı yükseliş bahsi olduğunu gösterir."
+    },
+    {
+      "term": "Sıcak Cüzdan",
+      "definition": "Kripto para varlıklarının borsa veya çevrimiçi hizmetin hızlı erişim ve ticaret için tuttuğu bir depolama yöntemi; çevrimdışı depolamadan daha uygun ama hack'e karşı daha savunmasızdır."
+    },
+    {
+      "term": "Uzun/Kısa Oranı",
+      "definition": "Uzun (fiyatın yükseleceğine bahis) pozisyonları kısa (fiyatın düşeceğine bahis) pozisyonlarla karşılaştıran bir ölçü; 1'den yüksek bir oran daha fazla tüccarın yükseliş eğilimli olduğunu anlamına gelir."
+    },
+    {
+      "term": "Mark Fiyatı",
+      "definition": "Daimi vadeli işlem sözleşmelerinde finans ödemelerini ve kar/zarar hesaplamak için kullanılan referans fiyat; genellikle son işlem fiyatından biraz farklıdır."
+    },
+    {
+      "term": "Pazar Genişliği",
+      "definition": "Belirli bir günde piyasanın kaç varlığının yükselmesine karşı kaç tanesinin düştüğünün yüzdesi; 50/50'ye yakın bir bölünme kararsızlığı gösterir."
+    },
+    {
+      "term": "Açık Pozisyon (OI)",
+      "definition": "Piyasadaki tüm açık (kapatılmamış) uzun ve kısa pozisyonların toplam değeri; artan OI tüccarların pozisyon inşa ettiğini, düşen OI çıkış yaptığını anlamına gelir."
+    },
+    {
+      "term": "Açık Pozisyon Değişimi",
+      "definition": "Belirli bir dönemde toplam açık pozisyonun yüzde olarak artması veya azalması; pozitif kapatılandan daha fazla yeni pozisyon açıldığını anlamına gelir."
+    },
+    {
+      "term": "Daimi Vadeli İşlem Sözleşmesi (perps)",
+      "definition": "Bir varlığın spot fiyatını takip eden ancak tüccarların kaldıraç kullanmasına izin veren bir türev sözleşmesi; süresiz tutulabilir (süresi dolan vadeli işlemler aksine)."
+    },
+    {
+      "term": "Alıcı/Satıcı Oranı",
+      "definition": "Agresif alımların agresif satışlarla karşılaştırılması; 1'den yüksek daha fazla pazar alım emrini (yükseliş eğilimi) anlamına gelir, 1'den düşük daha fazla pazar satış emrini (düşüş eğilimi) anlamına gelir."
+    },
+    {
+      "term": "Hacim",
+      "definition": "Belirli bir dönemde piyasada gerçekleştirilen tüm işlemlerin toplam değeri; daha yüksek hacim daha fazla likidite ve ikna anlamına gelir."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "5584b0f4c8b4d251"
+}
