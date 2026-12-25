@@ -1,0 +1,247 @@
+{
+  "oneLine": "Bitcoin ve Ethereum sırasıyla 24 Aralık'ta yaklaşık %4,5 ve %2,3 oranında yükseldi. ABD-Çin ticaret anlaşmasının devamı ve kurumsal benimseme sinyalleriyle desteklenen geniş pazar gücü ralliye yol açtı; ancak yoğun long pozisyonlama rallinin kaldıracını artırdı.",
+  "caveman": "Bitcoin ve Ethereum, en büyük iki kripto para, 24 Aralık'ta her ikisi de yükseldi. Bitcoin yaklaşık %4,5 sıçradı, Ethereum ise %2,3 arttı. Ana sebep: ülkeler (ABD ve Çin) ticaret anlaşmasını sürdürmeye ve savaş başlatmamaya karar verdiler, bu da herkesin alışveriş yapmasına istekliliğini artırdı. Hemen hemen tüm küçük kripto paralar yükseldi - 100'den 77'si yükselmişti. Birçok tüccar fiyat artışına bahis oynamak için borç almıştı, bu yüzden o gün para kazandılar. Ancak BTW adlı küçük bir kripto para %22 düştü ve bunu açıklayan açık bir neden yoktu. Genel olarak kripto sahipleri için iyi bir gündü, ama ağır borçla bahis yapan tüccarlar fiyatlar aniden düşerse mevduatlarını kaybetme konusunda endişeli olabilir.",
+  "priceVolumeSummary": "Bitcoin ve Ethereum fiyatları beş ana mekanızda yakından hizalandı. Binance hacim alanında hakim durumda: Bitcoin vadeli işlemlerinde 14,6 milyar dolar ve Ethereum'da 9,2 milyar dolar, bunu OKX (sırasıyla 8,8 milyar ve 7,3 milyar dolar) takip etti.",
+  "positioningSummary": "Bitcoin finansmanı long tüccarlarına yıllık %9,61 ödedi. Açık ilgi %3,21 arttı - tüccarların fiyatların yükselmeye devam edeceğine çok güvendiğini ve bahislerini artırmaya devam ettiklerini gösteriyor. Binance'de long-to-short oranı 2,5:1 lehine ve en büyük tüccarlar 2,27:1 ile daha da aşırıydı. Ethereum de benzer boğa yanlısı eğilim gösterdi (tüm tüccarlar için 2,06:1 long, en büyükleri için 2,04:1) ama finansman hafifti (yıllık %0,787). Binance'nin tam pazarında, tüm perpetual'ların %77'si gün içinde yükselmişti - bu birkaç coinde yoğunlaşmak yerine çok geniş bir kuvveti gösteriyor. Bitcoin taker satın-satış oranı 1,00'da neredeyse tarafsızdı, Ethereum ise 0,987'de hafif satıcı yanlısıydı.",
+  "stocksSummary": "Asya pazarları 24 Aralık'ta karışık sonuçlar gösterdi. Güney Kore'nin Samsung Electronics %1,79 yükseldi, LG Electronics %2,16 düştü ve SK Hynix temelde değişmedi - kripto gücüne rağmen sektör ihtiyatı işareti. Hong Kong'un MiniMax %2,1 sıçradı ama Zhipu AI %0,9 düştü. Çin'in Unitree Robotics %7,18 arttı, muhtemelen devam eden küresel yapay zeka coşkusunu yansıtıyor. Yariiletken sektörü zayıflığı (değişmedi veya hafif düştü) çip hisse senetlerinin daha geniş ralliye rağmen hala sinirli olduğunu gösteriyor. ABD hisse senetleri mütevazı yükselişte: S&P 500 +%0,79, Nasdaq +%0,61.",
+  "movers": [
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "Açık bir neden olmaksızın %22,38 düştü; geniş pazar gücüne rağmen düştü.",
+      "hasCause": false
+    },
+    {
+      "symbol": "4USDT",
+      "explanation": "Açık bir neden olmaksızın %21,52 yükseldi; düşük bilgi akışına rağmen günün en büyük kazançlarından biri.",
+      "hasCause": false
+    },
+    {
+      "symbol": "GALAUSDT",
+      "explanation": "Açık bir neden olmaksızın %20,66 yükseldi; bağlantısız hamlemesine rağmen küçük hacim.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin ve Asya hisse senetleri ABD-Çin ticaret anlaşmasından Noel sevinci buluyor",
+        "what": "ABD ve Çin ticaret anlaşmasını altı ay uzattılar, tarife tırmanışı endişelerini azalttılar. Bu jeopolitik rahatlama küresel risk duygusunu iyileştirdi ve Bitcoin ile Asya öz sermayesini yukarı çekti çünkü yatırımcılar daha riskli varlıklara yöneldiler.",
+        "coins": "Bitcoin, daha geniş pazar",
+        "timeUTC": "2026-12-24 ~19:30 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+      },
+      {
+        "headline": "Rusya'nın en büyük bankası Sberbank kripto ticaretini başlattı",
+        "what": "Sberbank, Aralık başından beri 40.000'den fazla kripto cüzdan başvurusu aldığı için Bitcoin ve Ethereum ticaretini bankacılık uygulamasında başlattı. Bu, geleneksel bankacılıkta kurumsal benimsemenin büyük bir pazarda hızlandığını gösteriyor.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "2026-12-24 ~16:04 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+      },
+      {
+        "headline": "ABD Hazinesi istikrarlı para birimleri için devlet gözetimi kurallarını sonuçlandırdı",
+        "what": "Hazine, federal inceleme sırasında devlet tarafından lisanslı istikrarlı para birimi ihraççılarının 12 aya kadar faaliyet görmesine izin veren düzenlemeleri sonuçlandırdı. Bu düzenleyici netlik istikrarlı para birimlerini işleten platformlar için belirsizliği ortadan kaldırıyor.",
+        "coins": "İstikrarlı para birimleri (USDC, USDT, vb.)",
+        "timeUTC": "2026-12-24 ~09:03 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "ABD Hazinesi istikrarlı para birimleri için devlet gözetimi kurallarını sonuçlandırdı",
+          "what": "Hazine, federal inceleme sırasında devlet tarafından lisanslı istikrarlı para birimi ihraççılarının 12 aya kadar faaliyet görmesine izin veren düzenlemeleri sonuçlandırdı. Bu düzenleyici netlik istikrarlı para birimlerini işleten platformlar için belirsizliği ortadan kaldırıyor.",
+          "coins": "İstikrarlı para birimleri (USDC, USDT, vb.)",
+          "timeUTC": "2026-12-24 ~09:03 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+        },
+        {
+          "headline": "İngiltere Bitcoin sahipleri Aral. 31 sonrasında ticaret ve para çekme gecikmeleriyle karşılaşabilir",
+          "what": "Eksik vergi beyanları 31 Aralık'tan sonra İngiltere müşterileri için Bitcoin satışlarını veya para çekişlerini geciktirebilir; ancak belgelerini borsalarına sağlayan müşteriler etkilenmeyecektir.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-24 ~12:34 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+        },
+        {
+          "headline": "Ankete katılan Güney Kore bankalarının ve brokerlerin %70'inden fazlası istikrarlı para birimi anlaşmalarına göz dikti",
+          "what": "Kore Merkez Bankası tarafından yapılan anket, katılımcıların %70'inden fazlasının istikrarlı para birimi hizmetleri sunmayı veya ortaklık yapmayı planladığını ve yaklaşık %40'ının kripto borsalarında hisse yatırımlarını artırmayı planladığını bulmuştur. Büyük bir Asya pazarında kurumsal momentumu gösteriyor.",
+          "coins": "İstikrarlı para birimleri",
+          "timeUTC": "2026-12-24 ~09:00 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "XRP ve SOL 2026'da altcoin ETF akışlarına hakim oldu, ZEC ve HYPE yeni adaylar olarak ortaya çıktı",
+          "what": "Yıl sonu incelemesi, altcoin ETF'lerinin 2026'da güçlü yatırımcı talebini çektiğini gösteriyor. XRP ve SOL para giriş akışlarına öncülük ederken, ZEC ve HYPE gibi gelişmekte olan ürünler daha kısa ticaret geçmişlerine rağmen çekiş kazandı.",
+          "coins": "XRP, Solana (SOL), Zcash (ZEC)",
+          "timeUTC": "2026-12-24 ~14:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+        },
+        {
+          "headline": "Grayscale'in Ethereum ETF'si ETH enflasyonuna ayak uydurmak için hemen hemen iki katı bahis verim getirisi gerekli",
+          "what": "Analiz, Grayscale'in büyük Ethereum ETF'sinin (ETHE) Ethereum'un yıllık arz büyümesine ayak uydurmak için %5,45 brüt verime ihtiyaç duyacağını gösteriyor; bu Grayscale Mini için yalnızca %1,26 ile karşılaştırılır. Ücret ve ürün yapı farklarını vurgular.",
+          "coins": "Ethereum",
+          "timeUTC": "2026-12-24 ~03:34 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Rusya'nın en büyük bankası Sberbank kripto ticaretini başlattı",
+          "what": "Sberbank, Aralık başından beri 40.000'den fazla kripto cüzdan başvurusu aldığı için Bitcoin ve Ethereum ticaretini bankacılık uygulamasında başlattı. Bu, geleneksel bankacılıkta kurumsal benimsemenin büyük bir pazarda hızlandığını gösteriyor.",
+          "coins": "Bitcoin, Ethereum",
+          "timeUTC": "2026-12-24 ~16:04 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+        },
+        {
+          "headline": "XRP ETF bölünmesi 10'dan az hisse içeren yatırımcıları nakite çevirebilir",
+          "what": "XRPI ETF, 1-10 ters bölünmeyi yürütecek ve brokerler kısmi payları tasfiye edecektir. Bu, küçük perakende yatırımcıların pozisyonlarını etkileyebilir.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-24 ~14:27 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+        },
+        {
+          "headline": "Ondo Finance ve Mizuho ortağı Japon ETF'lerinin tokenizasyonunu keşfetmek için ortaklık kurdu",
+          "what": "Ondo Finance ve Mizuho Bank ortağı, Japon ETF'lerini tokenize etmeyi keşfetmek için ortaklık açıkladılar. Bu, kurum derecesi kripto altyapısını Asya pazarlarına genişletiyorlar.",
+          "coins": "Tokenize edilmiş menkul değerler",
+          "timeUTC": "2026-12-24 ~11:18 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Butter Network kullanıcılarını token onaylarını iptal etmeye çağırırken exploit kayıpları 3 milyon doları aştı",
+          "what": "Butter Network'teki akıllı sözleşme exploitasyonu kullanıcı cüzdanlarından yaklaşık 3,2 milyon doları drene etti. Takım, kullanıcıların ek kayıpları önlemek için token onaylarını iptal etmelerini uyarıyor.",
+          "coins": "Butter Network jetonları",
+          "timeUTC": "2026-12-24 ~07:45 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million"
+        },
+        {
+          "headline": "Evernode hack sonrası kapatılıp yeniden açılmak üzere",
+          "what": "Evernode, bir hack sonrası kapatılacağını ve yeniden başlatılacağını açıkladı. Akıllı sözleşmeler acil durdurma işlevine sahip değil, tam kapatılmayı zorunlu kılıyor. Takım, kullanıcıları EVR jetonları satın almamalarını uyarıyor.",
+          "coins": "Evernode (EVR)",
+          "timeUTC": "2026-12-24 ~08:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+        },
+        {
+          "headline": "Singapur polisi, Tether 6 saatte çalınan kripto para 3,8 milyon doları kurtardı",
+          "what": "Singapur kolluk kuvvetleri ve Tether bir olayın 6 saati içinde çalınan kripto para birimleri 3,8 milyon doları kurtarmak için birlikte çalıştılar. Tether, 2026 boyunca 3,7 milyardan fazla yasadışı varlık dondurmuştur.",
+          "coins": "Çeşitli (kurtarma hikayesi)",
+          "timeUTC": "2026-12-24 ~05:00 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "Bitcoin ve Asya hisse senetleri ABD-Çin ticaret anlaşmasından Noel sevinci buluyor",
+          "what": "ABD ve Çin ticaret anlaşmasını altı ay uzattılar, tarife tırmanışı endişelerini azalttılar. Bu jeopolitik rahatlama küresel risk duygusunu iyileştirdi ve Bitcoin ile Asya öz sermayesini yukarı çekti çünkü yatırımcılar daha riskli varlıklara yöneldiler.",
+          "coins": "Bitcoin, daha geniş pazar",
+          "timeUTC": "2026-12-24 ~19:30 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Minutes for December 2026 (Wed 30 Dec, 19:00 UTC)",
+      "typicalReaction": "FOMC dakikaları tipik olarak Merkez Bankası'nın devam eden oran artışlarını (genellikle kripto için düşüş yönlü) veya duraklamaya işaret etmesine dayanarak volatilite tetikler (genellikle kripto için yükseliş yönlü). Yüksek etki olayı."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Yıllık Oranı",
+      "definition": "Gerçek ölçülen dönem daha kısa olsa bile yıllık yüzde olarak ifade edilir; örneğin, 8 saatlik bir finansman oranı aynı oran devam ettirse yıllık maliyetleri göstermek için 365 gün ile çarpılır"
+    },
+    {
+      "term": "Bitcoin",
+      "definition": "2009'da oluşturulmuş ilk ve en büyük kripto para birimi; merkezi bir otoriteye dayanmayan eşler arası ağda çalışan merkezi olmayan dijital para birimi"
+    },
+    {
+      "term": "Pazar Genişliği",
+      "definition": "Belirli bir günde bir pazarın varlıklarının yükselen ve düşenlere göre yüzde oranı; yüksek genişlik (örneğin %77 yükseliş) pazarda geniş bir kuvveti işaret eder; düşük genişlik zayıflığın birkaç varlığa yoğunlaştığını gösterir"
+    },
+    {
+      "term": "DeFi (Merkezi Olmayan Finans)",
+      "definition": "Bankalar gibi geleneksel aracılar olmaksızın blokzincirler üzerinde inşa edilmiş finansal hizmetler; borç verme, borçlanma ve ticaret platformlarını içerir"
+    },
+    {
+      "term": "Ethereum",
+      "definition": "2015'te oluşturulmuş, programlanabilir uygulamalar ve akıllı sözleşmelere izin veren blokzincir platformu; ETH onun yerel jetonudur"
+    },
+    {
+      "term": "Exploit (İstismar)",
+      "definition": "Akıllı bir sözleşmeye veya sisteme saldırmak, fonları çalmak veya yanlış kullanmak için kullanılan bir yöntem; tipik olarak koddaki öngörülmemiş hatalardan yararlanır"
+    },
+    {
+      "term": "Borsa Yatırım Fonu (ETF)",
+      "definition": "Bitcoin veya Ethereum gibi bir varlığı elinde tutan ve bir hisse senedi gibi borsada işlem gören fon, perakende yatırımcıların varlığa doğrudan sahip olmak veya saklama yapmadan erişim sağlamasını sağlar"
+    },
+    {
+      "term": "Finansman Oranı",
+      "definition": "Kalıcı vadeli işlem sözleşmelerinde tüccarlar arasında ödenen periyodik faiz oranı; pozitif oranlar long (boğa) tüccarlarını ödüllendirir, negatif oranlar short (ayı) tüccarlarını ödüllendirir; pazar konsensüsü fiyat yönünü gösterir"
+    },
+    {
+      "term": "Long (Yükseliş Pozisyonu)",
+      "definition": "Bir varlığın fiyatının yükseleceğine yapılan bahis; 'long almak' satın almak veya tutmak anlamına gelir, daha yüksek bir fiyattan satmayı umut ederek"
+    },
+    {
+      "term": "Long/Short Oranı",
+      "definition": "Fiyat artışına bahis yapan tüccarlar (long) ile azalışa bahis yapanlar (short) arasındaki oran; 2,5:1 oranı, fiyat düşüşe bahis yapan her tüccar için 2,5 tüccarın fiyat artışına bahis yaptığını anlamına gelir, boğa yanlısı pazar konsensüsünü gösterir"
+    },
+    {
+      "term": "İşaret Fiyatı",
+      "definition": "Kalıcı vadeli işlem sözleşmelerinde bir varlığın mevcut ticaret fiyatı; açık pozisyonların değerini hesaplamak ve tüccarların ne zaman tasfiye olacaklarını belirlemek için kullanılır"
+    },
+    {
+      "term": "Açık İlgi",
+      "definition": "Kapatılmamış kalıcı vadeli işlem sözleşmelerinin toplam değeri; artan açık ilgi tüccarların bahislerini artırdığını anlamına gelir; düşen açık ilgi tüccarların pozisyonlarını kapatıp kaldıracı azalttığını anlamına gelir"
+    },
+    {
+      "term": "Açık İlgi Değişikliği",
+      "definition": "Belirli bir süre içinde açık ilgideki yüzde artış veya azalış; artış artan tüccar kaldıracını, azalış kaldıracı azaltmayı gösterir"
+    },
+    {
+      "term": "Kalıcı Vadeli İşlemler",
+      "definition": "Son kullanma tarihi olmayan kalıcı vadeli işlem sözleşmeleri, tüccarların belirsiz bir şekilde kaldıraçlı bahisler tutmasına izin verir (spesifik bir tarihte sona eren geleneksel vadeli işlemlerin aksine)"
+    },
+    {
+      "term": "Short (Düşüş Pozisyonu)",
+      "definition": "Bir varlığın fiyatının düşeceğine yapılan bahis; 'short almak' ödünç alıp satmak anlamına gelir, daha düşük bir fiyattan geri satın almayı ve farkı tutmayı umarak"
+    },
+    {
+      "term": "Akıllı Sözleşme",
+      "definition": "Blokzincirde koşullar yerine getirildiğinde otomatik olarak çalışan kendi kendini yürüten kod; DeFi uygulamalarına güç verir ancak exploitasyona izin veren hatalar içerebilir"
+    },
+    {
+      "term": "İstikrarlı Para Birimi",
+      "definition": "Tipik olarak ABD doları olmak üzere bir referansa göreli istikrarlı bir değeri korumak için tasarlanmış kripto para birimi (örnekler: USDC, USDT); kripto ve geleneksel para birimi arasında bir köprü sağlar"
+    },
+    {
+      "term": "Taker Satın/Satış Oranı",
+      "definition": "Ticaret agresivitesinin ölçümü; 1,0'dan büyük daha fazla pazar satıcı satın alma anlamına gelir (boğa baskısı ve agresif satın alma), 1,0'dan az daha fazla satış anlamına gelir (ayı baskısı ve agresif satış)"
+    },
+    {
+      "term": "En Büyük Tüccar Long/Short Oranı",
+      "definition": "Bir borsadaki en büyük tüccarlar arasındaki long-to-short oranı; genellikle hesap seviyesi oranlarından daha tahmin edici çünkü en büyük paranın ne bahis yaptığını gösterir"
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "cf986884d2ca08e5"
+}

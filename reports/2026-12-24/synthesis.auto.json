@@ -1,0 +1,246 @@
+{
+  "oneLine": "Bitcoin and Ethereum rallied roughly 4.5% and 2.3% respectively on December 24, with broad market strength driven by US-China trade truce relief and positive institutional adoption signals, though heavy long positioning added leverage to the rally.",
+  "caveman": "Bitcoin and Ethereum, the two biggest cryptocurrencies, both went up on December 24. Bitcoin jumped about 4.5% and Ethereum went up about 2.3%. The main reason: countries (the US and China) decided to keep their trade deal going instead of starting a trade war, which made people everywhere feel better about buying things. Almost all smaller cryptocurrencies went up too — 77 out of 100 were higher. Many traders had borrowed money to bet on prices going up, so they made money that day. But one small cryptocurrency called BTW dropped 22%, and there was no clear reason why. Overall it was a good day for crypto owners, though traders who borrowed heavily to bet might have worried about losing deposits if prices suddenly fell.",
+  "priceVolumeSummary": "Bitcoin and Ethereum prices aligned tightly across all five major venues, with Binance dominating volume: $14.6 billion in Bitcoin futures and $9.2 billion in Ethereum, followed by OKX ($8.8B and $7.3B respectively).",
+  "positioningSummary": "Bitcoin funding paid long traders 9.61% annualized, with open interest growing 3.21% — indicating traders were very confident prices would keep rising and kept adding to their bets. The long-to-short ratio was heavily skewed long at 2.5:1 on Binance, and the largest traders were even more extreme at 2.27:1. Ethereum showed similar bullish bias (2.06:1 long for all traders, 2.04:1 for the largest) but lighter funding at 0.787% annualized. Across Binance's full market, 77% of all perpetuals were up for the day — showing very broad strength rather than concentration in a few coins. Bitcoin taker buy-to-sell was nearly neutral at 1.00, while Ethereum tilted slightly toward sellers at 0.987.",
+  "stocksSummary": "Asian markets on December 24 showed mixed results. Korea's Samsung Electronics rose 1.79% while LG Electronics fell 2.16% and SK Hynix was essentially flat — a sign of sector caution despite crypto strength. Hong Kong's MiniMax jumped 2.1% but Zhipu AI fell 0.9%. China's Unitree Robotics surged 7.18%, likely reflecting ongoing global AI enthusiasm. The semiconductor sector weakness (unchanged to slightly down) suggests chip stocks are still nervous despite the broader rally. US equities were modestly up: S&P 500 +0.79%, Nasdaq +0.61%.",
+  "movers": [
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "Fell 22.38% with no clear public cause; fell despite broad market strength.",
+      "hasCause": false
+    },
+    {
+      "symbol": "4USDT",
+      "explanation": "Rose 21.52% with no clear public cause; one of the day's biggest gainers despite low information flow.",
+      "hasCause": false
+    },
+    {
+      "symbol": "GALAUSDT",
+      "explanation": "Rose 20.66% with no clear public cause; small volume despite outsized move.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+        "what": "The US and China extended their trade truce by six months, easing fears of tariff escalation. This geopolitical relief improved risk sentiment globally, lifting Bitcoin and Asian equities together as investors rotated into riskier assets.",
+        "coins": "Bitcoin, broader market",
+        "timeUTC": "2026-12-24 ~19:30 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+      },
+      {
+        "headline": "Russia's largest bank Sberbank rolls out crypto trading",
+        "what": "Sberbank launched Bitcoin and Ethereum trading in its banking app after receiving over 40,000 crypto wallet applications since early December. This signals institutional adoption in traditional banking is accelerating in a major market.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "2026-12-24 ~16:04 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+      },
+      {
+        "headline": "US Treasury finalizes rules for state oversight of stablecoins",
+        "what": "The Treasury finalized regulations allowing state-licensed stablecoin issuers to operate for up to 12 months during federal review. This regulatory clarity removes uncertainty for platforms operating stablecoins.",
+        "coins": "Stablecoins (USDC, USDT, etc.)",
+        "timeUTC": "2026-12-24 ~09:03 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "US Treasury finalizes rules for state oversight of stablecoins",
+          "what": "The Treasury finalized regulations allowing state-licensed stablecoin issuers to operate for up to 12 months during federal review. This regulatory clarity removes uncertainty for platforms operating stablecoins.",
+          "coins": "Stablecoins (USDC, USDT, etc.)",
+          "timeUTC": "2026-12-24 ~09:03 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+        },
+        {
+          "headline": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+          "what": "Missing tax declarations could delay Bitcoin sales or withdrawals for UK customers after year-end, though customers who provided documentation to their exchanges should be unaffected.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-24 ~12:34 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+        },
+        {
+          "headline": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+          "what": "A Bank of Korea survey found over 70% of respondents planned to offer or partner with stablecoin services, and around 40% planned to increase equity investments in crypto exchanges. Shows institutional momentum in a major Asian market.",
+          "coins": "Stablecoins",
+          "timeUTC": "2026-12-24 ~09:00 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+          "what": "Year-end review shows altcoin ETFs attracted strong investor demand in 2026, with XRP and SOL leading inflows, while emerging products like ZEC and HYPE gained traction despite shorter trading histories.",
+          "coins": "XRP, Solana (SOL), Zcash (ZEC)",
+          "timeUTC": "2026-12-24 ~14:34 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+        },
+        {
+          "headline": "Grayscale's Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+          "what": "Analysis shows Grayscale's large Ethereum ETF (ETHE) would need a 5.45% gross yield to match Ethereum's annual supply growth, compared to only 1.26% for Grayscale Mini. Highlights fee and product structure differences.",
+          "coins": "Ethereum",
+          "timeUTC": "2026-12-24 ~03:34 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Russia's largest bank Sberbank rolls out crypto trading",
+          "what": "Sberbank launched Bitcoin and Ethereum trading in its banking app after receiving over 40,000 crypto wallet applications since early December. This signals institutional adoption in traditional banking is accelerating in a major market.",
+          "coins": "Bitcoin, Ethereum",
+          "timeUTC": "2026-12-24 ~16:04 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live"
+        },
+        {
+          "headline": "XRP ETF split could cash out investors with fewer than 10 shares",
+          "what": "The XRPI ETF will execute a 1-for-10 reverse split, with brokers handling redemption of fractional shares. This could affect small retail investors' positions.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-24 ~14:27 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+        },
+        {
+          "headline": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+          "what": "Ondo Finance and a Mizuho Bank affiliate announced plans to explore tokenizing Japanese ETFs, expanding institutional-grade crypto infrastructure into Asian markets.",
+          "coins": "Tokenized securities",
+          "timeUTC": "2026-12-24 ~11:18 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+          "what": "A smart contract exploit in Butter Network drained approximately $3.2 million from user wallets. The team is warning users to revoke token approvals to prevent additional loss.",
+          "coins": "Butter Network tokens",
+          "timeUTC": "2026-12-24 ~07:45 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million"
+        },
+        {
+          "headline": "Evernode to shut down and relaunch after hack",
+          "what": "Evernode announced it will shut down and relaunch after a hack. The smart contracts lack an emergency pause function, forcing a full shutdown. The team warns users not to buy EVR tokens.",
+          "coins": "Evernode (EVR)",
+          "timeUTC": "2026-12-24 ~08:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr"
+        },
+        {
+          "headline": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+          "what": "Singapore law enforcement and Tether worked together to recover $3.8 million in stolen cryptocurrency within 6 hours of an incident. Tether has frozen over $3.7 billion in illicit assets during 2026 overall.",
+          "coins": "Various (recovery story)",
+          "timeUTC": "2026-12-24 ~05:00 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+          "what": "The US and China extended their trade truce by six months, easing fears of tariff escalation. This geopolitical relief improved risk sentiment globally, lifting Bitcoin and Asian equities together as investors rotated into riskier assets.",
+          "coins": "Bitcoin, broader market",
+          "timeUTC": "2026-12-24 ~19:30 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Minutes for December 2026 (Wed 30 Dec, 19:00 UTC)",
+      "typicalReaction": "FOMC minutes typically trigger volatility based on whether the Federal Reserve signals continued rate hikes (usually bearish for crypto) or hints at pausing (usually bullish). High-impact event."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annualized",
+      "definition": "Expressed as a yearly percentage rate, even if the actual period measured is shorter; for example, an 8-hour funding rate is multiplied by 365 days to show what yearly costs would total if the same rate continued"
+    },
+    {
+      "term": "Bitcoin",
+      "definition": "The first and largest cryptocurrency, created in 2009; a decentralized digital currency that operates on a peer-to-peer network without central authority"
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of a market's assets that move up versus down on a given day; high breadth (77% up, for example) signals broad strength across the market; low breadth suggests weakness is concentrated in a few assets"
+    },
+    {
+      "term": "DeFi (Decentralized Finance)",
+      "definition": "Financial services built on blockchains without traditional intermediaries like banks; includes lending, borrowing, and trading platforms"
+    },
+    {
+      "term": "Ethereum",
+      "definition": "A blockchain platform created in 2015 that allows programmable applications and smart contracts; ETH is its native token"
+    },
+    {
+      "term": "Exploit",
+      "definition": "A method used to attack a smart contract or system to steal or misuse funds; typically takes advantage of unforeseen bugs in code"
+    },
+    {
+      "term": "Exchange-traded fund (ETF)",
+      "definition": "A fund that holds an asset (like Bitcoin or Ethereum) and trades on an exchange like a stock, allowing retail investors to gain exposure without directly owning or custodying the asset"
+    },
+    {
+      "term": "Funding rate",
+      "definition": "The periodic interest rate paid between traders in perpetual futures contracts; positive rates reward long (bullish) traders, negative rates reward short (bearish) traders; indicates market consensus on price direction"
+    },
+    {
+      "term": "Long",
+      "definition": "A bet that an asset's price will rise; 'going long' means buying or holding, hoping to sell at a higher price"
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders betting on price increases (long) versus decreases (short); a 2.5:1 ratio means for every trader betting down, 2.5 traders bet up, indicating a bullish market consensus"
+    },
+    {
+      "term": "Mark price",
+      "definition": "The current trading price of an asset in perpetual futures contracts; used to calculate the value of open positions and when traders get liquidated"
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total value of unsettled perpetual futures contracts; rising open interest means traders are increasing their bets; falling open interest means traders are closing positions and de-leveraging"
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage increase or decrease in open interest over a time period; a rise indicates growing trader leverage, a decline indicates de-leveraging"
+    },
+    {
+      "term": "Perpetuals",
+      "definition": "Perpetual futures contracts that have no expiration date, allowing traders to hold leveraged bets indefinitely (unlike traditional futures which expire on a specific date)"
+    },
+    {
+      "term": "Short",
+      "definition": "A bet that an asset's price will fall; 'going short' means borrowing and selling, hoping to buy back at a lower price and keep the difference"
+    },
+    {
+      "term": "Smart contract",
+      "definition": "Self-executing code on a blockchain that runs automatically when conditions are met; powers DeFi applications but can contain bugs that allow exploits"
+    },
+    {
+      "term": "Stablecoin",
+      "definition": "A cryptocurrency designed to maintain a stable value relative to a reference, usually the US dollar (examples: USDC, USDT); provides a bridge between crypto and traditional currency"
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of trading aggression; above 1.0 means more market-taker buying (bullish pressure and aggressive buying), below 1.0 means more selling (bearish pressure and aggressive selling)"
+    },
+    {
+      "term": "Top trader long/short ratio",
+      "definition": "The long-to-short ratio among the largest traders on an exchange; often more predictive than account-level ratios as it shows what the biggest money is betting"
+    }
+  ],
+  "_source": "cli"
+}

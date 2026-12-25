@@ -1,12 +1,12 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-25T00:02:05.880Z",
+  "generatedAt": "2026-12-25T01:09:29.042Z",
   "count": 191,
   "counts": {
     "total": 191,
     "market": 104,
     "divergence": 87,
-    "degraded": 1
+    "degraded": 0
   },
   "latest": "2026-12-24",
   "reports": [
@@ -21,9 +21,9 @@
         "BTC": 4.563120006463152,
         "ETH": 2.268630497053607
       },
-      "marketSummary": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "newsCount": 0,
+      "marketSummary": "Bitcoin and Ethereum rallied roughly 4.5% and 2.3% respectively on December 24, with broad market strength driven by US-China trade truce relief and positive institutional adoption signals, though heavy long positioning added leverage to the rally.",
+      "oneLine": "Bitcoin and Ethereum rallied roughly 4.5% and 2.3% respectively on December 24, with broad market strength driven by US-China trade truce relief and positive institutional adoption signals, though heavy long positioning added leverage to the rally.",
+      "newsCount": 15,
       "topMover": {
         "symbol": "BTWUSDT",
         "chgPct": -22.37774174276692
@@ -36,14 +36,12 @@
         "Gate"
       ],
       "languages": [
-        "en"
+        "en",
+        "tr",
+        "zh"
       ],
-      "status": "degraded",
-      "degradedReasons": [
-        "narrative fell back to data-only (CLI-only backend)",
-        "tr report unavailable",
-        "zh report unavailable"
-      ],
+      "status": "ok",
+      "degradedReasons": [],
       "flagged": [],
       "files": {
         "html": "reports/2026-12-24/summary_2026-12-24.html",
