@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-25T01:09:29.042Z",
-  "count": 191,
+  "generatedAt": "2026-12-26T00:06:46.579Z",
+  "count": 192,
   "counts": {
-    "total": 191,
-    "market": 104,
+    "total": 192,
+    "market": 105,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-24",
+  "latest": "2026-12-25",
   "reports": [
+    {
+      "date": "2026-12-25",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": 1.4149456814572812,
+        "ETH": 1.806819638507887
+      },
+      "marketSummary": "Bitcoin and Ethereum gained 1.4–1.8% on Christmas Day 2026 as traders bought the dip after the week's selloff, though a Coinbase exploit and Lido staking breach rattled confidence in custody.",
+      "oneLine": "Bitcoin and Ethereum gained 1.4–1.8% on Christmas Day 2026 as traders bought the dip after the week's selloff, though a Coinbase exploit and Lido staking breach rattled confidence in custody.",
+      "newsCount": 7,
+      "topMover": {
+        "symbol": "ATUSDT",
+        "chgPct": 35.52176917760885
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-25/summary_2026-12-25.html",
+        "pdf": "reports/2026-12-25/summary_2026-12-25.pdf",
+        "md": "reports/2026-12-25/summary_2026-12-25.md"
+      }
+    },
     {
       "date": "2026-12-24",
       "kind": "market",

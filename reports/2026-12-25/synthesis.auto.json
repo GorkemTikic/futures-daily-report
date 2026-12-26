@@ -1,0 +1,191 @@
+{
+  "oneLine": "Bitcoin and Ethereum gained 1.4–1.8% on Christmas Day 2026 as traders bought the dip after the week's selloff, though a Coinbase exploit and Lido staking breach rattled confidence in custody.",
+  "caveman": "Bitcoin went up 1.4% and Ethereum up 1.8% on Christmas Day. Most traders were nervous because the whole market had fallen earlier in the week, so the small gains today felt like people were finally willing to buy again. But overall, only 44 out of every 100 coins went up—most stayed flat or down. The big traders bet that prices would go higher, which sometimes means they expect things to improve. On Christmas Day, though, there was bad news: someone hacked into Coinbase and stole $85 million, though it didn't come from customer accounts. Meanwhile, an Ethereum staking company called Launchnodes had a security breach that knocked out $289 million worth of Ethereum they were managing. These hacks made people more worried. Meanwhile, stock markets in America, Korea, and Hong Kong were closed for Christmas, but stocks in China fell a bit. It was a pretty calm day overall, though people were still nervous.",
+  "priceVolumeSummary": "Bitcoin closed at $49,879, up 1.41%, and Ethereum at $1,588, up 1.81%; all venues tracked closely together. Binance led Bitcoin volume at $11.8 billion while OKX led Ethereum at $5.8 billion.",
+  "positioningSummary": "Bitcoin funding stood at +2.17% annualized, showing traders expected higher prices. Bitcoin's open interest fell 1.06% on Bybit but remained stable across the market. The largest traders held 2.09 times more long positions than shorts, and buying pressure (taker buy/sell ratio 1.017) slightly exceeded selling. Ethereum's funding was stronger at +5.80% annually, with open interest rising 1.62% on Bybit. Its top trader long/short ratio was 1.845. Only 44% of Binance perps were up on the day—a weak recovery despite the gains in Bitcoin and Ethereum. Fear and Greed index held at 15 (Extreme Fear).",
+  "stocksSummary": "US equities, South Korean, and Hong Kong stock markets were closed on Christmas Day. Chinese exchanges traded: Unitree Robotics fell 3.67% and CXMT declined 0.50%. Commodities traded broadly: gold spot price rose 0.005%, while WTI crude climbed 0.445% and silver gained 0.258%.",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "No clear public cause identified; volume concentrated on Binance.",
+      "hasCause": false
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "explanation": "No clear public cause identified; volume concentrated on Binance.",
+      "hasCause": false
+    },
+    {
+      "symbol": "GWEIUSDT",
+      "explanation": "No clear public cause identified; volume concentrated on Binance.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+        "what": "A deposit processing vulnerability on Coinbase exposed $85.6 million in corporate funds on December 25. The stolen assets (primarily USDC) were swapped for ETH and DAI. Coinbase confirmed customer funds were unaffected and said it was working to recover the stolen amount.",
+        "coins": "USDC, ETH, DAI",
+        "timeUTC": "2026-12-25 12:33 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      },
+      {
+        "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "what": "Launchnodes, a staking operator for Lido, disclosed a security breach affecting 1,164 validators holding 185,305 ETH (approximately $289 million). The operators stopped performing their duties two days before the breach was publicly disclosed. A 20-day migration is expected to transfer validators to other staking operators.",
+        "coins": "ETH",
+        "timeUTC": "2026-12-25 15:50 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?amp=&amp;amp="
+      },
+      {
+        "headline": "Bitcoin reaches $50K on Christmas Day, led by ETF inflows and $251M in liquidations",
+        "what": "Bitcoin broke above $50,000 on December 25 for the first time in two weeks, reaching a peak of $50,681 at 07:51 UTC. The move was driven by US spot Bitcoin ETF inflows of $281.7 million on December 24 (Christmas Eve, the last US trading day) and $251.08 million in short liquidations across exchanges.",
+        "coins": "BTC",
+        "timeUTC": "2026-12-25 07:51 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
+          "what": "A deposit processing vulnerability on Coinbase exposed $85.6 million in corporate funds on December 25. The stolen assets (primarily USDC) were swapped for ETH and DAI. Coinbase confirmed customer funds were unaffected and said it was working to recover the stolen amount.",
+          "coins": "USDC, ETH, DAI",
+          "timeUTC": "2026-12-25 12:33 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+        },
+        {
+          "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+          "what": "Launchnodes, a staking operator for Lido, disclosed a security breach affecting 1,164 validators holding 185,305 ETH (approximately $289 million). The operators stopped performing their duties two days before the breach was publicly disclosed. A 20-day migration is expected to transfer validators to other staking operators.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-25 15:50 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?amp=&amp;amp="
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin and Ethereum ETFs draw significant inflows on Christmas Eve as prices stabilize",
+          "what": "US spot Bitcoin ETFs recorded $281.7 million in net inflows on December 24, 2026 (the last US trading day before Christmas), while Ethereum ETFs gained $36.4 million. The inflows reversed earlier weekly outflows and signaled institutional appetite for the dip.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-24 (most recent US trading day)",
+          "source": "KuCoin",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-etf-sees-281-7m-inflows-ethereum-etf-gains-36-4m-on-dec-24"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "XRP community proposes destroying $25 billion of Ripple's escrowed holdings",
+          "what": "An XRP community member published a proposal called 'EscrowBurn' on December 24 to burn 30.8 billion XRP (approximately $25.3 billion) from Ripple's escrow. The proposal would require more than 80% validator support for two weeks to proceed. Voting rules put a January 1 deadline beyond reach, but a later governance change could still allow it to proceed.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-24 (proposal published)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-24",
+    "summary": "Bitcoin ETFs received $281.7 million in net inflows and Ethereum ETFs $36.4 million on December 24, the most recent US trading day. December 25 (Christmas) had no US equities trading.",
+    "source": "KuCoin",
+    "url": "https://www.kucoin.com/news/flash/bitcoin-etf-sees-281-7m-inflows-ethereum-etf-gains-36-4m-on-dec-24"
+  },
+  "calendarNotes": [
+    {
+      "event": "FOMC Minutes December 2026 — Wed 30 Dec, 19:00 UTC",
+      "typicalReaction": "Usually moves risk assets; crypto may react to any hawkish or dovish signals on interest rates"
+    },
+    {
+      "event": "US Initial Jobless Claims — Thu 31 Dec, 13:30 UTC",
+      "typicalReaction": "Economic data can trigger broad market moves; weaker claims tend to lift sentiment"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Annual percentage (annualized)",
+      "definition": "A rate shown as if it stayed the same for a full year. If funding is 2.17% annualized, that is the yearly rate if the current rate continues unchanged."
+    },
+    {
+      "term": "Basis",
+      "definition": "How the daily price candle is calculated. 'UTC-day' means open/close/high/low come from the full 24-hour UTC day (00:00–23:59 UTC). Some venues use different time zones, so they convert."
+    },
+    {
+      "term": "Bitcoin (BTC)",
+      "definition": "The first and largest cryptocurrency; traded as BTCUSDT in dollar-settled futures."
+    },
+    {
+      "term": "Ethereum (ETH)",
+      "definition": "The second-largest cryptocurrency and blockchain platform; traded as ETHUSDT in dollar-settled futures."
+    },
+    {
+      "term": "ETF",
+      "definition": "Exchange-traded fund. A fund that tracks the price of an asset (like Bitcoin) and can be bought or sold on US stock exchanges like a regular stock."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A score from 0 to 100 measuring market sentiment. 0–24 is 'Extreme Fear', 25–44 'Fear', 45–55 'Neutral', 56–74 'Greed', 75–100 'Extreme Greed'. Higher = more euphoria, lower = more panic."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A small payment traders pay each other (usually every 8 hours) to keep futures prices in line with real-world prices. Positive funding means traders betting on price rises are paying; negative means the opposite."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "When a trader's position is closed by force because they ran out of collateral. Triggered when losses grow too large. 'Short liquidations' means traders betting on lower prices lost and were forced to close."
+    },
+    {
+      "term": "Long position",
+      "definition": "A trader's bet that the price will go up. If you buy Bitcoin futures, you are long."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "How many traders are betting up versus down. A ratio of 1.6 means 60% more traders are long (betting up) than short (betting down)."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The price used by the exchange to calculate profits and losses on futures. Usually very close to the real price."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total value of all currently open futures contracts. Rising OI means traders are adding new bets; falling OI means traders are closing bets."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "How much the total open interest went up or down during the day, shown as a percentage."
+    },
+    {
+      "term": "Perpetual futures (perp)",
+      "definition": "A futures contract with no expiration date. It trades continuously and settles in US dollars."
+    },
+    {
+      "term": "Short position",
+      "definition": "A trader's bet that the price will go down. If you sell Bitcoin futures short, you profit if the price falls."
+    },
+    {
+      "term": "Staking",
+      "definition": "Locking up cryptocurrency in a blockchain system to help validate transactions and earn rewards. 'Staking operator' is a company that manages staking for others."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "A measure of aggressive buying versus selling. Above 1 means more aggressive buying (traders hitting the ask); below 1 means more aggressive selling (traders hitting the bid)."
+    },
+    {
+      "term": "Top trader long/short ratio",
+      "definition": "The ratio of long to short positions held by the largest traders on the exchange. Signals what the biggest money is betting on."
+    },
+    {
+      "term": "USD-M (USD-Margined)",
+      "definition": "A type of futures where you put up cash collateral and profits/losses are paid in US dollars."
+    },
+    {
+      "term": "Volume",
+      "definition": "The total value of futures contracts traded during the day, shown in US dollars."
+    }
+  ],
+  "_source": "cli"
+}

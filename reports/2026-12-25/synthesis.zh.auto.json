@@ -1,0 +1,192 @@
+{
+  "oneLine": "2026年圣诞节，比特币和以太坊分别上涨1.4–1.8%，交易者在周初大跌后逢低买入。不过Coinbase遭受黑客攻击和Lido质押服务商安全漏洞动摇了市场对托管安全的信心。",
+  "caveman": "圣诞节这天，比特币上涨1.4%，以太坊上涨1.8%。很多交易者还在紧张，因为本周早些时候整个市场大幅下跌，所以今天的涨幅说明人们开始愿意买入了。但总的来说，只有44种币涨价，大多数币价格没动或下跌。那些大交易者相信价格会升高，这通常意味着他们对市场前景乐观。不过圣诞节这天有坏消息：有人黑了Coinbase，偷了8500万美元，不过不是从客户账户偷的。另外，一个叫Launchnodes的以太坊质押公司遭遇安全漏洞，他们管理的价值2.89亿美元的以太坊受到影响。这些黑客事件让人们更加担心。同时，美国、韩国和香港的股票市场因为圣诞节放假关闭，但中国股票略微下跌。总的来说这一天相对平静，但人们仍然有些紧张。",
+  "priceVolumeSummary": "比特币收盘价49,879美元，上涨1.41%，以太坊收盘价1,588美元，上涨1.81%；各交易所价格走势一致。币安比特币交易量最高，达118亿美元；OKX以太坊交易量领先，达58亿美元。",
+  "positioningSummary": "比特币资金费率为年化+2.17%，表明交易者预期价格上升。比特币在Bybit平台的未平仓头寸下降1.06%，但在整个市场保持稳定。最大的交易者持有的多头头寸是空头的2.09倍，主动买卖比为1.017，表明买盘压力略高于卖盘。以太坊的资金费率更强，达年化+5.80%，在Bybit平台未平仓头寸上升1.62%。其大户多空比达1.845。币安永续合约中只有44%的品种上升——虽然比特币和以太坊上涨，但这个恢复力度还是偏弱。恐惧和贪婪指数维持在15（极度恐惧）。",
+  "stocksSummary": "美国、韩国和香港股市在圣诞节休市。中国股市开盘：宇树科技下跌3.67%，中芯国际下跌0.50%。大宗商品普遍交易：现货黄金上涨0.005%，WTI原油上涨0.445%，白银上涨0.258%。",
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "explanation": "未发现明确的公开原因；交易量集中在币安。",
+      "hasCause": false
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "explanation": "未发现明确的公开原因；交易量集中在币安。",
+      "hasCause": false
+    },
+    {
+      "symbol": "GWEIUSDT",
+      "explanation": "未发现明确的公开原因；交易量集中在币安。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Coinbase遭受8500万美元圣诞节漏洞攻击，2026年加密货币盗窃额接近90亿美元",
+        "what": "Coinbase的充值处理漏洞在12月25日暴露了8560万美元的公司资金。被盗资产（主要是USDC）被兑换成ETH和DAI。Coinbase确认客户资金未受影响，表示正在努力追回被盗资金。",
+        "coins": "USDC, ETH, DAI",
+        "timeUTC": "2026-12-25 12:33 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      },
+      {
+        "headline": "Lido运营商Launchnodes因安全漏洞退出以太坊验证者",
+        "what": "Lido的质押运营商Launchnodes披露安全漏洞影响了1,164个验证者，持有185,305枚ETH（约2.89亿美元）。运营商在漏洞公开披露前两天停止了运营。预计需要20天时间将验证者迁移至其他质押运营商。",
+        "coins": "ETH",
+        "timeUTC": "2026-12-25 15:50 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?amp=&amp;amp="
+      },
+      {
+        "headline": "圣诞节比特币达50K，ETF流入和2.51亿美元爆仓推动",
+        "what": "比特币在12月25日时隔两周再次突破50,000美元，在07:51 UTC达到峰值50,681美元。这一涨幅由美国现货比特币ETF在12月24日（圣诞前夜，美国最后交易日）流入2.817亿美元和各交易所2.5108亿美元的空头爆仓推动。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-25 07:51 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Coinbase遭受8500万美元圣诞节漏洞攻击，2026年加密货币盗窃额接近90亿美元",
+          "what": "Coinbase的充值处理漏洞在12月25日暴露了8560万美元的公司资金。被盗资产（主要是USDC）被兑换成ETH和DAI。Coinbase确认客户资金未受影响，表示正在努力追回被盗资金。",
+          "coins": "USDC, ETH, DAI",
+          "timeUTC": "2026-12-25 12:33 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+        },
+        {
+          "headline": "Lido运营商Launchnodes因安全漏洞退出以太坊验证者",
+          "what": "Lido的质押运营商Launchnodes披露安全漏洞影响了1,164个验证者，持有185,305枚ETH（约2.89亿美元）。运营商在漏洞公开披露前两天停止了运营。预计需要20天时间将验证者迁移至其他质押运营商。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-25 15:50 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?amp=&amp;amp="
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "圣诞前夜比特币和以太坊ETF流入增加，价格趋稳",
+          "what": "美国现货比特币ETF在2026年12月24日（圣诞前最后一个美国交易日）记录净流入2.817亿美元，以太坊ETF流入3640万美元。流入扭转了本周早些时候的资金流出，显示机构投资者对回调的兴趣。",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-24 (most recent US trading day)",
+          "source": "KuCoin",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-etf-sees-281-7m-inflows-ethereum-etf-gains-36-4m-on-dec-24"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "XRP社区提议销毁Ripple托管资产250亿美元",
+          "what": "XRP社区成员在12月24日发布了名为'EscrowBurn'的提议，要销毁Ripple托管的308亿XRP（约253亿美元）。该提议需要超过80%的验证者在两周内支持才能进行。投票规则使1月1日截止日期无法达到，但后续治理变化仍可能允许其进行。",
+          "coins": "XRP",
+          "timeUTC": "2026-12-24 (proposal published)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-24",
+    "summary": "12月24日（最近的美国交易日），比特币ETF净流入2.817亿美元，以太坊ETF流入3640万美元。12月25日（圣诞节）美国股市休市。",
+    "source": "KuCoin",
+    "url": "https://www.kucoin.com/news/flash/bitcoin-etf-sees-281-7m-inflows-ethereum-etf-gains-36-4m-on-dec-24"
+  },
+  "calendarNotes": [
+    {
+      "event": "FOMC Minutes December 2026 — Wed 30 Dec, 19:00 UTC",
+      "typicalReaction": "通常会影响风险资产；加密货币可能对任何鹰派或鸽派的利率信号做出反应"
+    },
+    {
+      "event": "US Initial Jobless Claims — Thu 31 Dec, 13:30 UTC",
+      "typicalReaction": "经济数据可能引发广泛的市场波动；申请数减少通常会提升情绪"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化百分比",
+      "definition": "按照年度计算的利率。如果资金费率为年化2.17%，这是指如果当前费率保持不变一年所得的年度费率。"
+    },
+    {
+      "term": "时间基准",
+      "definition": "日线K线的计算方式。'UTC日'表示开盘价、收盘价、最高价、最低价来自完整的24小时UTC日（00:00–23:59 UTC）。有些交易所使用不同的时区，所以需要进行转换。"
+    },
+    {
+      "term": "比特币（BTC）",
+      "definition": "第一种也是最大的加密货币；在美元结算期货中交易代码为BTCUSDT。"
+    },
+    {
+      "term": "以太坊（ETH）",
+      "definition": "第二大加密货币和区块链平台；在美元结算期货中交易代码为ETHUSDT。"
+    },
+    {
+      "term": "交易所交易基金（ETF）",
+      "definition": "一种追踪资产价格（如比特币）的基金，可以像普通股票一样在美国股票交易所买卖。"
+    },
+    {
+      "term": "恐惧和贪婪指数",
+      "definition": "从0到100的分数，用于衡量市场情绪。0–24为'极度恐惧'，25–44为'恐惧'，45–55为'中性'，56–74为'贪婪'，75–100为'极度贪婪'。分数越高说明市场情绪越乐观，分数越低说明恐慌程度越高。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "交易者之间互相支付的小额费用（通常每8小时结算一次），用于保持期货价格与实际价格一致。正费率意味着看涨的交易者在支付；负费率则相反。"
+    },
+    {
+      "term": "爆仓",
+      "definition": "交易者因保证金不足而被强制平仓。当亏损过大时触发。'空头爆仓'是指做空的交易者亏损被迫平仓。"
+    },
+    {
+      "term": "多头头寸",
+      "definition": "交易者下注价格会上升。如果你买入比特币期货，你就是做多。"
+    },
+    {
+      "term": "多空比",
+      "definition": "看涨交易者和看跌交易者的比例。比例为1.6意味着看涨交易者比看跌交易者多60%。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "交易所用于计算期货盈利和亏损的价格。通常非常接近实际价格。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "当前所有未平仓期货合约的总价值。未平仓头寸增加意味着交易者在增加新头寸；减少意味着交易者在平仓。"
+    },
+    {
+      "term": "未平仓头寸变化",
+      "definition": "交易日内未平仓头寸增减的百分比。"
+    },
+    {
+      "term": "永续合约",
+      "definition": "没有到期日期的期货合约。持续交易，以美元结算。"
+    },
+    {
+      "term": "空头头寸",
+      "definition": "交易者下注价格会下降。如果你做空比特币期货，价格下跌时你会获利。"
+    },
+    {
+      "term": "质押",
+      "definition": "在区块链系统中锁定加密货币以帮助验证交易并获得奖励。'质押运营商'是指为他人管理质押的公司。"
+    },
+    {
+      "term": "主动买卖比",
+      "definition": "主动买入与主动卖出的比例。高于1表示主动买入更多（交易者主动追高）；低于1表示主动卖出更多（交易者主动砸盘）。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所最大交易者的多头头寸与空头头寸的比例。反映大资金的交易方向。"
+    },
+    {
+      "term": "美元保证金",
+      "definition": "一种期货类型，需要用现金作为保证金，盈利和亏损以美元结算。"
+    },
+    {
+      "term": "交易量",
+      "definition": "交易日内期货合约的总成交额，以美元计。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "90a34aeda09f800b"
+}
