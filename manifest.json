@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-26T00:06:46.579Z",
-  "count": 192,
+  "generatedAt": "2026-12-27T00:06:30.560Z",
+  "count": 193,
   "counts": {
-    "total": 192,
-    "market": 105,
+    "total": 193,
+    "market": 106,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-26",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -1.1141184490155922,
+        "ETH": -0.6176065072180115
+      },
+      "marketSummary": "Bitcoin and Ethereum both fell roughly 1% on Saturday amid broad market decline, while two major security breaches—North Korean hackers breaking into Binance and a $86 million Coinbase theft—raised concerns across the industry.",
+      "oneLine": "Bitcoin and Ethereum both fell roughly 1% on Saturday amid broad market decline, while two major security breaches—North Korean hackers breaking into Binance and a $86 million Coinbase theft—raised concerns across the industry.",
+      "newsCount": 7,
+      "topMover": {
+        "symbol": "SKYAIUSDT",
+        "chgPct": 27.690001153269524
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-26/summary_2026-12-26.html",
+        "pdf": "reports/2026-12-26/summary_2026-12-26.pdf",
+        "md": "reports/2026-12-26/summary_2026-12-26.md"
+      }
+    },
     {
       "date": "2026-12-25",
       "kind": "market",

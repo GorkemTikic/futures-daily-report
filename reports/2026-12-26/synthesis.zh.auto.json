@@ -1,0 +1,155 @@
+{
+  "oneLine": "周六比特币和以太坊在市场普遍下滑中各下跌约1%，同时两起重大安全事件——朝鲜黑客入侵币安、Coinbase被盗8600万美元——引发业界担忧。",
+  "caveman": "12月26日周六，比特币和以太坊的价格都下跌了大约1%。那天，加密货币中只有四分之一上升，其他的都下降了，整个市场缩水了5%。虽然价格在下跌，但最大的交易商仍然相信价格会上升而不是下跌。不过有坏消息：黑客从币安偷了63亿美元，朝鲜黑客入侵了币安的电脑，另一个黑客从Coinbase偷了8600万美元。因为这些重大的安全问题，这对加密货币来说是令人担忧的一天，虽然实际价格下跌不大。",
+  "priceVolumeSummary": "比特币在五大交易所收盘价格约$49,323，跌幅一致在1.11%至1.13%；以太坊收盘价格约$1,578，下跌0.62%。币安在两个交易对中领先成交量，比特币永续合约成交量达73亿美元，以太坊达43亿美元。",
+  "positioningSummary": "比特币在币安的资金费率保持正值，年化7.19%，意味着看多者持续向看空者支付费用，尽管Bitget等较小交易所显示负资金费率。比特币未平仓头寸在Bybit上小幅上升0.30%，而以太坊未平仓头寸大幅下跌9.27%，表明以太坊头寸的杠杆在减少。在币安最大的交易商中，比特币多空比为1.96:1（看多占优），以太坊为1.81:1，两者都倾向看多，尽管当天价格下跌。交易者活动显示比特币有略微更强的买盘压力（比率1.02），以太坊略微倾向卖盘（比率0.98）。整体市场走势较弱：币安永续合约中只有23.87%上升。",
+  "stocksSummary": "12月26日周六，所有现货股票市场（美国、韩国、香港、中国）都休市。大宗商品和外汇永续合约显示极少变动：黄金上升0.058%，白银上升0.117%，原油及其他大宗商品基本持平至略微下跌。这些小幅波动反映的是周末盘整，而非市场反应。",
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "上升27.69%，成交量高达4.05亿美元。未发现明确的公开催化剂；该涨幅似乎由散户或投机兴趣驱动。",
+      "hasCause": false
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "explanation": "上升27.61%，成交量达3.06亿美元。报告期内未发现新闻催化剂。",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "下跌17.23%，成交量达1.55亿美元。未发现明确的公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "朝鲜黑客入侵币安高管电脑，另有黑客盗取63亿美元",
+        "what": "朝鲜国家黑客入侵了币安两名高管的电脑，并获取了包括Tether在内其他加密公司的投资者、创始人和员工的敏感数据。这些黑客在另一组织执行63亿美元盗窃前处于活跃状态。这是针对加密产业已知最大的安全漏洞之一。",
+        "coins": "BTC, ETH, all crypto",
+        "timeUTC": "2026-12-26 19:09 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+      },
+      {
+        "headline": "Coinbase在圣诞节遭黑客盗取8600万美元",
+        "what": "Coinbase在12月25日圣诞节的盗窃事件中损失8600万美元——超过该公司上一季度的全部营业收入。链上分析显示提现呈现奇特模式，可能在攻击前数天进行了演练。",
+        "coins": "BTC, ETH, all crypto",
+        "timeUTC": "2026-12-26 18:12 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+      },
+      {
+        "headline": "比特币现货ETF资金流入复苏，贝莱德IBIT空头仓位创纪录",
+        "what": "比特币现货ETF在经历一段时间的资金流出后资金流入回升，贝莱德和富达几乎吸收了周四所有新增资本。然而，贝莱德的IBIT产品面临创纪录的空头仓位，尽管有买入，仍表明机构对此持怀疑态度。",
+        "coins": "BTC",
+        "timeUTC": "2026-12-26 (Thursday Dec 24 activity reported)",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "朝鲜黑客入侵币安高管电脑，另有黑客盗取63亿美元",
+          "what": "朝鲜国家黑客入侵了币安两名高管的电脑，并获取了包括Tether在内其他加密公司的敏感数据。另一黑客组织执行了63亿美元盗窃。",
+          "coins": "BTC, ETH, all crypto",
+          "timeUTC": "2026-12-26 19:09 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+        },
+        {
+          "headline": "Coinbase在圣诞节遭黑客盗取8600万美元",
+          "what": "Coinbase在12月25日的盗窃事件中损失8600万美元——超过上一季度营业收入。链上数据显示提现模式在攻击前数天已进行过。",
+          "coins": "BTC, ETH, all crypto",
+          "timeUTC": "2026-12-26 18:12 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "比特币现货ETF资金流入复苏，贝莱德和富达领导买入",
+          "what": "比特币现货ETF资金流入在停滞后复苏，贝莱德的IBIT和富达产品几乎吸收了周四所有新增资本。但IBIT面临创纪录空头仓位，显示机构投资者存在分歧。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-26 (reporting on Thursday Dec 24 trading)",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "美国加密货币监管2026年回顾：2027年面临的机遇与风险",
+          "what": "2026年美国监管机构推进了稳定币、加密资产托管和交易的规则制定，但国会权力格局的变化给2027年更广泛改革的前景蒙上阴影。",
+          "coins": "USDC, USDT, all crypto",
+          "timeUTC": "2026-12-26 08:00 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Minutes December 2026 (Wednesday, December 30, 19:00 UTC)",
+      "typicalReaction": "美联储会议纪要通常会推动加密货币市场变动；鹰派或鸽派立场可能会改变交易员对包括比特币和以太坊在内风险资产的情绪。"
+    },
+    {
+      "event": "US Initial Jobless Claims (Thursday, December 31, 13:30 UTC)",
+      "typicalReaction": "劳动力市场数据会影响美元强势和风险偏好；低于预期的申请人数可能会支持加密货币等风险资产。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "年化",
+      "definition": "一个费率转换成一整年相当的水平。例如：如果资金费率每8小时为0.9%，年化显示如果这个费率全年保持不变会是多少。"
+    },
+    {
+      "term": "市场宽度",
+      "definition": "交易所上升币种与下跌币种的对比。宽度高（很多币上升）表明市场整体强势；宽度低（很少币上升）表明市场疲弱。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "看多头寸持有者（赌注价格上升的交易员）支付给看空头寸持有者（赌注价格下跌的交易员）的利率。正费率意味着看多支付看空，通常表示看多信心充足。负费率意味着看空支付看多，通常表示看空信心充足。"
+    },
+    {
+      "term": "多头",
+      "definition": "一个赌注，资产价格会上升。如果你建立多头头寸，价格上升时你会获利。"
+    },
+    {
+      "term": "多空比",
+      "definition": "多头交易员数量与空头交易员数量的对比。比率高于1.0表示多头更多；低于1.0表示空头更多。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用于结算永续合约的参考价格。通常是多个交易所价格的平均值，防止交易员操纵价格。"
+    },
+    {
+      "term": "未平仓头寸",
+      "definition": "未平仓永续合约中持有的加密资产总量。未平仓头寸上升表明交易员在增加新头寸；下降表明他们在退出。"
+    },
+    {
+      "term": "永续合约",
+      "definition": "按现在协定的价格买卖加密货币的合约，但没有到期日期。与普通期货不同，永续合约保持开放直到交易员关闭它们。"
+    },
+    {
+      "term": "空头",
+      "definition": "一个赌注，资产价格会下跌。如果你建立空头头寸，价格下跌时你会获利。"
+    },
+    {
+      "term": "交易者买卖比",
+      "definition": "买盘与卖盘压力的衡量。比率高于1.0表示更多积极买入；低于1.0表示更多积极卖出。用于衡量市场情绪。"
+    },
+    {
+      "term": "头部交易员多空比",
+      "definition": "仅在最大交易员中的多空比（不是所有交易员）。很有用因为大交易员的头寸通常先于小交易员变动，可以预示即将的价格走势。"
+    },
+    {
+      "term": "交易所",
+      "definition": "进行加密货币交易的平台。例如：币安、OKX、Bybit、Bitget、Gate。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "957cae66e765e808"
+}
