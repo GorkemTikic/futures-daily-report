@@ -1,16 +1,55 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-27T00:06:30.560Z",
-  "count": 193,
+  "generatedAt": "2026-12-28T00:06:39.747Z",
+  "count": 194,
   "counts": {
-    "total": 193,
-    "market": 106,
+    "total": 194,
+    "market": 107,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-26",
+  "latest": "2026-12-27",
   "head": 500,
   "reports": [
+    {
+      "date": "2026-12-27",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -0.13320546689834895,
+        "ETH": -0.037375362667708835
+      },
+      "marketSummary": "Bitcoin fell 0.15% on extreme fear sentiment (index at 16); mining difficulty dropped 5.9%—2026's first down year—as 73% of altcoins declined and market cap fell 2.9%.",
+      "oneLine": "Bitcoin fell 0.15% on extreme fear sentiment (index at 16); mining difficulty dropped 5.9%—2026's first down year—as 73% of altcoins declined and market cap fell 2.9%.",
+      "newsCount": 6,
+      "topMover": {
+        "symbol": "MAGMAUSDT",
+        "chgPct": 130.9899569583931
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-27/summary_2026-12-27.html",
+        "pdf": "reports/2026-12-27/summary_2026-12-27.pdf",
+        "md": "reports/2026-12-27/summary_2026-12-27.md"
+      }
+    },
     {
       "date": "2026-12-26",
       "kind": "market",

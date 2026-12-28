@@ -1,0 +1,169 @@
+{
+  "oneLine": "Bitcoin fell 0.15% on extreme fear sentiment (index at 16); mining difficulty dropped 5.9%—2026's first down year—as 73% of altcoins declined and market cap fell 2.9%.",
+  "caveman": "Bitcoin dropped a tiny bit today (0.15%), but most other cryptocurrencies fell much harder—73 out of 100 were down. People were very scared (the Fear index hit 16 out of 100, which is extreme). The biggest story is that Bitcoin miners are making less money, so many switched their computers to artificial intelligence work instead. Because fewer miners are working, Bitcoin mining became easier—the difficulty dropped 5.9%. This was the first time all year that mining difficulty went down instead of up. It was a nervous, fearful day.",
+  "priceVolumeSummary": "Bitcoin fell 0.15% to $49,191 with mark prices tightly aligned across all five major exchanges (within 0.02% of each other); Ethereum declined 0.05% to $1,577. Binance led volume with $8.3 billion in Bitcoin perpetual trading, followed by OKX ($4.8B) and Bybit ($3.6B).",
+  "positioningSummary": "Bitcoin's funding rate stood at 3.09% annualized (positive but modest), with an overall long/short ratio of 1.39x indicating moderate bullish bias—yet the largest traders held a 1.95x long ratio, showing concentrated long bets. Ethereum's funding was notably higher at 6.45%, with 1.47x long bias and top traders at 1.74x; Ethereum's open interest grew 1.35% despite near-flat price, suggesting institutional accumulation. Taker buy/sell ratios near 1.0 (Bitcoin 0.99, Ethereum 0.97) reflected neutral pressure with barely perceptible selling. Market breadth was deeply bearish: only 25.7% of Binance perpetuals rose; 73.3% fell. Bitcoin open interest on Bybit fell 2.63%.",
+  "stocksSummary": "Sunday: US equities (NYSE/Nasdaq), Korean (KRX), Hong Kong (HKEX), and Chinese (SSE/SZSE) cash markets remained closed. Binance commodity perpetuals declined broadly in line with crypto's risk-off mood: gold −0.595%, silver −0.724%, WTI crude oil −1.072%, natural gas −3.014%.",
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "explanation": "Micro-cap token surged 130.99% with $644M volume (exceptionally high for the asset size), but no identifiable catalyst emerged in major news sources.",
+      "hasCause": false
+    },
+    {
+      "symbol": "AIOTUSDT",
+      "explanation": "Small-cap asset rallied 38.46% with $121M volume; no clear public reason identified.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BTWUSDT",
+      "explanation": "Token fell 20.59% on $183M volume with no discernible catalyst in available news.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+        "what": "Bitcoin's proof-of-work difficulty fell for the first time in calendar 2026, dropping 5.94% as miners abandoned dedicated hardware for more profitable AI work. With production costs (~$86,000 per coin) far exceeding market price, hashprice collapsed to all-time lows ($18.27/PH/s daily on December 5). Ten major mining companies sold an estimated 17,021 BTC between December 1–22—the highest monthly total since 2018—causing network hashrate to fall 20% year-over-year. This marks 2026 as the first year in Bitcoin history to end with lower difficulty than it started (down 14.6% year-over-year).",
+        "coins": "BTC",
+        "timeUTC": "2026-12-27 06:40",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+      },
+      {
+        "headline": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+        "what": "US spot Bitcoin and Ethereum ETFs posted positive net flows on Christmas Eve (December 24): Bitcoin ETF recorded $281.7 million in inflows; Ethereum gained $36.4 million. This marked a rebound from the prior week's major outflows. Grayscale's Zcash ETF outperformed all other crypto funds that trading week. However, 2026 as a whole saw Bitcoin ETFs record net outflows of $7.45 billion and Ethereum $1.72 billion—the first annual losses for these funds since launch.",
+        "coins": "BTC, ETH, ZEC",
+        "timeUTC": "2026-12-27 04:19",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+      },
+      {
+        "headline": "Stablecoin transfers hit $88.5 trillion in 11 months despite supply shrinking",
+        "what": "Coinbase research revealed stablecoin transfer volume surged to $88.5 trillion in 2026's first eleven months even as total stablecoin supply declined. The growth reflects rising velocity—each dollar circulated more frequently on average—indicating growing adoption of stablecoins as a payment layer rather than pure store-of-value.",
+        "coins": "USDT, USDC",
+        "timeUTC": "2026-12-27 09:40",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/"
+      }
+    ],
+    "groups": {
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+          "what": "US spot Bitcoin and Ethereum ETFs posted positive net flows on December 24: Bitcoin ETF $281.7M inflows; Ethereum $36.4M. This reversed the prior week's major outflows, though full-year 2026 saw both funds decline for the first time since launch (Bitcoin $7.45B outflows; Ethereum $1.72B).",
+          "coins": "BTC, ETH, ZEC",
+          "timeUTC": "2026-12-27 04:19",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+          "what": "Defunct NFT marketplace Pala left active smart-contract token approvals on-chain. Former users who disconnected their wallets may still have active permissions, leaving their NFT holdings exposed to unauthorized access.",
+          "coins": "NFTs",
+          "timeUTC": "2026-12-27 08:27",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/"
+        },
+        {
+          "headline": "[Context — Dec 26] Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+          "what": "Lido transferred 259,596 ETH from validator Launchnodes following a security breach. Staking rewards were missed during the outage; stETH holders face uncertain reimbursement prospects.",
+          "coins": "ETH, stETH",
+          "timeUTC": "2026-12-26 20:18",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/"
+        }
+      ]
+    }
+  },
+  "etfFlows": {
+    "date": "2026-12-24",
+    "summary": "Bitcoin spot ETF recorded $281.7 million in net inflows and Ethereum spot ETF gained $36.4 million on Christmas Eve, the last full trading day before the report day (Sunday markets closed). This marked a sharp rebound from the prior week's major outflows. For full-year 2026, Bitcoin ETFs saw net outflows of $7.45 billion and Ethereum $1.72 billion—historic first annual losses since these funds launched.",
+    "source": "The Block / Farside Investors",
+    "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+  },
+  "calendarNotes": [
+    {
+      "event": "FOMC Meeting Minutes (30 Dec, 19:00 UTC)",
+      "typicalReaction": "Details of December's Fed decision often move crypto risk appetite sharply. Hawkish surprises typically weigh on risk assets; dovish signals can ease pressure."
+    },
+    {
+      "event": "US Initial Jobless Claims (31 Dec, 13:30 UTC)",
+      "typicalReaction": "Labor-market data influences recession expectations. Softer claims support crypto growth narrative; weaker data may trigger risk-off selling."
+    },
+    {
+      "event": "Eurozone & Germany CPI (5–6 Jan)",
+      "typicalReaction": "Inflation data steers monetary-policy expectations. Hot CPI reinforces caution; cool CPI often lifts risk appetite."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of a market's assets rising, falling, or flat on a given day. High breadth (many assets up) signals broad bullish momentum; low breadth indicates narrow rallies or broad decline."
+    },
+    {
+      "term": "Fear and Greed Index",
+      "definition": "A sentiment gauge from 0 (Extreme Fear) to 100 (Extreme Greed) that measures whether traders are scared or euphoric. Extreme Fear (below 25) often precedes bounces; Extreme Greed (above 75) can warn of reversals."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between long and short traders on perpetual contracts. Positive funding means longs pay shorts, signaling bullish sentiment; negative funding means shorts pay longs, signaling bearish sentiment. Annualized percentage shows the yearly equivalent."
+    },
+    {
+      "term": "Hashprice",
+      "definition": "The revenue a Bitcoin miner earns per unit of computational power (measured per petahash per second per day). When hashprice falls below production costs, miners become unprofitable and may exit the market."
+    },
+    {
+      "term": "Hashrate",
+      "definition": "The total computational power (measured in hashes per second) devoted to mining Bitcoin. Rising hashrate indicates more miners competing; falling hashrate suggests miners are exiting due to unprofitability."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The proportion of bullish (long) positions compared to bearish (short) positions among all traders. A ratio above 1.0 means more longs; below 1.0 means more shorts. Top-trader ratio shows this same metric among the largest accounts only."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits and losses on a perpetual contract, usually the fair price between spot and futures. It prevents liquidations based on sudden trading frenzies."
+    },
+    {
+      "term": "Mining difficulty",
+      "definition": "A measure of how hard it is for Bitcoin miners to solve the cryptographic puzzle required to add a block to the blockchain. Higher difficulty = more computational work required; lower difficulty = easier mining. Adjusts every 2,016 blocks (~2 weeks) to maintain a 10-minute average block time."
+    },
+    {
+      "term": "Net flows (ETF flows)",
+      "definition": "The difference between inflows (buying) and outflows (selling) of a fund on a given day. Positive flows signal investor demand; negative flows signal redemptions or selling."
+    },
+    {
+      "term": "Open interest",
+      "definition": "The total number of open (unsettled) positions in a perpetual contract market. Rising open interest with rising price suggests new money buying; falling open interest can signal liquidations or position reduction."
+    },
+    {
+      "term": "Perpetual contract (perp)",
+      "definition": "A leveraged futures-like contract with no expiration date, allowing traders to bet on price moves with borrowed capital. Funded through periodic funding-rate payments between longs and shorts."
+    },
+    {
+      "term": "Proof-of-work",
+      "definition": "Bitcoin's consensus mechanism where miners compete to solve computationally difficult puzzles to add blocks to the chain. The miner who solves the puzzle first earns the block reward and transaction fees."
+    },
+    {
+      "term": "Risk-off sentiment",
+      "definition": "Market mood where traders reduce exposure to risky assets (crypto, stocks) and move to safe havens (bonds, cash). Opposite of risk-on, when appetite for growth assets is high."
+    },
+    {
+      "term": "Spot ETF",
+      "definition": "An exchange-traded fund that holds actual Bitcoin or Ethereum (not futures), allowing traditional investors to gain exposure without managing private keys. Net flows measure daily buyer/seller demand."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The proportion of market buy orders (aggressive buyers) versus sell orders (aggressive sellers) in a period. A ratio above 1.0 indicates net buying pressure; below 1.0 indicates net selling pressure."
+    },
+    {
+      "term": "Velocity (stablecoin velocity)",
+      "definition": "How often each unit of a stablecoin changes hands in a given period. Rising velocity with static or shrinking supply indicates more transaction activity and payment-layer adoption."
+    }
+  ],
+  "_source": "cli"
+}
