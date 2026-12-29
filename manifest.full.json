@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-28T00:06:39.747Z",
-  "count": 194,
+  "generatedAt": "2026-12-29T00:08:07.080Z",
+  "count": 195,
   "counts": {
-    "total": 194,
-    "market": 107,
+    "total": 195,
+    "market": 108,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-27",
+  "latest": "2026-12-28",
   "reports": [
+    {
+      "date": "2026-12-28",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -0.541247264325996,
+        "ETH": -0.1191
+      },
+      "marketSummary": "Bitcoin and Ethereum fell on a broadly bearish day, with US airstrikes on Cuba and $1.66 billion in Mt. Gox Bitcoin transfers amid market-wide selling that affected 71% of all cryptocurrencies.",
+      "oneLine": "Bitcoin and Ethereum fell on a broadly bearish day, with US airstrikes on Cuba and $1.66 billion in Mt. Gox Bitcoin transfers amid market-wide selling that affected 71% of all cryptocurrencies.",
+      "newsCount": 13,
+      "topMover": {
+        "symbol": "MAGMAUSDT",
+        "chgPct": 128.65679953734445
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-28/summary_2026-12-28.html",
+        "pdf": "reports/2026-12-28/summary_2026-12-28.pdf",
+        "md": "reports/2026-12-28/summary_2026-12-28.md"
+      }
+    },
     {
       "date": "2026-12-27",
       "kind": "market",

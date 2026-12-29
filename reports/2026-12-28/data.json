@@ -1,0 +1,280 @@
+{
+  "dateUTC": "2026-12-28",
+  "coversUTC": "2026-12-28 00:00–23:59 UTC",
+  "windowLabel": "2026-12-28 00:00 → 24:00 UTC",
+  "asOfUTC": "00:00 UTC",
+  "live": true,
+  "rolling": false,
+  "majors": {
+    "BTC": {
+      "Bitget": {
+        "venue": "Bitget",
+        "basis": "utc-day",
+        "open": 49256.6,
+        "high": 49434.9,
+        "low": 47656.7,
+        "close": 48990,
+        "chgPct": -0.541247264325996,
+        "volUSD": 2255181060.06033,
+        "fundingAnnPct": 0.9854999999999999,
+        "oiUSD": 1857043559.0983093,
+        "mark": 49032.3
+      },
+      "OKX": {
+        "venue": "OKX",
+        "basis": "utc-day",
+        "open": 49256.1,
+        "high": 49420,
+        "low": 47650,
+        "close": 48991,
+        "chgPct": -0.5382074504477589,
+        "volUSD": 6498158269.80619,
+        "fundingAnnPct": 4.7905713964431005,
+        "oiUSD": 1641634163.876166,
+        "longShortAccount": 1.85,
+        "mark": 49035.7
+      },
+      "Binance": {
+        "venue": "Binance",
+        "basis": "utc-day",
+        "open": 49252.2,
+        "high": 49425,
+        "low": 47616.2,
+        "close": 48996.6,
+        "chgPct": -0.5189615895330535,
+        "volUSD": 11070350698.8484,
+        "fundingAnnPct": 6.373995000000001,
+        "oiUSD": 5797575963.083799,
+        "oiChangePctCoins": 0.43323621851423644,
+        "oiChangePct": -0.08174438034235586,
+        "longShortAccount": 1.3702,
+        "topPositionRatio": 1.7315,
+        "takerBuySellRatio": 1.0133,
+        "mark": 49038.2
+      },
+      "Bybit": {
+        "venue": "Bybit",
+        "basis": "utc-day",
+        "open": 49249.4,
+        "high": 49420,
+        "low": 47646.5,
+        "close": 48990.5,
+        "chgPct": -0.5256916835535081,
+        "volUSD": 4388075468.9727,
+        "fundingAnnPct": 10.950000000000001,
+        "oiUSD": 3216805755.9,
+        "oiChangePct": -5.538177424082315,
+        "mark": 49039.3
+      },
+      "Gate": {
+        "venue": "Gate",
+        "basis": "utc-day",
+        "open": 49254.4,
+        "high": 49425,
+        "low": 47650.1,
+        "close": 48996.5,
+        "chgPct": -0.5236080431392961,
+        "volUSD": 3839999571.21506,
+        "fundingAnnPct": 3.5587499999999994,
+        "oiUSD": 3668683179.5460005,
+        "mark": 49038
+      }
+    },
+    "ETH": {
+      "Bybit": {
+        "venue": "Bybit",
+        "basis": "rolling-24h",
+        "open": 1577.44,
+        "high": 1582.96,
+        "low": 1520.47,
+        "close": 1575.56,
+        "chgPct": -0.1191,
+        "volUSD": 1563335484.0143,
+        "fundingAnnPct": 10.950000000000001,
+        "oiUSD": 1138336300.22,
+        "oiChangePct": -3.4862280125323664,
+        "mark": 1575.38
+      },
+      "Bitget": {
+        "venue": "Bitget",
+        "basis": "utc-day",
+        "open": 1577.81,
+        "high": 1583,
+        "low": 1520.42,
+        "close": 1573.74,
+        "chgPct": -0.25795247843529556,
+        "volUSD": 851597887.9275998,
+        "fundingAnnPct": -2.628,
+        "oiUSD": 1086453376.193501,
+        "mark": 1575.35
+      },
+      "OKX": {
+        "venue": "OKX",
+        "basis": "utc-day",
+        "open": 1577.99,
+        "high": 1583.59,
+        "low": 1520.7,
+        "close": 1573.62,
+        "chgPct": -0.27693458133448995,
+        "volUSD": 5230233607.54636,
+        "fundingAnnPct": -1.4355367552851,
+        "oiUSD": 1026929263.7728015,
+        "longShortAccount": 2.72,
+        "mark": 1575.53
+      },
+      "Binance": {
+        "venue": "Binance",
+        "basis": "utc-day",
+        "open": 1577.76,
+        "high": 1582.92,
+        "low": 1519.27,
+        "close": 1573.85,
+        "chgPct": -0.24781969374303328,
+        "volUSD": 6184912912.13629,
+        "fundingAnnPct": 5.368785,
+        "oiUSD": 4363829719.21722,
+        "longShortAccount": 1.4432,
+        "topPositionRatio": 1.7476,
+        "takerBuySellRatio": 1.0268,
+        "mark": 1575.82
+      },
+      "Gate": {
+        "venue": "Gate",
+        "basis": "utc-day",
+        "open": 1577.98,
+        "high": 1583.34,
+        "low": 1520.13,
+        "close": 1573.84,
+        "chgPct": -0.2623607396798502,
+        "volUSD": 3308707531.46096,
+        "fundingAnnPct": 3.4821,
+        "oiUSD": 1452969783.8304,
+        "mark": 1575.52
+      }
+    }
+  },
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "chgPct": 128.65679953734445,
+      "volUSD": 1485539763.1837,
+      "basis": "utc-day"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "chgPct": 54.672745034190804,
+      "volUSD": 790900325.883036,
+      "basis": "utc-day"
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "chgPct": 44.00877433506991,
+      "volUSD": 155412910.9385,
+      "basis": "utc-day"
+    }
+  ],
+  "breadth": {
+    "up": 247,
+    "down": 587,
+    "flat": 4,
+    "total": 838,
+    "upPct": 29.47494033412888
+  },
+  "altcoins": [
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "price": 60.09,
+      "chgPct": 0.5522088353413745,
+      "volume": 806641492.0605,
+      "high": 60.2,
+      "low": 58
+    },
+    {
+      "symbol": "XRP",
+      "name": "XRP",
+      "price": 0.7727,
+      "chgPct": -2.078317070079834,
+      "volume": 420234822.53657,
+      "high": 0.7927,
+      "low": 0.7551
+    },
+    {
+      "symbol": "BNB",
+      "name": "BNB",
+      "price": 463.22,
+      "chgPct": -0.26697670412951646,
+      "volume": 145391500.2004,
+      "high": 466.74,
+      "low": 451.66
+    },
+    {
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "price": 0.04749,
+      "chgPct": -1.10370678883799,
+      "volume": 180837820.20416,
+      "high": 0.04842,
+      "low": 0.04667
+    },
+    {
+      "symbol": "ADA",
+      "name": "Cardano",
+      "price": 0.1234,
+      "chgPct": -0.24252223120453403,
+      "volume": 92342714.84,
+      "high": 0.1244,
+      "low": 0.1212
+    },
+    {
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "price": 5.638,
+      "chgPct": -1.1397510082412834,
+      "volume": 51907357.811,
+      "high": 5.724,
+      "low": 5.503
+    },
+    {
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.584,
+      "chgPct": -1.5064935064935134,
+      "volume": 77954410.48774,
+      "high": 7.727,
+      "low": 7.395
+    },
+    {
+      "symbol": "SUI",
+      "name": "Sui",
+      "price": 0.5558,
+      "chgPct": -1.4189428875487775,
+      "volume": 93043497.44981,
+      "high": 0.567,
+      "low": 0.5416
+    }
+  ],
+  "market": {
+    "totalMarketCap": 1808595268823.2676,
+    "totalMarketCapChange24h": -2.0471520613014373,
+    "btcDominance": 54.46124529459675,
+    "ethDominance": 10.628238903476085,
+    "fearGreed": {
+      "value": 13,
+      "label": "Extreme Fear",
+      "date": "2026-12-28"
+    }
+  },
+  "sources": {
+    "exchanges": [
+      "Binance",
+      "Bybit",
+      "OKX",
+      "Bitget",
+      "Gate"
+    ],
+    "calendar": true,
+    "news": true,
+    "tradfi": true
+  }
+}

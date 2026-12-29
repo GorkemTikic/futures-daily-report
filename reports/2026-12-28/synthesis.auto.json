@@ -1,0 +1,210 @@
+{
+  "oneLine": "Bitcoin and Ethereum fell on a broadly bearish day, with US airstrikes on Cuba and $1.66 billion in Mt. Gox Bitcoin transfers amid market-wide selling that affected 71% of all cryptocurrencies.",
+  "caveman": "Bitcoin and Ethereum both dropped on Monday 2026-12-28. Early in the day, the US dropped bombs on Cuba to stop weapons that could hurt America, and that scared everyone about money — Bitcoin fell below $48,000. Bitcoin closed down about half a percent and Ethereum down about a quarter percent, but here's the really scary part: 71 out of 100 cryptocurrencies fell. The scariest news was when big Bitcoin wallets from an old bankrupt exchange (Mt. Gox) suddenly sent $1.66 billion worth of Bitcoin to new places nobody knows about, which made people worry that Bitcoin could flood the market and push prices down even more. It was a very worrying day — one of extreme fear.",
+  "priceVolumeSummary": "Bitcoin traded around $49,032–$49,039 across five major exchanges with tight price consensus. Ethereum around $1,575–$1,576. Binance led volume with $11.1 billion for Bitcoin and $6.2 billion for Ethereum.",
+  "positioningSummary": "Funding rates stayed elevated — Bybit 10.95% annualized for Bitcoin, Binance 6.37% — suggesting traders expected prices to stay high. But open interest fell sharply: Bybit lost 5.54% of Bitcoin open interest, signaling position closures. Long positions outnumbered shorts (1.37x on Bitcoin, 1.44x on Ethereum), and the biggest traders were even more bullish at 1.73x, but this didn't stop the broader market. Only 29.47% of all Binance cryptocurrencies rose on the day — a sign of severe market-wide selling. Takers (aggressive buyers) slightly outnumbered sellers (1.01x for Bitcoin), but fear dominated: the index hit extreme fear (13 out of 100).",
+  "stocksSummary": "South Korea's tech sector was mixed on Monday: SK Hynix up 0.72%, Samsung Electronics down 0.80%, Hyundai Motor down 2.86%. Hong Kong faced sharper declines: Zhipu AI crashed 16.32%, MiniMax down 6.89%, Xiaomi down 4.49% — the second-worst day for a major crypto-focused tech stock after Zhipu. China's mainland had modest moves: CXMT up 3.76%, Unitree Robotics up 0.73%. In the US, GoPro surged 29.67% and Intel fell 9.57%, with crypto and risk-sensitive names like DJT down 9.34%.",
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "explanation": "No clear public cause found in news or announcements.",
+      "hasCause": false
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "explanation": "No clear public cause found in news or announcements.",
+      "hasCause": false
+    },
+    {
+      "symbol": "FRAXUSDT",
+      "explanation": "No clear public cause found in news or announcements.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Mt. Gox moves $1.66 billion in Bitcoin after six months of inactivity",
+        "what": "The bankrupt Mt. Gox exchange sent 34,358 Bitcoin worth $1.66 billion to unknown wallets early Monday morning. The transfer marked the estate's first major movement since June 2026. Blockchain data from Arkham showed the coins were split across two batches and forwarded to multiple fresh wallets, raising questions about whether this represents preparation for reimbursing creditors or flooding the market.",
+        "coins": "Bitcoin",
+        "timeUTC": "2026-12-28 04:27",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
+      },
+      {
+        "headline": "US airstrikes on Cuba weigh on stocks and crypto; Bitcoin drops below $48,000",
+        "what": "Trump ordered F-35 jets to drop precision-guided bombs at a Cuban naval shipyard early Monday, citing threats from Cuba's unmanned weapons program. The military action triggered immediate risk-off selling across equities and crypto. Bitcoin fell to an intraday low of $47,644, pulled down by uncertainty in traditional markets. The S&P 500 and Nasdaq both declined as investors sought safety.",
+        "coins": "Bitcoin, broader market",
+        "timeUTC": "2026-12-28 06:57",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks"
+      },
+      {
+        "headline": "Vietnam grants its first cryptocurrency exchange license to SCEX",
+        "what": "Vietnam's government approved the first official crypto exchange license under its pilot program, awarding it to Sacom Crypto Asset Exchange (SCEX) with $385 million in charter capital. The move signals regulatory acceptance but came with a six-month grace period before domestic traders face penalties or criminal prosecution for using unlicensed platforms. This follows Vietnam's earlier moves to bring crypto trading into regulated frameworks.",
+        "coins": "Ecosystem",
+        "timeUTC": "2026-12-28 10:00",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "South Korea plans quantum-risk checks for crypto listings in second half of 2027",
+          "what": "South Korea's Financial Services Commission announced it will form a public-private consultative body in January 2027 to develop industry-wide guidelines for post-quantum cryptography. Crypto exchanges could be required to assess how projects protect private keys and whether they're implementing plans to adopt quantum-resistant security. This reflects growing concerns about quantum computing's threat to crypto security.",
+          "coins": "Ethereum, all crypto",
+          "timeUTC": "2026-12-28 12:30",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
+        },
+        {
+          "headline": "eCash warns Cashtab web wallet breach may have exposed users' seed phrases",
+          "what": "eCash alerted users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday 2026-12-27 to move their funds to newly created wallets immediately. The breach window exposed private recovery phrases used to restore wallets. The project did not detail how the compromise occurred or how many users were affected.",
+          "coins": "eCash",
+          "timeUTC": "2026-12-28 09:00",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+          "what": "Zcash's spot ETF drew exceptional inflows on Wednesday (2026-12-25) alone, outpacing the cumulative Bitcoin ETF flows from the entire Christmas week. All of the Zcash fund's December weekly inflows were concentrated on a single trading day, suggesting sudden institutional or retail interest. Bitcoin and Ethereum ETFs saw modest recovery inflows on Christmas Eve rebound but remained weak for the week.",
+          "coins": "Zcash, Bitcoin, Ethereum",
+          "timeUTC": "2026-12-28 11:00",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/"
+        },
+        {
+          "headline": "Bitwise accounted for 99% of XRP ETF five-fund Christmas week gains",
+          "what": "Bitwise's XRP ETF captured 99.1% of the inflows across all five XRP spot ETFs during Christmas week. The concentration suggests the other XRP funds saw no meaningful inflows, and existing XRP holdings could have supplied Bitwise's gain. This highlights how new crypto ETF approvals are consolidating flows into a few dominant products.",
+          "coins": "XRP",
+          "timeUTC": "2026-12-28 10:30",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/"
+        },
+        {
+          "headline": "Strategy (Michael Saylor's firm) pauses Bitcoin purchases, buys back $243 million in preferred stock",
+          "what": "The world's largest corporate holder of Bitcoin ended an eight-week buying streak and pivoted to shareholder returns. Strategy raised $300 million in common stock and used most of it for $243 million in preferred share buybacks, keeping the rest in cash reserves. The pause signals management confidence in holding existing Bitcoin rather than averaging down on new purchases.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-28 09:15",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase"
+        }
+      ],
+      "Exchange and platform changes": [
+        {
+          "headline": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+          "what": "Malicious clones of Bitget Wallet's AI agent tools were uploaded on Christmas Day, posing as legitimate versions to harvest users' private keys and redirect crypto transfers. Bitget denied a breach of its platform but acknowledged the counterfeit tools were targeting its user base. The incident underscores the risk of AI-powered wallet tools becoming attack vectors.",
+          "coins": "Ethereum, all crypto",
+          "timeUTC": "2026-12-28 08:30",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools"
+        },
+        {
+          "headline": "Coinbase closes third Solana transfer alert since Christmas Day",
+          "what": "Coinbase issued and subsequently closed its third service alert related to Solana transfers in four days, with the latest alert staying open for 15 hours and 4 minutes. Solana's status page reported no network incident over the same period, raising questions about whether the alerts were technical glitches or brief connectivity issues. The repeated alerts suggest ongoing platform strain.",
+          "coins": "Solana",
+          "timeUTC": "2026-12-28 08:00",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/"
+        },
+        {
+          "headline": "Ethereum Layer 2 HPP to shut down mainnet and migrate to Base",
+          "what": "The HPP Layer 2 blockchain announced it will retire its independent mainnet in February 2027 and migrate infrastructure to Coinbase's Base network. The move reflects a growing trend of smaller crypto L2 networks pivoting from infrastructure providers to application developers, consolidating liquidity on larger platforms.",
+          "coins": "Ethereum",
+          "timeUTC": "2026-12-28 10:15",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "Trump airstrikes on Cuba trigger market volatility; Fed policy uncertainty ahead",
+          "what": "Early Monday, the US military struck a Cuban naval facility with precision-guided bombs, citing weapons threats. The geopolitical escalation reverberated across traditional markets, with US equities selling off and the dollar strengthening. The timing coincided with crypto weakness and broader risk-off sentiment, as investors repositioned ahead of Wednesday's FOMC minutes release.",
+          "coins": "Bitcoin, broader market",
+          "timeUTC": "2026-12-28 06:57",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Nomura to sell crypto subsidiary Laser Digital to UK firm Marex",
+          "what": "Japanese investment bank Nomura announced plans to divest its crypto trading subsidiary Laser Digital to Marex, a UK-based trading firm, citing low profitability. Nomura says it will continue crypto business through collaboration with Marex. The sale reflects ongoing challenges for traditional finance players in achieving crypto profitability at scale.",
+          "coins": "Ecosystem",
+          "timeUTC": "2026-12-28 09:45",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Meeting Minutes release (Wed 2026-12-30, 19:00 UTC)",
+      "typicalReaction": "December FOMC minutes typically trigger volatility if they signal surprise rate-cut hesitation or suggest the Fed will hold rates higher for longer — usually crypto-negative in a risk-off environment like Monday's."
+    },
+    {
+      "event": "US Initial Jobless Claims (Thu 2026-12-31, 13:30 UTC)",
+      "typicalReaction": "Weak jobs data can signal economic slowdown, usually pushing Bitcoin lower as it correlates with stock weakness; strong claims data supports crypto on growth bets."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The time period covered by the data — either a calendar day (UTC day) or rolling 24 hours from the data timestamp."
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of all cryptocurrencies that rose on the day versus fell — high breadth (many coins up) is healthy; low breadth (most coins down) signals weak market sentiment."
+    },
+    {
+      "term": "Exchange-Traded Fund (ETF)",
+      "definition": "A fund that holds an asset (like Bitcoin or Ethereum) and trades on a stock exchange, allowing people to buy crypto exposure without directly owning coins. 'Net inflows' mean more money buying the ETF; 'net outflows' mean money selling it."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "The fee paid by traders holding leveraged positions to stay in their trade. Higher funding means traders are willing to pay more to stay bullish (betting on higher prices); negative funding means they pay to stay bearish."
+    },
+    {
+      "term": "Liquidation",
+      "definition": "When a leveraged position (a bet using borrowed money) loses so much value that the exchange automatically closes it to prevent deeper losses. Liquidations force traders out of their bets."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The percentage of open leveraged positions that are bullish (long) versus bearish (short). A ratio above 1 means more bullish bets; below 1 means more bearish bets."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used by exchanges to calculate profits, losses, and liquidations on futures contracts — usually tied to the spot market price."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total value of all open leveraged contracts (like Bitcoin futures) that traders hold. High OI means many traders are betting with leverage; rising OI suggests new money entering; falling OI suggests traders closing bets."
+    },
+    {
+      "term": "Open interest change",
+      "definition": "How the total value of open leveraged contracts increased or decreased during the day — a falling OI means traders are closing positions (less conviction in their bets)."
+    },
+    {
+      "term": "Perpetual futures (perps)",
+      "definition": "Leveraged contracts that don't expire, allowing traders to hold bullish or bearish bets indefinitely (unlike options or standard futures with expiry dates)."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market buy orders to sell orders placed by 'takers' (traders hitting existing bid/ask prices). Above 1 means more aggressive buying; below 1 means more aggressive selling."
+    },
+    {
+      "term": "Top position ratio",
+      "definition": "The long/short ratio among the largest traders (biggest accounts) on an exchange — if this ratio is higher than the overall market ratio, the biggest traders are more bullish than average."
+    },
+    {
+      "term": "Trading volume",
+      "definition": "The total value of crypto bought and sold during the period — higher volume means more trading activity and usually more reliable price moves."
+    }
+  ],
+  "_source": "cli"
+}
