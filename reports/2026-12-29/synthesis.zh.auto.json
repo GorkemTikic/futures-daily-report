@@ -1,0 +1,185 @@
+{
+  "oneLine": "比特币和以太坊周二跌幅接近2%，市场广度跌至36.6%的上升币种，受监管不确定性和极端恐惧情绪压制。",
+  "caveman": "周二，比特币和以太坊都跌了大约2%，这意味着如果你拥有它们，价值就下降了。其他大多数币也都跌了——只有大约三分之一的币真的涨了。原因是：交易员们很害怕（恐惧指数创下最高水平）。但这里有个有趣的地方：那些押赌价格会上升的人正在支付高额费用来维持这些押赌，这通常意味着人们认为价格以后可能会更高。同时，黑客事件不断发生——Coinbase交易所又被盗了，其他交易所也出现了问题。明天美国联邦储备委员会将发布重要会议记录，这通常会让加密货币大幅波动。总的来说，这是相当令人担忧的一天。",
+  "priceVolumeSummary": "比特币在所有主要交易平台上跌幅1.92-1.93%，价格基本一致，以太坊下跌2.33%。币安领导交易量，比特币达到92亿美元，以太坊58亿美元，OKX紧随其后，表明交易量强劲但市场风险规避情绪明显。",
+  "positioningSummary": "尽管价格疲软，资金费率仍保持明显正值——OKX比特币年化费率6.71%，Bybit 10.95%——表明持有杠杆多头仓位的交易员仍然相信未来价格会上涨。未平仓合约略有增加（比特币以币数计+1.19%），最大交易员保持中等多头偏好（比特币大户比率1.91:1），但吃单比显示信心混合，比特币吃单略多（1.06），以太坊则吃单较多（0.99）。市场广度极度疲弱，仅36.6%的币上涨，恐惧情绪达到极端水平（12/100），表明大多数交易员都很紧张。",
+  "stocksSummary": "2026年12月29日亚股表现疲软：SK Hynix跌2.39%，三星滑落0.58%，香港MiniMax跌3.13%（不过Zhipu AI涨2.89%）。中国股市走弱，CXMT跌5.54%。美股也下跌（SPY -0.31%，纳指-0.64%），大宗商品全面下跌，黄金跌1.73%，原油跌1.4–1.9%，美元升值（+0.47%）。股票和商品的全面走弱反映了也压低了加密货币的风险规避情绪。",
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "explanation": "MAGMA飙升234.56%，成交量达28.6亿美元，是所有涨幅最大的币。公开新闻来源中未出现明确公告或催化剂；该涨幅似乎由情绪或未报告的交易活动驱动。",
+      "hasCause": false
+    },
+    {
+      "symbol": "CLOUSDT",
+      "explanation": "CLO涨幅92.76%，成交量2.82亿美元。未发现具体新闻或交易所公告来解释该催化剂。",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI尽管成交量3.37亿美元仍下跌59.27%。未发现公开原因或负面新闻能解释这一急剧下跌。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Coinbase圣诞节遭黑客攻击：在19个月精心准备后盗走8600万美元",
+        "what": "分析人士追踪了460笔测试交易，发现攻击者在12月25日主要盗窃前花了19个月时间探测Coinbase的充值系统。攻击者利用自动脚本来利用一个漏洞：监控虚假充值到账，然后反复提取账户余额的99%，最终盗走了8600万美元的USDC和cbBTC。这个机器人创造了1.78亿美元表面上的充值，同时只盗取现有余额——这个关键区别说明攻击者针对的是账户中的真实资金，而不是虚假额度。",
+        "coins": "USDC、Bitcoin",
+        "timeUTC": "2026-12-29 15:36 UTC (Decrypt分析发布)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+      },
+      {
+        "headline": "美国法官叫停CFTC批准的单股永久期货",
+        "what": "美国法官裁定CFTC在批准永不到期的单股期货合约时违法，认为这些应该被视为SEC监管的证券类掉期。该禁令阻止了Kalshi和Coinbase的产品上市，这些产品允许交易员在个别美股上下注而无到期日期。这项裁决增加了加密衍生品市场的监管不确定性，并引发了关于联邦机构权限边界的疑问。",
+        "coins": "监管类（影响所有加密衍生品）",
+        "timeUTC": "2026-12-29 13:01 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+      },
+      {
+        "headline": "韩国计划放宽金融机构的区块链限制",
+        "what": "韩国公平交易委员会宣布计划减少加密货币在银行和经纪商中采用的壁垒，包括允许流动性提供者降低大型交易所的集中度风险。这一举措标志着政策转向支持金融机构参与区块链，并在主要加密货币市场制定更清晰的监管路径。",
+        "coins": "全部（监管利好）",
+        "timeUTC": "2026-12-29 01:32 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "巴西Bitcoin交易所在遭遇670万美元黑客攻击后停止运营",
+          "what": "Brasil Bitcoin在遭到疑似670万美元盗窃后暂停了运营，这发生在交易所首次发布其储备证明报告仅三周后。这个时间点引发了对小型地区交易所披露和安全协议充分性的担忧。",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-29 11:08 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
+        },
+        {
+          "headline": "Initia区块链在680万美元漏洞利用后关闭",
+          "what": "Initia宣布即将终止其区块链运营，该网络因三次单独的漏洞利用而损失约680万美元。该团队正在将Initia代币迁移到Ethereum，作为标准ERC-20代币，放弃原始链。",
+          "coins": "Initia",
+          "timeUTC": "2026-12-29 09:17 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+        },
+        {
+          "headline": "Solana借贷平台Save因1万美元漏洞利用后关闭，援引AI安全风险",
+          "what": "运营了五年的Solana借贷协议Save宣布即将关闭，原因是一次1万美元漏洞利用影响了三个借贷池。该团队将AI安全风险作为关闭决定的一个因素，尽管这次漏洞利用本身相比其他近期事件规模较小。",
+          "coins": "SOL",
+          "timeUTC": "2026-12-29 09:46 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "阿根廷在经济危机中排除了用加密货币购买公民身份的可能",
+          "what": "阿根廷决定不接受加密货币购买公民身份，理由是经济衰退和需要吸引传统外资来偿还债务。这一决定反映了比特币第二个连续年度亏损期间的政策约束。",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-29 11:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
+        }
+      ],
+      "Technical and ecosystem": [
+        {
+          "headline": "Ethereum Izar升级将暂停证明者削减以应对AI安全问题",
+          "what": "Ethereum的1月7日升级将暂停对验证者证明错误的惩罚（证明者削减），同时网络过渡到抗量子签名。这种暂停在升级期间保护验证者免受大规模财务处罚，尽管将AI问题与削减机制联系起来的技术理由在公开声明中仍不清楚。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-29 07:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns"
+        },
+        {
+          "headline": "Ethereum Izar升级可能会强制未注册的Lido验证者离线73天无奖励",
+          "what": "Izar升级的草案规则可能会强制未注册新质押系统的验证者自动退出，使其面临长达73天无奖励的情况。该提案不需要流动性质押代币（stETH）持有者采取行动，但为受影响的验证者创造了一个时间紧张的注册窗口。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-29 09:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/"
+        }
+      ],
+      "Institutional and business": [
+        {
+          "headline": "Polygon在向支付转向时处理创纪录的1万亿美元稳定币成交量",
+          "what": "Polygon在2026年期间创纪录地处理了1万亿美元的稳定币交易成交量，同时处理了创纪录的24亿笔总交易。该网络正在将重点转向新兴市场支付用例和代币交易之外的收入多元化。",
+          "coins": "Polygon",
+          "timeUTC": "2026-12-29 08:03 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/polygons-1t-stablecoin-year-follows-shift-toward-payments"
+        },
+        {
+          "headline": "BitMart清算人与创始人就未授权加密转账发生冲突",
+          "what": "自8月以来客户提款暂停，BitMart剩余资产现在成为争议焦点，清算人标记了未授权转账。1月的法庭听证会将确定有多少资金留给用户退款，给加密领域最受关注的一起破产案增加了不确定性。",
+          "coins": "各种（平台级）",
+          "timeUTC": "2026-12-29 09:51 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
+        },
+        {
+          "headline": "Artemis在被Token Terminal收购后关闭加密业务",
+          "what": "Artemis在被区块链分析公司Token Terminal收购后停止了其加密服务，包括Classic Terminal和Artemis Sheets插件。此举将终端和分析产品整合到Token Terminal品牌下。",
+          "coins": "各种（平台/工具）",
+          "timeUTC": "2026-12-29 03:11 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Meeting Minutes (Wednesday 30 Dec, 19:00 UTC)",
+      "typicalReaction": "预期高波动性。美联储会议纪要通常会推动比特币和山寨币大幅波动，市场根据美国利率和货币政策预期重新校准。美联储沟通是加密货币风险偏好的主要宏观驱动力。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "基期",
+      "definition": "价格和成交量数据的报告周期。'UTC-day'指的是UTC时区的完整日历日（00:00–23:59 UTC）。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "某一天上涨的币种或资产相对下跌币种的百分比。如果36.6%上涨，则63.4%下跌。高广度（超过50%上涨）表明市场强势；低广度表明市场疲弱。"
+    },
+    {
+      "term": "恐惧与贪婪指数",
+      "definition": "一个范围从0（极端恐惧）到100（极端贪婪）的情绪衡量指标。它追踪驱动市场的情绪。25以下的数值表明恐慌抛售；75以上表明过度乐观。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "交易者为在期货交易所持有杠杆多头或空头仓位而支付的定期费用。正费率意味着多头交易者支付给空头；负费率意味着空头交易者支付给多头。高正费率表明交易者预计价格会上升。"
+    },
+    {
+      "term": "多空比",
+      "definition": "持有杠杆多头仓位（押赌价格上升）的交易者相对于空头仓位（押赌价格下跌）的比例。1.68:1的比例意味着每1个空头交易员对应1.68个多头交易员——更多头倾向。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "用来计算期货交易所利润/损失和资金支付的参考价格。通常是最近交易和现货价格的时间加权平均数，以防止操纵。"
+    },
+    {
+      "term": "未平仓合约",
+      "definition": "所有交易员合计持有的未填补期货合约总数（或美元价值）。未平仓增加表明新资金流入市场；未平仓下降表明仓位平仓或清算。"
+    },
+    {
+      "term": "未平仓变化",
+      "definition": "某个时期（通常为一天）内未平仓合约总数的百分比上升或下跌。正变化意味着新仓位正在开仓；负变化意味着仓位正在平仓。"
+    },
+    {
+      "term": "吃单买卖比",
+      "definition": "某个时期内市价买单（吃单）相对于市价卖单的比例。比例高于1意味着更激进的买盘（吃单买入）；低于1意味着更激进的卖盘（吃单卖出）。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "仅最大交易员（不是所有账户）中的多头相对于空头的比例。它过滤掉零售噪音，显示专业交易员/鲸鱼仓位的情况。用于识别聪明资金偏向。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "229c6c48a90cb076"
+}

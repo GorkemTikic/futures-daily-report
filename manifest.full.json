@@ -1,15 +1,54 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-29T00:08:07.080Z",
-  "count": 195,
+  "generatedAt": "2026-12-30T00:06:05.808Z",
+  "count": 196,
   "counts": {
-    "total": 195,
-    "market": 108,
+    "total": 196,
+    "market": 109,
     "divergence": 87,
     "degraded": 0
   },
-  "latest": "2026-12-28",
+  "latest": "2026-12-29",
   "reports": [
+    {
+      "date": "2026-12-29",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -1.9236578893651797,
+        "ETH": -2.3326597786165464
+      },
+      "marketSummary": "Bitcoin and Ethereum fell nearly 2% on Tuesday as market breadth collapsed to 36.6% gainers amid regulatory uncertainty and extreme fear sentiment.",
+      "oneLine": "Bitcoin and Ethereum fell nearly 2% on Tuesday as market breadth collapsed to 36.6% gainers amid regulatory uncertainty and extreme fear sentiment.",
+      "newsCount": 12,
+      "topMover": {
+        "symbol": "MAGMAUSDT",
+        "chgPct": 234.56178470414147
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "ok",
+      "degradedReasons": [],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-29/summary_2026-12-29.html",
+        "pdf": "reports/2026-12-29/summary_2026-12-29.pdf",
+        "md": "reports/2026-12-29/summary_2026-12-29.md"
+      }
+    },
     {
       "date": "2026-12-28",
       "kind": "market",

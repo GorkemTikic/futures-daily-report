@@ -1,0 +1,185 @@
+{
+  "oneLine": "Bitcoin ve Ethereum Salı günü piyasa genişliği %36,6 kazananla çöktüğü ve düzenleyici belirsizlik ile aşırı korku duygusunun ortasında yaklaşık %2 düştü.",
+  "caveman": "Salı günü Bitcoin ve Ethereum'un her ikisi de yaklaşık %2 düştü, yani sahibi olsaydın daha az para etmiş olurdu. Çoğu başka coin de düştü—sadece her 3'ten 1'i gerçekten yükseldi. Sebep? Tüccarlar çok korkmuşlardı (korku göstergesi en uç seviyeye çıktı). Ama ilginç olan şu: fiyatların sonra yükseleceğine bahis yapanlar o bahisleri açık tutmak için yüksek ücret ödüyorlardı, bu genellikle insanların daha sonra yükselebileceğini düşündüğü anlamına gelir. Bu arada hackler yaşanmaya devam etti—Coinbase'den yeniden çaldılar, başka borsalarda da sorunlar yaşandı. Yarın Amerika'nın Merkez Bankası önemli toplantı tutanaklarını açıklayacak, bu da kripto piyasasında kütleli dalgalanmalara neden olur. Genel olarak, güvensizlik verici bir gündü.",
+  "priceVolumeSummary": "Bitcoin tüm büyük piyasalarda güçlü uyumla %1,92-1,93 düştü, Ethereum ise %2,33 düştü. Binance Bitcoin için $9,2 milyar ve Ethereum için $5,8 milyar işlem hacmi ile başı çekti, OKX yakından izleyerek güçlü ancak riskten kaçan aktiviteyi gösterdi.",
+  "positioningSummary": "Fiyat zayıflığına karşın, finansman oranları kesin pozitif kaldı—OKX Bitcoin %6,71 yıllık ve Bybit %10,95—kaldıraçlı uzun pozisyon tutan tüccarların yine de fiyatların yükseleceğine inandığını gösterdi. Açık faiz hafif arttı (Bitcoin +%1,19 coin sayısıyla), en büyük tüccarlar orta düzey yükseliş eğilimi korudu (Bitcoin en iyi tüccar oranı 1,91:1), ancak taker alış/satış oranları Bitcoin'de biraz daha fazla alışla karışık (1,06) ama Ethereum'da daha fazla satış (0,99) gösterdi. Pazar genişliği sadece %36,6 kazananla çok zayıf, korku duygusu uç seviyelere çıkmış (12/100) ve çoğu tüccar endişeli.",
+  "stocksSummary": "Asya borsaları 2026-12-29'da zayıflık gösterdi: SK Hynix %2,39 düştü, Samsung %0,58 düştü, MiniMax %3,13 düştü (Zhipu AI %2,89 kazandı). Çin hisse senetleri zayıfladı, CXMT %5,54 düşük. ABD'de de borsalar gerilemede (SPY -%0,31, Nasdaq -%0,64), emtialar geniş tabanda indi—altın %1,73 düştü, ham yağlar %1,4–1,9 düştü, dolar güçlendirken (+%0,47). Hisse senetleri ve emtiyalar arasındaki bu geniş zayıflık, kripto'yu da baskılayan riskten kaçma duygusunu yansıttı.",
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "explanation": "MAGMA %234,56 yükseldi ve $2,86 milyar hacim ile tüm hareket edenler içinde en yüksek. Haber kaynaklarında net bir duyuru veya tetikleyici bulunmadı; hareket duygusal veya raporlanmayan işlem aktivitesinden kaynaklanıyor.",
+      "hasCause": false
+    },
+    {
+      "symbol": "CLOUSDT",
+      "explanation": "CLO, $282 milyon hacim ile %92,76 yükseldi. Spesifik haber veya borsa duyurusu ile tetikleyici kaynağı bulunamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI, $337 milyon hacime rağmen %59,27 çakıldı. Keskin düşüşü açıklayan net bir sebep veya kötü haber görülmüyor.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Coinbase Noel Günü hackı: 19 ay hazırlıktan sonra $86 milyon çalındı",
+        "what": "Analistler 460 test işlemini izlediler ve hacker'ın Aralık 25'teki ana hırsızlıktan 19 ay önce Coinbase'in para yatırma sistemini araştırdığını tespit ettiler. Saldırgan bir kodu istismar etmek için otomatik bir script kullandı: sahte para yatırmaların geldiğini gördü, sonra hesap bakiyelerinin %99'unu tekrar tekrar çekerek, sonunda USDC ve cbBTC'de $86 milyon çaldı. Bot $178 milyon görünüş para yatırırken sadece mevcut parayı çaldı—hacker'ın sahte kredileri değil, gerçek hesap bakiyelerini hedeflediğini gösteren kritik fark.",
+        "coins": "USDC, Bitcoin",
+        "timeUTC": "2026-12-29 15:36 UTC (Decrypt analizi yayınlandı)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+      },
+      {
+        "headline": "Federal yargıç CFTC'nin tek hisse senedi kalıcı futures onayını durdurdu",
+        "what": "ABD yargıcı, CFTC'nin süresi gelmeyen tek hisse senedi futures sözleşmelerini onaylamasının yasal olmadığına karar verdi; bunların SEC tarafından düzenlenmiş menkul kıymet temelli swaplar olması gerektiğini buldu. Karar, Kalshi ve Coinbase'ten gelecek ve hiç bitmeyecek ABD bireysel hisse senetlerine bahis yapma ürünlerini bloke etti. Karar, kripto türev piyasalarına düzenleyici muhalefet ekliyor ve federal kurumların yetki sınırının nerede son bulacağı konusunda soruların ortaya çıkmasına yol açıyor.",
+        "coins": "Düzenleme (tüm kripto türevleri etkiliyor)",
+        "timeUTC": "2026-12-29 13:01 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+      },
+      {
+        "headline": "Güney Kore finansal kuruluşlar için blockchain kısıtlamalarını gevşetmeyi planlıyor",
+        "what": "Güney Kore'nin Adil Ticaret Komisyonu, likidite sağlayıcılarının büyük borsalardaki yoğunlaşma riskini azaltmasına izin vermek de dahil olmak üzere, bankalar ve aracılar arasında kripto benimsemesine yönelik engelleri azaltma planlarını açıkladı. Bu hamle, önemli bir kripto pazarında kurumsal blockchain katılımı ve daha net düzenleyici yollarına doğru politika kaymasını gösteriyor.",
+        "coins": "Tümü (düzenleme iyileştirmesi)",
+        "timeUTC": "2026-12-29 01:32 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Brasil Bitcoin borsası $6,7 milyon hack'ten sonra işlemi durduruyor",
+          "what": "Brasil Bitcoin, rezerv kanıt raporunu açıklamasından yaklaşık 3 hafta sonra şüpheli $6,7 milyon hırsızlığın ardından işlemlerini askıya aldı. Zaman, daha küçük bölgesel borsalardaki açıklama ve güvenlik protokollerinin yeterliliği konusunda endişeleri artırıyor.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-29 11:08 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
+        },
+        {
+          "headline": "Initia blockchain $6,8 milyon istismardan sonra kapatılıyor",
+          "what": "Initia, ağında yaklaşık $6,8 milyon kaybettiren üç ayrı istismardan sonra blockchain'ini sonlandırdığını açıkladı. Ekip, Initia tokenini Ethereum'a standart ERC-20 token olarak taşıyor, orijinal zinciri terk ediyor.",
+          "coins": "Initia",
+          "timeUTC": "2026-12-29 09:17 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+        },
+        {
+          "headline": "Solana kredi protokolü Save, $10.000 istismardan sonra AI güvenlik riski nedeniyle kapatılıyor",
+          "what": "5 yıl boyunca çalışan Solana kredi protokolü Save, 3 kredi havuzunu etkileyen $10.000 istismardan sonra yolunu kapatacağını açıkladı. Ekip, istismarın kendisi diğer son olaylara kıyasla nispeten küçük olmasına rağmen, karara AI güvenlik risklerini neden gösteriyor.",
+          "coins": "SOL",
+          "timeUTC": "2026-12-29 09:46 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Arjantin ekonomik kriz ortasında vatandaşlık için kripto ödemelerini reddediyor",
+          "what": "Arjantin, ekonomik durgunluk ve borç geri ödeme için geleneksel yabancı sermaye çekmesinin gerekliliği nedeniyle vatandaşlık satın alımları için kripto kabul etmemeyi tercih etti. Karar, Bitcoin'in arka arkaya ikinci yılını kaybetme döneminde politika kısıtlamalarını yansıtıyor.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-29 11:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
+        }
+      ],
+      "Technical and ecosystem": [
+        {
+          "headline": "Ethereum Izar yükseltmesi AI güvenlik endişelerini ele almak için doğrulayıcı kesinti cezasını duraklatacak",
+          "what": "Ethereum'un 7 Ocak yükseltmesi, ağ kuantum dirençli imzalara geçerken doğrulayıcı kanıtlandırma hatalarının cezasını (doğrulayıcı kesinti) duraklatacak. Durdurma, yükseltme penceresinde doğrulayıcıları toplu mali cezalardan koruyor, ancak AI endişeleri ile kesinti mekaniklerini bağlamanın teknik gerekçesi kamu açıklamalarında belirsiz kalıyor.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-29 07:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns"
+        },
+        {
+          "headline": "Ethereum Izar yükseltmesi, kayıtlı olmayan Lido doğrulayıcıları 73 gün ödülsüz olarak çevrimdışı bırakabilir",
+          "what": "Izar yükseltmesi için taslak kurallar, yeni staking sistemine henüz kayıtlı olmayan doğrulayıcıları otomatik çıkışa zorlayabilir, 73 güne kadar ödülsüz kılabilir. Teklif, likidite staking token (stETH) sahiplerinden hiçbir işlem gerektirmez, ancak etkilenen doğrulayıcılar için zaman açısından kritik bir kayıt penceresini yaratır.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-29 09:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/"
+        }
+      ],
+      "Institutional and business": [
+        {
+          "headline": "Polygon ödeme konusuna dönüş yaparken stabil para hacminde $1 trilyon rekorunu işledi",
+          "what": "Polygon, 2026 boyunca $1 trilyon stabil para işlem hacmini kaydetti ve toplam 2,4 milyar işlem işlemede rekor kırdı. Ağ, belirgin pazarlar ödemeleri ve token ticareti ötesinde gelir çeşitlendirmesine odaklanmasını kaydırıyor.",
+          "coins": "Polygon",
+          "timeUTC": "2026-12-29 08:03 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/polygons-1t-stablecoin-year-follows-shift-toward-payments"
+        },
+        {
+          "headline": "BitMart tasfiye memurları kurucuya karşı yetkisiz kripto aktarımları nedeniyle çatışıyor",
+          "what": "Müşteri çekiş Ağustosdan beri askıda olduğundan, BitMart'ın kalan varlıkları artık tasfiye memurlarının yetkisiz transferleri işaretlemesiyle tartışılıyor. Ocak mahkeme duruşması, kullanıcılara kaç para kaldığını belirleyecek, kripto'nun en yakından izlenen iflaslarından birinin belirsizliğini artırıyor.",
+          "coins": "Çeşitli (platform genelinde)",
+          "timeUTC": "2026-12-29 09:51 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
+        },
+        {
+          "headline": "Artemis, Token Terminal tarafından satın alındıktan sonra kripto işini kapatıyor",
+          "what": "Artemis, blokzincir analitik şirketi Token Terminal tarafından satın alındıktan sonra Classic Terminal ve Artemis Sheets Plugin da dahil olmak üzere kripto hizmetlerini durdurdu. Hamle, terminal ve analitik teklifleri Token Terminal markası altında birleştiriyor.",
+          "coins": "Çeşitli (platform/araçlar)",
+          "timeUTC": "2026-12-29 03:11 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Meeting Minutes (Wednesday 30 Dec, 19:00 UTC)",
+      "typicalReaction": "Yüksek oynaklık bekleniyor. Amerika Merkez Bankası toplantı tutanakları genellikle Bitcoin ve altcoinlerde keskin hamleleri tetikler, piyasanın ABD faiz oranları ve para politikası beklentilerini yeniden hesapladığı zaman. Merkez Bankası iletişimi kripto risk iştahı için ana makro faktörü temsil ediyor."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Temeli",
+      "definition": "Fiyat ve hacim verilerinin rapor dönemi. 'UTC-day' UTC saat diliminde tam bir takvim günü anlamına gelir (00:00–23:59 UTC)."
+    },
+    {
+      "term": "Genişlik (pazar genişliği)",
+      "definition": "Yükselen veya düşen coin veya varlıkların yüzdesi. %36,6 yükselmişse, %63,4 düşmüştür. Yüksek genişlik (50%'den fazla yüksek) gücü gösterir; düşük genişlik zayıflığı gösterir."
+    },
+    {
+      "term": "Korku ve Açgözlülük Endeksi",
+      "definition": "0 (Aşırı Korku) ile 100 (Aşırı Açgözlülük) arasında değişen bir duygu ölçütü. Piyasayı yönlendiren duyguları izler. 25 altındaki değerler panik satışını; 75 üstündeki değerler aşırı iyimserliği gösterir."
+    },
+    {
+      "term": "Finansman Oranı",
+      "definition": "Tüccarların bir vadeli işlem borsasında kaldıraçlı uzun veya kısa pozisyonları tutmak için ödedikleri periyodik ücret. Pozitif oranlar uzun tüccarların kısa tüccarları ödediği anlamına gelir; negatif oranlar kısa tüccarların uzun tüccarları ödediği anlamına gelir. Yüksek pozitif oranlar tüccarların fiyatların yükseleceğine inandığını gösterir."
+    },
+    {
+      "term": "Uzun/Kısa Oranı",
+      "definition": "Fiyatların yükseleceğine bahis yapan kaldıraçlı uzun pozisyonları tutan tüccarlar ile fiyatların düşeceğine bahis yapan kısa pozisyonları tutanlar arasındaki oran. 1,68:1 oranı her 1 kısa için 1,68 uzun anlamına gelir—daha çok yükseliş eğilimi."
+    },
+    {
+      "term": "İşaret Fiyatı",
+      "definition": "Bir vadeli işlem borsasında kar/zarar ve finansman ödemelerini hesaplamak için kullanılan referans fiyatı. Genellikle manipülasyonu önlemek için son işlemlerin ve spot fiyatlarının zaman ağırlıklı ortalamasıdır."
+    },
+    {
+      "term": "Açık Faiz (OI)",
+      "definition": "Tüm tüccarlar tarafından tutulan doldurulmamış vadeli işlem sözleşmelerinin (veya USD değerinde) toplam sayısı. Artan OI yeni paranın pazara girdiğini gösterir; düşen OI tasfiyeyi veya pozisyon kapanışını gösterir."
+    },
+    {
+      "term": "Açık Faiz Değişimi",
+      "definition": "Bir dönem boyunca (genellikle bir gün) toplam açık faizde yüzde rise veya düşüş. Pozitif değişim yeni pozisyonların açıldığını gösterir; negatif değişim pozisyonların kapatıldığını gösterir."
+    },
+    {
+      "term": "Taker Alış/Satış Oranı",
+      "definition": "Bir dönem boyunca pazar alış emirleri (takerlar) ile pazar satış emirleri arasındaki oran. 1'den yukarıdaki oran daha agresif alışı (takerlar alıyor); 1'in altı daha agresif satışı (takerlar satıyor) gösterir."
+    },
+    {
+      "term": "En İyi Tüccar Uzun/Kısa Oranı",
+      "definition": "Sadece en büyük tüccarlar arasındaki uzun-kısa oranı (tüm hesapları değil). Perakende gürültüsünü filtreler, profesyonel/balina pozisyonlarının nasıl göründüğünü gösterir. Akıllı para eğilimini tanımlamak için kullanılır."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "229c6c48a90cb076"
+}

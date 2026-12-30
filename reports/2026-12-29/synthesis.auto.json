@@ -1,0 +1,184 @@
+{
+  "oneLine": "Bitcoin and Ethereum fell nearly 2% on Tuesday as market breadth collapsed to 36.6% gainers amid regulatory uncertainty and extreme fear sentiment.",
+  "caveman": "On Tuesday, Bitcoin and Ethereum both dropped about 2%, which means if you owned them, they were worth less. Most other coins also went down—only about 1 in 3 coins actually went up. The reason: traders were very scared (the fear meter hit the highest scary level). But here's something interesting: people who bet that prices would go UP were paying high fees to keep those bets open, which usually means people think prices might go higher later. Meanwhile, hacks kept happening—the Coinbase exchange got stolen from again, and other exchanges had problems too. Tomorrow the US Federal Reserve is releasing important meeting notes, which usually makes crypto jump around a lot. Overall, it was a pretty worrying day.",
+  "priceVolumeSummary": "Bitcoin fell 1.92-1.93% across all major venues with strong agreement on price, while Ethereum dropped 2.33%. Binance led trading volume at $9.2 billion for Bitcoin and $5.8 billion for Ethereum, with OKX close behind, indicating robust but risk-off activity.",
+  "positioningSummary": "Despite price weakness, funding rates remained solidly positive—OKX Bitcoin paying 6.71% annualized and Bybit 10.95%—signaling that traders holding leveraged long positions still believe in higher prices ahead. Open interest grew slightly (Bitcoin +1.19% by coin count), and the biggest traders maintained moderate long bias (top-trader ratio 1.91:1 for Bitcoin), though taker buy/sell ratios showed mixed conviction with slightly more buying in Bitcoin (1.06) but more selling in Ethereum (0.99). Market breadth was deeply weak at only 36.6% gainers, and fear sentiment hit extreme levels (12/100), indicating most traders were nervous.",
+  "stocksSummary": "Asian stock markets showed weakness on 2026-12-29: South Korea's SK Hynix fell 2.39% and Samsung slipped 0.58%, while Hong Kong's MiniMax dropped 3.13% (though Zhipu AI gained 2.89%). Chinese stocks weakened, with CXMT down 5.54%. US equities also declined (SPY -0.31%, Nasdaq -0.64%), and commodities fell broadly with gold down 1.73%, crude oils down 1.4–1.9%, while the dollar strengthened (+0.47%). This broad weakness across stocks and commodities reflected risk-off sentiment that also pressured crypto.",
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "explanation": "MAGMA surged 234.56% with $2.86 billion in volume, the highest among all movers. No clear public announcement or catalyst emerged in news sources; the move appears driven by sentiment or unreported trading activity.",
+      "hasCause": false
+    },
+    {
+      "symbol": "CLOUSDT",
+      "explanation": "CLO rallied 92.76% on $282 million volume. No specific news or exchange announcement identified the catalyst.",
+      "hasCause": false
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "explanation": "SKYAI crashed 59.27% despite $337 million volume. No public cause or negative news appears to explain the sharp decline.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Coinbase Christmas Day hack: $86 million stolen after 19 months of preparation",
+        "what": "Analysts traced 460 test transactions and determined the attacker spent 19 months probing Coinbase's deposit system before the main theft on December 25. The attacker used an automated script to exploit a bug: watching fake deposits arrive, then withdrawing 99% of account balances repeatedly, ultimately stealing $86 million in USDC and cbBTC. The bot created $178 million in apparent deposits while stealing only the existing funds—a critical distinction showing the attacker targeted account balances, not the fake credits themselves.",
+        "coins": "USDC, Bitcoin",
+        "timeUTC": "2026-12-29 15:36 UTC (Decrypt analysis published)",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+      },
+      {
+        "headline": "Federal judge halts CFTC approval of single-stock perpetual futures",
+        "what": "A US judge ruled the CFTC acted unlawfully in approving never-expiring single-stock futures contracts, finding them likely to be SEC-regulated security-based swaps instead. The stay blocks products from Kalshi and Coinbase that would let traders bet on individual US stocks with no expiration date. The ruling adds regulatory uncertainty to crypto derivatives markets and raises questions about where federal agencies' authority ends.",
+        "coins": "Regulatory (affects all crypto derivatives)",
+        "timeUTC": "2026-12-29 13:01 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+      },
+      {
+        "headline": "South Korea plans to ease blockchain restrictions for financial institutions",
+        "what": "South Korea's Fair Trade Commission announced plans to reduce barriers to crypto adoption among banks and brokers, including allowing liquidity providers to reduce concentration risk in large exchanges. The move signals a policy shift toward institutional blockchain participation and clearer regulatory pathways in a major crypto market.",
+        "coins": "All (regulatory tailwind)",
+        "timeUTC": "2026-12-29 01:32 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+      }
+    ],
+    "groups": {
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Brasil Bitcoin exchange halts operations after $6.7 million hack",
+          "what": "Brasil Bitcoin suspended operations following a suspected $6.7 million theft, occurring less than three weeks after the exchange published its first proof-of-reserves report. The timing raises concerns about the adequacy of disclosure and security protocols at smaller regional exchanges.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-29 11:08 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
+        },
+        {
+          "headline": "Initia blockchain shuts down after $6.8 million in exploits",
+          "what": "Initia announced it is sunsetting its blockchain following three separate exploits that cost the network approximately $6.8 million. The team is migrating the Initia token to Ethereum as a standard ERC-20 token, abandoning the original chain.",
+          "coins": "Initia",
+          "timeUTC": "2026-12-29 09:17 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+        },
+        {
+          "headline": "Solana lender Save to shut down after $10,000 exploit, citing AI security risks",
+          "what": "Save, a Solana lending protocol that operated for five years, announced it is winding down following a $10,000 exploit affecting three lending pools. The team cited AI security risks as a factor in the decision, though the exploit itself was relatively small compared to other recent incidents.",
+          "coins": "SOL",
+          "timeUTC": "2026-12-29 09:46 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks"
+        }
+      ],
+      "Regulation and policy": [
+        {
+          "headline": "Argentina rules out crypto payments for citizenship amid economic crisis",
+          "what": "Argentina decided not to accept cryptocurrency for citizenship purchases, citing economic recession and the need to attract traditional foreign capital for debt repayment. The decision reflects policy constraints during Bitcoin's second consecutive year of annual losses.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-29 11:33 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession"
+        }
+      ],
+      "Technical and ecosystem": [
+        {
+          "headline": "Ethereum Izar upgrade set to pause attester slashing to address AI security concerns",
+          "what": "Ethereum's January 7 upgrade will pause penalties for validator attestation errors (attester slashing) while the network transitions to quantum-resistant signatures. The pause protects validators from mass financial penalties during the upgrade window, though the technical rationale for linking AI concerns to slashing mechanics remains unclear in public statements.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-29 07:35 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns"
+        },
+        {
+          "headline": "Ethereum Izar upgrade could force unregistered Lido validators offline for 73 days without rewards",
+          "what": "Draft rules for the Izar upgrade could force validators not yet registered for the new staking system into automatic exit, leaving them without rewards for up to 73 days. The proposal requires no action from liquid staking token (stETH) holders but creates a time-critical registration window for affected validators.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-29 09:00 UTC",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/"
+        }
+      ],
+      "Institutional and business": [
+        {
+          "headline": "Polygon processed record $1 trillion in stablecoin volume as it pivots to payments",
+          "what": "Polygon recorded $1 trillion in stablecoin transaction volume during 2026 while processing a record 2.4 billion total transactions. The network is shifting focus toward emerging-market payments use cases and revenue diversification beyond token trading.",
+          "coins": "Polygon",
+          "timeUTC": "2026-12-29 08:03 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/polygons-1t-stablecoin-year-follows-shift-toward-payments"
+        },
+        {
+          "headline": "BitMart liquidators clash with founder over unauthorized crypto transfers",
+          "what": "With customer withdrawals suspended since August, BitMart's remaining assets are now contested as liquidators flag unauthorized transfers. A January court hearing will determine how much is left to return to users, adding uncertainty to one of crypto's most closely watched insolvency cases.",
+          "coins": "Various (platform-wide)",
+          "timeUTC": "2026-12-29 09:51 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers"
+        },
+        {
+          "headline": "Artemis shuts down crypto business following acquisition by Token Terminal",
+          "what": "Artemis discontinued its crypto services including Classic Terminal and Artemis Sheets Plugin following its acquisition by blockchain analytics company Token Terminal. The move consolidates terminal and analytics offerings under Token Terminal's brand.",
+          "coins": "Various (platform/tools)",
+          "timeUTC": "2026-12-29 03:11 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "FOMC Meeting Minutes (Wednesday 30 Dec, 19:00 UTC)",
+      "typicalReaction": "High volatility expected. Federal Reserve meeting notes typically drive sharp moves in Bitcoin and altcoins as the market recalibrates expectations for US interest rates and monetary policy. Fed communication is a major macro driver for crypto risk appetite."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Basis",
+      "definition": "The reporting period for price and volume data. 'UTC-day' means a full calendar day in UTC timezone (00:00–23:59 UTC)."
+    },
+    {
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of coins or assets that moved up versus down on the day. If 36.6% are up, then 63.4% are down. High breadth (more than 50% up) suggests strength; low breadth suggests weakness."
+    },
+    {
+      "term": "Fear & Greed Index",
+      "definition": "A sentiment gauge ranging from 0 (Extreme Fear) to 100 (Extreme Greed). It tracks emotions driving the market. Values below 25 signal panic selling; above 75 signal excessive optimism."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "The periodic fee traders pay to hold leveraged long or short positions on a futures exchange. Positive rates mean long traders pay shorts; negative rates mean shorts pay longs. High positive rates suggest traders expect prices to rise."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders holding leveraged long positions (betting prices will rise) versus short positions (betting prices will fall). A ratio of 1.68:1 means 1.68 longs for every 1 short—more bullish bias."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used to calculate profits/losses and funding payments on a futures exchange. It's often a time-weighted average of recent trades and spot prices to prevent manipulation."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total number of unfilled futures contracts (or value in USD) held by all traders combined. Rising OI suggests new money entering the market; falling OI suggests liquidations or position closures."
+    },
+    {
+      "term": "Open-interest change",
+      "definition": "The percentage rise or fall in total open interest over a period (usually a day). Positive change means new positions are being opened; negative change means positions are being closed."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of market-buy orders (takers) to market-sell orders over a period. A ratio above 1 means more aggressive buying (takers buying); below 1 means more aggressive selling (takers selling)."
+    },
+    {
+      "term": "Top-trader long/short ratio",
+      "definition": "The long-to-short ratio among the largest traders only (not all accounts). It filters out retail noise to show what professional/whale positions look like. Used to identify smart-money bias."
+    }
+  ],
+  "_source": "cli"
+}
