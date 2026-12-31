@@ -1,12 +1,12 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-31T09:00:27.517Z",
+  "generatedAt": "2026-12-31T10:04:13.740Z",
   "count": 197,
   "counts": {
     "total": 197,
     "market": 110,
     "divergence": 87,
-    "degraded": 1
+    "degraded": 0
   },
   "latest": "2026-12-30",
   "head": 500,
@@ -20,11 +20,11 @@
       "widest": null,
       "macro": {
         "BTC": 4.003737959856485,
-        "ETH": 3.5379
+        "ETH": 3.878
       },
-      "marketSummary": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
-      "newsCount": 0,
+      "marketSummary": "Federal Reserve officials signaled larger rate hikes after inflation progress stalled; Bitcoin and Ethereum each rose about 4% on the day while traders rotated into speculative altcoins, though traditional equities fell on the hawkish guidance.",
+      "oneLine": "Federal Reserve officials signaled larger rate hikes after inflation progress stalled; Bitcoin and Ethereum each rose about 4% on the day while traders rotated into speculative altcoins, though traditional equities fell on the hawkish guidance.",
+      "newsCount": 10,
       "topMover": {
         "symbol": "REDUSDT",
         "chgPct": 52.84394116881428
@@ -37,14 +37,12 @@
         "Gate"
       ],
       "languages": [
-        "en"
+        "en",
+        "tr",
+        "zh"
       ],
-      "status": "degraded",
-      "degradedReasons": [
-        "narrative fell back to data-only (CLI-only backend)",
-        "tr report unavailable",
-        "zh report unavailable"
-      ],
+      "status": "ok",
+      "degradedReasons": [],
       "flagged": [],
       "files": {
         "html": "reports/2026-12-30/summary_2026-12-30.html",

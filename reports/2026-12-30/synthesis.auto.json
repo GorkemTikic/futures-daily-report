@@ -1,0 +1,164 @@
+{
+  "oneLine": "Federal Reserve officials signaled larger rate hikes after inflation progress stalled; Bitcoin and Ethereum each rose about 4% on the day while traders rotated into speculative altcoins, though traditional equities fell on the hawkish guidance.",
+  "caveman": "On Wednesday, the people in charge of US money (the Federal Reserve) said they might make borrowing more expensive to fight inflation that wasn't going away. This usually makes investment prices fall because borrowed money gets harder to afford. But Bitcoin went up 4% anyway, and so did Ethereum. This meant some people saw it as a good time to buy. Meanwhile, the smaller digital coins were wildly jumping around — some up 50%, which is super risky. Regular stocks and company shares fell a little (down less than 1%), which makes sense: expensive borrowing hurts businesses. It was a confusing, mixed day — good for crypto but bad for regular stocks.",
+  "priceVolumeSummary": "Bitcoin and Ethereum prices aligned closely across five major exchanges. Bitcoin volume concentrated on Binance at $11.3 billion USD, while Ethereum saw substantial volume across both OKX ($5.8 billion) and Binance ($7.1 billion).",
+  "positioningSummary": "Traders held heavily bullish positioning on both Bitcoin and Ethereum. Bitcoin showed a 2:1 long-to-short ratio on Binance, meaning twice as many traders bet on higher prices as lower prices. Funding rates remained very high at 10–11% annualized on most venues, meaning traders who bet long had to pay those betting short — this happens when traders expect prices to rise. Bitcoin open interest (total value of all futures) grew 3.5%, though the actual number of Bitcoin contracts fell 0.5%, showing traders paid higher prices for the same amount of leverage. The taker buy/sell ratio of 0.97 showed slightly more aggressive selling than buying among active traders, hinting at modest underlying weakness despite the net bullish tilt.",
+  "stocksSummary": "Asian semiconductor stocks fell: SK Hynix and Samsung Electronics each declined around 2%, while the South Korean stock index dropped 1.1%. Hong Kong tech stocks also declined, with MiniMax down 3.7% and Zhipu AI down 3.0%. These moves reflected broader risk-off sentiment after hawkish US Federal Reserve guidance. Traditional equity markets globally fell: US S&P 500 down 0.9%, Nasdaq down 0.8%; gold rallied 1.3% as a safe haven. Commodities showed mixed action — crude oil and copper each rose around 4%, while natural gas fell slightly.",
+  "movers": [
+    {
+      "symbol": "REDUSDT",
+      "explanation": "RED surged 52.8% over the UTC day but remained well below its intraday high of $0.167. Volume was substantial at $441 million USD. No clear public cause; likely driven by speculative buying across microcaps as risk sentiment shifted.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ENJUSDT",
+      "explanation": "ENJ climbed 39.6% intraday with strong 24-hour momentum at +41.8%. Volume reached $117 million USD. No specific event drove the move; possibly connected to general altcoin strength following the FOMC minutes.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BANUSDT",
+      "explanation": "BAN rose 38.1% during the UTC day, with most gains concentrated on the report day itself (only +4.8% over the prior 24 hours). Volume of $70 million USD. No confirmed trigger; consistent with broad altcoin rotation into riskier assets.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Federal Reserve officials signal larger rate hikes as inflation progress stalls",
+        "what": "The Federal Open Market Committee released December meeting minutes at 19:00 UTC showing policymakers considered larger interest rate increases as inflation progress had stalled. This triggered initial selling but Bitcoin recovered, suggesting markets repriced the hawkish stance as a potential longer-term positive for digital assets.",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-30 19:00",
+        "source": "Federal Reserve / Cointelegraph",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      },
+      {
+        "headline": "Coinbase confirms Christmas Day hack cost $87.5 million, blames Solana deposit software bug",
+        "what": "Coinbase publicly disclosed details of the December 25 security breach, confirming the attacker exploited a vulnerability in its Solana deposit processing system. The exchange had not previously disclosed the loss amount.",
+        "coins": "SOL",
+        "timeUTC": "2026-12-30 15:43",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+      },
+      {
+        "headline": "21Shares to close three crypto staking ETFs by early February",
+        "what": "The Swiss ETF issuer announced plans to liquidate its Dogecoin (TDOG), Ethereum Staking (TETH), and Solana Staking (TSOL) funds by early February 2027 due to muted investor demand. Expected to trigger selling pressure in those assets during the wind-down.",
+        "coins": "DOGE, ETH, SOL",
+        "timeUTC": "2026-12-30 16:14",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Trump signs DEATH BETS Act, banning prediction market wagers on war and assassination",
+          "what": "President Trump signed legislation prohibiting bets on wars and deaths on US prediction markets, addressing concerns about insider trading on platforms like Polymarket. This was the first bill regulating prediction markets passed by Congress.",
+          "coins": "None directly",
+          "timeUTC": "2026-12-30 18:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        },
+        {
+          "headline": "New York aligns stablecoin rules with GENIUS Act ahead of January rollout",
+          "what": "New York's financial regulator updated its stablecoin regulatory framework to align with the new federal GENIUS Act, positioning itself for continued supervision of stablecoin issuers under the state framework.",
+          "coins": "Stablecoins",
+          "timeUTC": "2026-12-30 16:42",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Ethereum ETF outflows fell 85% in December, led by BlackRock strength",
+          "what": "December saw a sharp improvement in Ethereum ETF fund flows, with outflows down 85% compared to prior months. BlackRock's ETHA fund accounted for the entire positive swing, while other Ethereum staking and spot funds continued seeing withdrawals overall.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-30 03:03",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/"
+        },
+        {
+          "headline": "Bitcoin ETF year 2026 tracking toward first net outflows since launch",
+          "what": "Analysis shows US spot Bitcoin ETFs are on track for their first year of net outflows since the funds launched in 2024, with $7.34 billion withdrawn year-to-date despite strong 2024 inflows.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-30 09:34",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Crypto hack losses hit record $9 billion in 2026, more than tripling 2025",
+          "what": "DefiLlama reported total losses from hacks and exploits reached $9 billion in 2026, more than three times the $2.6 billion lost in 2025. Most losses came from failures in key management, infrastructure, and processes rather than isolated code bugs.",
+          "coins": "Various",
+          "timeUTC": "2026-12-30 07:21",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+        }
+      ],
+      "Technical and security": [
+        {
+          "headline": "NSA names cryptographic algorithms at risk from AI advances",
+          "what": "US government agencies flagged elliptic-curve cryptography algorithms used in Bitcoin, Ethereum, and other systems as vulnerable to future AI-assisted attacks. The warning prompted discussions among Ethereum developers about accelerating migration to quantum-resistant signature schemes.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-30 03:46",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+        },
+        {
+          "headline": "Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
+          "what": "Ethereum developer Vitalik Buterin outlined the protocol's roadmap to quantum-resistant wallet signatures, with a second testnet (Hegota upgrade) launched to allow developers to prepare. The migration happens 'behind the scenes' without immediate user action required.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-30 02:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (Thu 31 Dec, 13:30 UTC) — high-impact US economic data",
+      "typicalReaction": "Weak jobs data typically pushes risk assets higher (crypto included) as it signals potential rate-cut pressure; strong data pushes risk assets lower. Expect volatility in crypto and equities ahead of release."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Altcoins",
+      "definition": "Cryptocurrencies other than Bitcoin; includes Ethereum, Solana, and thousands of smaller digital currencies."
+    },
+    {
+      "term": "Funding rate",
+      "definition": "A periodic payment between traders holding long (betting up) and short (betting down) positions in perpetual futures. High positive rates mean long traders pay shorts, signaling bullish sentiment."
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "The ratio of traders betting prices will rise (longs) to traders betting prices will fall (shorts). A ratio of 2:1 means twice as many longs as shorts."
+    },
+    {
+      "term": "Mark price",
+      "definition": "The reference price used by exchanges to calculate profit/loss on futures positions; tracks the actual market price closely to prevent extreme gaps."
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "The total value of all open futures contracts for an asset. Growing open interest can signal strengthening trend; shrinking OI can signal trend exhaustion."
+    },
+    {
+      "term": "Open interest change",
+      "definition": "The percentage increase or decrease in open interest over a time period. Positive change with rising price signals strong bullish conviction; with falling price signals potential trap."
+    },
+    {
+      "term": "Perpetual futures",
+      "definition": "Futures contracts with no expiration date, allowing traders to hold leveraged positions indefinitely. Most crypto derivatives are perpetuals."
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "The ratio of aggressive buy orders (takers) to aggressive sell orders. A ratio below 1.0 means more aggressive selling pressure; above 1.0 means more aggressive buying."
+    },
+    {
+      "term": "Venue",
+      "definition": "A cryptocurrency exchange or trading platform where traders buy, sell, and trade futures (e.g., Binance, OKX, Bybit)."
+    }
+  ],
+  "_source": "cli"
+}

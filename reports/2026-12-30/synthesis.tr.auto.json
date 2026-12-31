@@ -1,0 +1,165 @@
+{
+  "oneLine": "Federal Reserve yetkililer, enflasyon ilerlediğinde durduğunu sinyalize ettikten sonra daha büyük faiz artışlarından bahsettiler; Bitcoin ve Ethereum gün içinde yaklaşık %4 oranında yükselirken, tüccarlar spekülatif altcoinlara kaydı yapmasına rağmen, geleneksel borsalar bu dovişçi kılavuzluk üzerine düştü.",
+  "caveman": "Çarşamba günü, Amerikadaki paranın başında olanlar (Federal Reserve) enflasyonla mücadele için borçlanmayı daha pahalı hale getirmeyi düşünebileceklerini söylediler. Böyle durumlar normalde yatırım fiyatlarını düşürüyor çünkü borçlanan para almak daha zor hale geliyor. Ama Bitcoin yine de %4 yükseldi, Ethereum de öyle. Bu da bazı insanlar için satın almak iyi bir zaman gibiydi. Bu arada, küçük dijital paralar çılgın gibi sıçrıyordu — bazıları %50 yukarı, bu çok riskli. Normal hisse senetleri ve şirket payları biraz düştü (1%'den az), bu mantıklı: pahalı borçlanma işletmelere zarar veriyor. Garip, karışık bir gün oldu — kripto için iyi ama normal borsalar için kötü.",
+  "priceVolumeSummary": "Bitcoin ve Ethereum fiyatları beş büyük borsada yakından hizalandı. Bitcoin hacmi Binance'de 11,3 milyar USD'de yoğunlaştı, Ethereum ise hem OKX'te (5,8 milyar) hem de Binance'de (7,1 milyar) kayda değer hacim gördü.",
+  "positioningSummary": "Tüccarlar Bitcoin ve Ethereum'da ağır bir şekilde yükseliş odaklı pozisyon tutuyorlardı. Bitcoin, Binance'de 2:1'lik bir uzun/kısa oranı gösterdi, bu da fiyatların yükselmesine bahis yapan tüccarların düşmesine bahis yapanlardan iki kat fazla olduğu anlamına geliyordu. Finansman oranları çoğu borsada yıllık %10–11 olarak çok yüksek kaldı, bu da uzun pozisyon alan tüccarların kısa pozisyon alanlara ödeme yapmak zorunda olduğu anlamına geliyordu — bu fiyatların yükselmesini beklediğinde meydana gelir. Bitcoin açık faiz (tüm vadeli işlemlerin toplam değeri) %3,5 oranında arttı, ancak Bitcoin kontratlarının gerçek sayısı %0,5 düştü; bu, tüccarların aynı miktarda kaldıraç için daha yüksek fiyatlar ödediklerini gösteriyordu. 0,97 olan alıcı/satıcı satış oranı, net yükseliş eğilimlerine rağmen, aktif tüccarlar arasında satışlardan biraz daha agresif satışlar gösteriyor ve mütevazı bir alttaki zayıflığa işaret ediyor.",
+  "stocksSummary": "Asya yarıiletken hisseleri düştü: SK Hynix ve Samsung Electronics her biri yaklaşık %2 oranında düştü, Güney Kore hisse senedi endeksi %1,1 düştü. Hong Kong teknoloji hisseleri de düştü; MiniMax %3,7 ve Zhipu AI %3,0 düştü. Bu hareketler, agresif ABD Merkez Bankası kılavuzluğundan sonra daha geniş bir risk-off duyarlılığını yansıttı. Küresel geleneksel hisse senedi piyasaları düştü: ABD S&P 500 %0,9 aşağı, Nasdaq %0,8 aşağı; altın güvenli bir liman olarak %1,3 oranında yükseldi. Emtialar karışık bir görünüm gösterdi — ham petrol ve bakır her biri yaklaşık %4 oranında yükseldi, doğal gaz ise hafif düştü.",
+  "movers": [
+    {
+      "symbol": "REDUSDT",
+      "explanation": "RED, UTC günü boyunca %52,8 oranında yükseldi ancak gün içi en yüksek 0,167 dolarına kıyasla çok daha düşük kaldı. Hacim, 441 milyon USD'de kayda değerdi. Net bir halk nedeni yoktu; muhtemelen risk duyarlılığı değiştikçe mikro kapaklar arasında spekülatif satın almadan kaynaklandı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "ENJUSDT",
+      "explanation": "ENJ, gün içinde %39,6 oranında yükseldi ve 24 saatlik güçlü momentum +41,8% oldu. Hacim 117 milyon USD'ye ulaştı. Özel bir olay tarafından tetiklenen belirli bir hareket yoktu; muhtemelen FOMC tutanakları izledikten sonra genel altcoin gücüyle bağlantılı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "BANUSDT",
+      "explanation": "BAN, UTC günü boyunca %38,1 oranında yükseldi; kazançların çoğu rapor günü içinde yoğunlaştı (önceki 24 saat içinde yalnızca +4,8%). 70 milyon USD hacmi. Doğrulanmış tetikleyici yoktu; daha riskli varlıklara geniş altcoin rotasyonuyla uyumlu.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Federal Reserve yetkilileri, enflasyon ilerlemesi durduğunda daha büyük faiz artışlarından bahsediyor",
+        "what": "Federal Açık Piyasa Komitesi, Aralık toplantısı tutanaklarını 19:00 UTC'de yayınladı; politika yapıcılar enflasyon ilerlediğinde durdukça daha büyük faiz artışlarını düşündüğünü gösterdi. Bu başlangıçta satışları tetikledi ama Bitcoin toparlandı; piyasalar bu dovişçi duruşu dijital varlıklar için potansiyel olarak uzun vadeli bir olumlu olarak yeniden fiyatlandırdı.",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-30 19:00",
+        "source": "Federal Reserve / Cointelegraph",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      },
+      {
+        "headline": "Coinbase, Noel Günü hackinin 87,5 milyon dolara mal olduğunu doğruladı; Solana para yatırma yazılım hatasını suçladı",
+        "what": "Coinbase, 25 Aralık güvenlik ihlalinin ayrıntılarını kamuya açıkladı; saldırganın Solana para yatırma işleme sisteminde bir güvenlik açığından yararlandığını doğruladı. Borsa daha önce kayıp tutarını açıklamamıştı.",
+        "coins": "SOL",
+        "timeUTC": "2026-12-30 15:43",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+      },
+      {
+        "headline": "21Shares, üç kripto bahis ETF'sini Şubat başında kapatacak",
+        "what": "İsviçre merkezli ETF ihraççı, Dogecoin (TDOG), Ethereum Staking (TETH) ve Solana Staking (TSOL) fonlarını 2027 Şubat başında likide etme planlarını duyurdu; zayıf yatırımcı talebinden dolayı. Rüzgar sırasında bu varlıklarda satış baskısını tetiklemeyi bekleniyor.",
+        "coins": "DOGE, ETH, SOL",
+        "timeUTC": "2026-12-30 16:14",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "Trump, savaş ve suikast üzerine bahis yapmayı yasaklayan DEATH BETS Kanununu imzaladı",
+          "what": "Başkan Trump, ABD tahmin piyasalarında savaş ve ölümler üzerine bahis yapmayı yasaklayan mevzuatı imzaladı; Polymarket gibi platformlardaki içeriden öğrenenlerin ticaretinden kaynaklanan endişeleri gidermek. Bu, Kongre tarafından geçirilen tahmin piyasalarını düzenleyen ilk kanundu.",
+          "coins": "None directly",
+          "timeUTC": "2026-12-30 18:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        },
+        {
+          "headline": "New York, Ocak lansmanından önce stabilcoin kurallarını GENIUS Yasası'yla uyumlu hale getirir",
+          "what": "New York'un finansal düzenlemesi, stablecoin düzenleyici çerçevesini yeni federal GENIUS Yasası'yla uyumlu hale getirmek için güncelledi; devlet çerçevesi kapsamında stabilcoin ihraççılarının gözetiminden devam etme konumunu aldı.",
+          "coins": "Stablecoins",
+          "timeUTC": "2026-12-30 16:42",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Ethereum ETF çıkışları Aralık ayında %85 düştü; BlackRock gücüyle başında",
+          "what": "Aralık ayı, Ethereum ETF fonlarının akışında keskin bir iyileşme gördü; çıkışlar önceki aylara kıyasla %85 düştü. BlackRock'ın ETHA fonu tüm olumlu dönüşü sağlarken, diğer Ethereum bahisleme ve spot fonları genel olarak para çekişlerine devam etti.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-30 03:03",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/"
+        },
+        {
+          "headline": "Bitcoin ETF yılı 2026, lansmandan bu yana ilk net çıkışlara doğru gidiyor",
+          "what": "Analiz, ABD spot Bitcoin ETF'lerinin fonlar 2024'te başladığından bu yana ilk yıllık net çıkışlara doğru gittiğini gösteriyor; 2024'teki güçlü girişlere rağmen yıl başından itibaren 7,34 milyar dolar çekildi.",
+          "coins": "BTC",
+          "timeUTC": "2026-12-30 09:34",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Kripto hack kayıpları 2026'da rekor 9 milyar dolara ulaştı; 2025'teki 3 kattan fazla",
+          "what": "DefiLlama, hack ve istismarlardan kaynaklanan toplam kayıpların 2026'da 9 milyar dolara ulaştığını bildirdi; 2025'teki 2,6 milyar dolardan 3 kattan fazla. Çoğu kayıp, ayrı kod hatalarından ziyade anahtar yönetimi, altyapı ve süreçlerdeki başarısızlıklardan kaynaklandı.",
+          "coins": "Various",
+          "timeUTC": "2026-12-30 07:21",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+        }
+      ],
+      "Technical and security": [
+        {
+          "headline": "NSA, yapay zeka gelişmelerinden risk altında olan kriptografik algoritmaları adlandırıyor",
+          "what": "ABD hükümet kurumları, Bitcoin, Ethereum ve diğer sistemlerde kullanılan eliptik eğri kriptografi algoritmalarını gelecekteki yapay zeka destekli saldırılara karşı açık olarak işaretledi. Uyarı, Ethereum geliştiricileri arasında kuantum dirençli imza şemalarına göç etmeyi hızlandırmak hakkında tartışmaları tetikledi.",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-30 03:46",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+        },
+        {
+          "headline": "Vitalik Buterin, Ethereum'un kuantum güvenli cüzdanlara planlanan geçişini detaylandırıyor",
+          "what": "Ethereum geliştirici Vitalik Buterin, protokolün kuantum dirençli cüzdan imzalarına geçiş yolunu detaylandırdı; ikinci bir test ağı (Hegota yükseltmesi) geliştiricilerin hazırlanmasını sağlamak için başlatıldı. Göç, hemen kullanıcı işlemi gerektirmeden 'perde arkasında' gerçekleşir.",
+          "coins": "ETH",
+          "timeUTC": "2026-12-30 02:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (Thu 31 Dec, 13:30 UTC) — high-impact US economic data",
+      "typicalReaction": "Zayıf iş verileri, tipik olarak risk varlıklarını yükseltir (kripto dahil) çünkü potansiyel faiz indirim baskısını işaret eder; güçlü veriler risk varlıklarını alçaltır. Yayından önce kripto ve borsalarda oynaklık beklenebilir."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Altcoinler",
+      "definition": "Bitcoin dışındaki kripto paralar; Ethereum, Solana ve binlerce küçük dijital parayı içerir."
+    },
+    {
+      "term": "Finansman oranı",
+      "definition": "Vadeli işlemlerde uzun pozisyon tutan (yukarı bahisleri yapan) ve kısa pozisyon tutan (aşağı bahisleri yapan) tüccarlar arasında periyodik ödeme. Yüksek pozitif oranlar uzun tüccarların kısa olanlara ödeme yaptığı anlamına gelir; yükseliş duyarlılığını işaret eder."
+    },
+    {
+      "term": "Uzun/kısa oranı",
+      "definition": "Fiyatların yükseleceğine bahis yapan (uzun) tüccarların, fiyatların düşeceğine bahis yapan (kısa) tüccarların oranı. 2:1 oranı, kısa yapanlara bahis yapanlardan iki kat fazla uzun bahis yapanlar olduğu anlamına gelir."
+    },
+    {
+      "term": "İşaret fiyatı",
+      "definition": "Borsalar tarafından vadeli işlem pozisyonlarında kâr/zararı hesaplamak için kullanılan referans fiyat; aşırı boşlukları önlemek için gerçek pazar fiyatına yakından takip eder."
+    },
+    {
+      "term": "Açık faiz (AÇF)",
+      "definition": "Bir varlık için açık tüm vadeli işlem sözleşmelerinin toplam değeri. Açık faizin büyümesi güçlenen trendi işaret edebilir; azalan AÇF trend tükenmesini işaret edebilir."
+    },
+    {
+      "term": "Açık faiz değişimi",
+      "definition": "Belirli bir zaman diliminde açık faiz yüzdesinin artışı veya azalışı. Yükselen fiyatla pozitif değişim güçlü yükseliş inancını işaret eder; düşen fiyatla potansiyel tuzağı işaret eder."
+    },
+    {
+      "term": "Ebedi vadeli işlemler",
+      "definition": "Son kullanma tarihi olmayan vadeli işlem sözleşmeleri; tüccarların kaldıraçlı pozisyonları süresiz olarak tutmasını sağlar. Çoğu kripto türev ebedi vadeli işlemdir."
+    },
+    {
+      "term": "Alıcı/satıcı satış oranı",
+      "definition": "Agresif satın alma emirlerine (alanlar) karşı agresif satış emirlerinin (taşıyanlar) oranı. 1,0'in altındaki oran daha agresif satış baskısı anlamına gelir; 1,0'in üzerinde daha agresif satın alma anlamına gelir."
+    },
+    {
+      "term": "Mekan",
+      "definition": "Tüccarların kriptoloji borsası veya alım satım platformu; vadeli işlemleri alıp sattıkları ve ticaret yaptıkları yer (ör. Binance, OKX, Bybit)."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "d41945bf5d89adce"
+}

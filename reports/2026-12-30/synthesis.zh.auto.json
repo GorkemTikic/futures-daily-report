@@ -1,0 +1,165 @@
+{
+  "oneLine": "美联储官员暗示通胀进展停滞后可能进一步加息；比特币和以太坊各上涨约4%，交易者轮转至高风险山寨币，但传统股市因美联储鹰派态度而下跌。",
+  "caveman": "周三，美国央行的官员说他们可能会提高借贷成本来对付不会消退的通胀。这通常会让投资价格下跌，因为借钱会变得更贵。但比特币反而上涨了4%，以太坊也是。这意味着有些人认为这是个买入的好机会。同时，小币种波动极大——有的涨了50%，风险非常高。普通股票和公司股份小幅下跌（跌幅不到1%），这说得通：借贷成本高会伤害企业。这是一个矛盾的日子——对加密货币有利，但对普通股票不利。",
+  "priceVolumeSummary": "比特币和以太坊价格在五大交易所走势紧密。比特币成交量集中在币安，达113亿美元，以太坊在欧易（58亿美元）和币安（71亿美元）都有较大成交量。",
+  "positioningSummary": "交易者在比特币和以太坊上都持有极度看涨头寸。币安比特币的多空比达2:1，意味着看涨的交易者是看跌的两倍。资金费率维持极高水平，大多数交易所在10-11%的年化水平，这意味着持多头的交易者需要支付给持空头的交易者——通常代表市场预期价格上升。比特币未平仓头寸增长3.5%，尽管实际合约数量下降0.5%，表明交易者用更高的价格购买相同规模的杠杆。主动买入卖出比为0.97，显示活跃交易者中稍微偏向卖出而非买入，暗示尽管净头寸看涨，底层可能存在温和的疲弱迹象。",
+  "stocksSummary": "亚洲芯片股下跌：SK海力士和三星电子各下跌约2%，韩国股指下跌1.1%。香港科技股也下滑，云从科技下跌3.7%，智谱AI下跌3.0%。这些跌幅反映了美联储鹰派指引后的更广泛风险规避情绪。全球传统股市普遍下跌：美国标普500指数下跌0.9%，纳斯达克下跌0.8%；黄金上涨1.3%作为避险资产。大宗商品表现不一——原油和铜各上涨约4%，天然气小幅下跌。",
+  "movers": [
+    {
+      "symbol": "REDUSDT",
+      "explanation": "RED在协调时当日飙升52.8%，但仍远低于日内高点0.167美元。成交量达4.41亿美元。无明确公开原因；可能因风险情绪转变后微盘币投机买盘推动。",
+      "hasCause": false
+    },
+    {
+      "symbol": "ENJUSDT",
+      "explanation": "ENJ日内涨幅39.6%，24小时动量强劲，达+41.8%。成交量达1.17亿美元。无特定事件驱动；可能与美联储会议纪要后的广泛山寨币强势有关。",
+      "hasCause": false
+    },
+    {
+      "symbol": "BANUSDT",
+      "explanation": "BAN在协调时当日上涨38.1%，大部分涨幅集中在报告发布当天（之前24小时仅+4.8%）。成交量达7000万美元。无确认触发因素；符合风险资产轮转的广泛山寨币走势。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "美联储官员因通胀进展停滞暗示将进行更大幅度加息",
+        "what": "美联储公开市场委员会在协调时19:00公布12月会议纪要，显示政策制定者考虑进一步加息以应对停滞的通胀进展。这初步引发卖盘，但比特币随后反弹，表明市场将这一鹰派立场重新解读为对数字资产的潜在长期利好。",
+        "coins": "BTC, ETH",
+        "timeUTC": "2026-12-30 19:00",
+        "source": "Federal Reserve / Cointelegraph",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      },
+      {
+        "headline": "币安确认圣诞节黑客事件造成8750万美元损失，归咎于Solana充值软件漏洞",
+        "what": "币安公开披露12月25日安全漏洞的详细情况，确认攻击者利用了其Solana充值处理系统中的一个漏洞。交易所之前未曾披露损失金额。",
+        "coins": "SOL",
+        "timeUTC": "2026-12-30 15:43",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+      },
+      {
+        "headline": "21Shares将在2月初关闭三只加密质押ETF",
+        "what": "瑞士ETF发行商宣布计划在2027年2月初清盘其狗狗币（TDOG）、以太坊质押（TETH）和Solana质押（TSOL）基金，原因是投资者需求疲软。预计在清盘期间会对这些资产造成卖压。",
+        "coins": "DOGE, ETH, SOL",
+        "timeUTC": "2026-12-30 16:14",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "特朗普签署《死亡赌博法案》，禁止美国预测市场上对战争和暗杀的押注",
+          "what": "特朗普总统签署立法禁止美国预测市场上对战争和死亡事件的押注，以应对Polymarket等平台上内幕交易的担忧。这是国会通过的首项规范预测市场的法案。",
+          "coins": "None directly",
+          "timeUTC": "2026-12-30 18:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        },
+        {
+          "headline": "纽约调整稳定币规则以适应《GENIUS法案》，为1月推出做准备",
+          "what": "纽约金融监管机构更新了稳定币监管框架以适应新的联邦《GENIUS法案》，为在州框架下继续监管稳定币发行者做好准备。",
+          "coins": "Stablecoins",
+          "timeUTC": "2026-12-30 16:42",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "以太坊ETF赎回在12月下降85%，贝莱德领衔",
+          "what": "12月以太坊ETF资金流出大幅好转，赎回较前几个月下降85%。贝莱德ETHA基金为净流入的全部驱动力，而其他以太坊质押和现货基金总体继续出现赎回。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-30 03:03",
+          "source": "CryptoSlate",
+          "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/"
+        },
+        {
+          "headline": "比特币ETF 2026年全年有望出现推出以来首次净赎回",
+          "what": "分析显示美国现货比特币ETF有望在2026年实现推出以来首个全年净赎回，年内赎回金额达7.34亿美元，尽管2024年流入强劲。",
+          "coins": "BTC",
+          "timeUTC": "2026-12-30 09:34",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "加密黑客损失2026年创纪录9亿美元，较2025年增长逾三倍",
+          "what": "DefiLlama报告称2026年黑客和漏洞造成的总损失达9亿美元，是2025年2.6亿美元的三倍多。大部分损失源于密钥管理、基础设施和流程失效，而非孤立的代码漏洞。",
+          "coins": "Various",
+          "timeUTC": "2026-12-30 07:21",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+        }
+      ],
+      "Technical and security": [
+        {
+          "headline": "美国国安局指出受AI进步威胁的密码学算法",
+          "what": "美国政府机构将比特币、以太坊及其他系统使用的椭圆曲线密码学算法列为易受未来AI辅助攻击的风险。这一警告促使以太坊开发者讨论加快向抗量子签名方案迁移。",
+          "coins": "BTC, ETH",
+          "timeUTC": "2026-12-30 03:46",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances"
+        },
+        {
+          "headline": "Vitalik Buterin详述以太坊计划转向抗量子钱包",
+          "what": "以太坊开发者Vitalik Buterin公布了该协议向抗量子钱包签名迁移的路线图，第二个测试网（Hegota升级）已启动以便开发者做好准备。迁移在\"幕后\"进行，无需用户立即采取行动。",
+          "coins": "ETH",
+          "timeUTC": "2026-12-30 02:00",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "US Initial Jobless Claims (Thu 31 Dec, 13:30 UTC) — high-impact US economic data",
+      "typicalReaction": "弱势就业数据通常推高风险资产（包括加密货币），因为它暗示可能存在降息压力；强势数据则推低风险资产。预计在数据公布前加密货币和股市将面临波动。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Altcoins",
+      "definition": "除比特币外的其他加密货币；包括以太坊、Solana及数千种更小的数字货币。"
+    },
+    {
+      "term": "Funding rate",
+      "definition": "永续合约中多头持仓者和空头持仓者之间的定期支付。高正费率意味着多头交易者向空头支付，表明市场看涨。"
+    },
+    {
+      "term": "Long/short ratio",
+      "definition": "看涨交易者（多头）与看跌交易者（空头）的比例。比例2:1表示多头是空头的两倍。"
+    },
+    {
+      "term": "Mark price",
+      "definition": "交易所用于计算期货头寸盈亏的参考价格；与实际市场价格紧密跟踪，防止出现极端价差。"
+    },
+    {
+      "term": "Open interest (OI)",
+      "definition": "某资产所有未平仓期货合约的总价值。未平仓头寸增长可能预示趋势强化；缩减可能预示趋势衰竭。"
+    },
+    {
+      "term": "Open interest change",
+      "definition": "一段时间内未平仓头寸的百分比增减。价格上升时未平仓头寸增加表明看涨信念强；价格下跌时增加则可能预示陷阱。"
+    },
+    {
+      "term": "Perpetual futures",
+      "definition": "无到期日期的期货合约，允许交易者无限期持有杠杆头寸。大多数加密衍生品都是永续合约。"
+    },
+    {
+      "term": "Taker buy/sell ratio",
+      "definition": "主动买入单量（Taker）与主动卖出单量的比例。比例低于1.0表示卖压更强；高于1.0表示买盘更强。"
+    },
+    {
+      "term": "Venue",
+      "definition": "加密货币交易所或交易平台，交易者可在其中买卖和交易期货（例如币安、欧易、Bybit）。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "d41945bf5d89adce"
+}
