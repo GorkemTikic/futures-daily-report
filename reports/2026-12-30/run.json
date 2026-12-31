@@ -1,20 +1,20 @@
 {
-  "runId": "2026-12-31T00:00:03.116Z",
+  "runId": "2026-12-31T01:00:02.542Z",
   "dateOverride": null,
   "reuseSynthesis": false,
-  "startedAt": "2026-12-31T00:00:03.116Z",
+  "startedAt": "2026-12-31T01:00:02.542Z",
   "status": "degraded",
-  "finishedAt": "2026-12-31T00:00:36.451Z",
-  "durationSec": 33,
+  "finishedAt": "2026-12-31T01:00:37.747Z",
+  "durationSec": 35,
   "date": "2026-12-30",
   "live": true,
   "window": {
     "label": "2026-12-30 00:00 → 24:00 UTC",
     "startMs": 1798588800000,
     "endMs": 1798675199999,
-    "dayAligned": true,
+    "dayAligned": false,
     "rolling": false,
-    "asOfUTC": "00:00 UTC"
+    "asOfUTC": "01:00 UTC"
   },
   "sources": {
     "exchanges": {
