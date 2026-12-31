@@ -2,7 +2,7 @@
   "dateUTC": "2026-12-30",
   "coversUTC": "2026-12-30 00:00–23:59 UTC",
   "windowLabel": "2026-12-30 00:00 → 24:00 UTC",
-  "asOfUTC": "03:00 UTC",
+  "asOfUTC": "04:00 UTC",
   "live": true,
   "rolling": false,
   "majors": {
@@ -17,22 +17,8 @@
         "chgPct": 4.003737959856485,
         "volUSD": 2604484990.6743298,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 1935394771.1197915,
-        "mark": 50969.3
-      },
-      "OKX": {
-        "venue": "OKX",
-        "basis": "utc-day",
-        "open": 48050.1,
-        "high": 50170,
-        "low": 47660.3,
-        "close": 49975.4,
-        "chgPct": 4.006859507056183,
-        "volUSD": 6751129859.0591,
-        "fundingAnnPct": 10.61192320532505,
-        "oiUSD": 1724574358.8328555,
-        "longShortAccount": 1.58,
-        "mark": 50968.1
+        "oiUSD": 1953260491.8179717,
+        "mark": 51149.8
       },
       "Bybit": {
         "venue": "Bybit",
@@ -44,9 +30,23 @@
         "chgPct": 4.010380788465421,
         "volUSD": 4534781002.8691,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 3469545624.94,
+        "oiUSD": 3483658602.99,
         "oiChangePct": 2.8280030259682882,
-        "mark": 50972.42
+        "mark": 51163.4
+      },
+      "OKX": {
+        "venue": "OKX",
+        "basis": "utc-day",
+        "open": 48050.1,
+        "high": 50170,
+        "low": 47660.3,
+        "close": 49975.4,
+        "chgPct": 4.006859507056183,
+        "volUSD": 6751129859.0591,
+        "fundingAnnPct": 10.060330899722999,
+        "oiUSD": 1747208377.7022657,
+        "longShortAccount": 1.55,
+        "mark": 51148.7
       },
       "Binance": {
         "venue": "Binance",
@@ -58,13 +58,13 @@
         "chgPct": 4.010829844086863,
         "volUSD": 11288857847.9878,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 6150250530.458323,
+        "oiUSD": 6187138758.343804,
         "oiChangePctCoins": -0.5199708864446727,
         "oiChangePct": 3.4781172507368106,
         "longShortAccount": 1.9967,
         "topPositionRatio": 2.0246,
         "takerBuySellRatio": 0.9749,
-        "mark": 50981.08293798
+        "mark": 51154.5878749
       },
       "Gate": {
         "venue": "Gate",
@@ -76,8 +76,8 @@
         "chgPct": 4.001365213283368,
         "volUSD": 3676295036.18751,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 4053362455.075224,
-        "mark": 50971.81
+        "oiUSD": 4086019310.46672,
+        "mark": 51155.8
       }
     },
     "ETH": {
@@ -91,9 +91,9 @@
         "chgPct": 3.808643943189135,
         "volUSD": 1566320066.4514,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 1422706473.29,
+        "oiUSD": 1422099903.03,
         "oiChangePct": 14.392722382898715,
-        "mark": 1648.99
+        "mark": 1646.39
       },
       "Bitget": {
         "venue": "Bitget",
@@ -104,9 +104,9 @@
         "close": 1595.36,
         "chgPct": 3.7909296137506576,
         "volUSD": 1264239920.0151,
-        "fundingAnnPct": 8.6505,
-        "oiUSD": 1154027604.8340025,
-        "mark": 1648.98
+        "fundingAnnPct": 9.417,
+        "oiUSD": 1155655416.8064027,
+        "mark": 1646.16
       },
       "OKX": {
         "venue": "OKX",
@@ -117,10 +117,10 @@
         "close": 1595.47,
         "chgPct": 3.8014625513974956,
         "volUSD": 5781046448.20421,
-        "fundingAnnPct": 5.83287600848595,
-        "oiUSD": 1165045484.0183423,
-        "longShortAccount": 1.8,
-        "mark": 1648.6
+        "fundingAnnPct": 5.76551020257165,
+        "oiUSD": 1153101703.9711618,
+        "longShortAccount": 1.7,
+        "mark": 1646.2
       },
       "Binance": {
         "venue": "Binance",
@@ -132,13 +132,13 @@
         "chgPct": 3.7926592851845555,
         "volUSD": 7142721259.94424,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 4722962058.674295,
+        "oiUSD": 4739160619.986272,
         "oiChangePctCoins": 1.6689077028139103,
         "oiChangePct": 5.518540764817012,
         "longShortAccount": 1.9904,
         "topPositionRatio": 1.9089,
         "takerBuySellRatio": 0.9723,
-        "mark": 1649.18925
+        "mark": 1646.34764678
       },
       "Gate": {
         "venue": "Gate",
@@ -150,8 +150,8 @@
         "chgPct": 3.805762323668717,
         "volUSD": 3442641715.01747,
         "fundingAnnPct": 10.950000000000001,
-        "oiUSD": 1543022263.4128,
-        "mark": 1648.84
+        "oiUSD": 1550030824.0276,
+        "mark": 1645.99
       }
     }
   },
@@ -176,11 +176,11 @@
     }
   ],
   "breadth": {
-    "up": 579,
-    "down": 255,
-    "flat": 3,
+    "up": 597,
+    "down": 240,
+    "flat": 0,
     "total": 837,
-    "upPct": 69.17562724014337
+    "upPct": 71.32616487455196
   },
   "altcoins": [
     {
@@ -257,10 +257,10 @@
     }
   ],
   "market": {
-    "totalMarketCap": 1868407248862.5815,
-    "totalMarketCapChange24h": 1.6687281036072217,
-    "btcDominance": 54.854379260551426,
-    "ethDominance": 10.790322915605964,
+    "totalMarketCap": 1871123147481.3596,
+    "totalMarketCapChange24h": 1.6640200647232126,
+    "btcDominance": 54.89610003431573,
+    "ethDominance": 10.749880375053108,
     "fearGreed": {
       "value": 10,
       "label": "Extreme Fear",
