@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "kind": "market",
+  "dateLong": "Wednesday, 30 December 2026",
+  "coversUTC": "2026-12-30 00:00–23:59 UTC",
+  "oneLine": "Market data collected across 5 venues; news synthesis was unavailable for this run.",
+  "newsCount": 0,
+  "macro": {
+    "BTC": 4.003737959856485,
+    "ETH": 3.808643943189135
+  },
+  "topMover": {
+    "symbol": "REDUSDT",
+    "chgPct": 52.84394116881428
+  },
+  "venues": [
+    "Binance",
+    "Bybit",
+    "OKX",
+    "Bitget",
+    "Gate"
+  ],
+  "generatedAtUTC": "31 Dec 00:00 UTC",
+  "languages": [
+    "en"
+  ],
+  "status": "degraded",
+  "degradedReasons": [
+    "narrative fell back to data-only (CLI-only backend)",
+    "tr report unavailable",
+    "zh report unavailable"
+  ]
+}
