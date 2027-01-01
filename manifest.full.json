@@ -1,15 +1,56 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2026-12-31T10:04:13.740Z",
-  "count": 197,
+  "generatedAt": "2027-01-01T00:11:43.685Z",
+  "count": 198,
   "counts": {
-    "total": 197,
-    "market": 110,
+    "total": 198,
+    "market": 111,
     "divergence": 87,
-    "degraded": 0
+    "degraded": 1
   },
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "reports": [
+    {
+      "date": "2026-12-31",
+      "kind": "market",
+      "scanned": null,
+      "movedBig": null,
+      "dangerCount": null,
+      "widest": null,
+      "macro": {
+        "BTC": -1.2279048173651792,
+        "ETH": 0.2532
+      },
+      "marketSummary": "Bitcoin dropped 1.2% to $49,360 on quantum-security concerns and market weakness that saw 71% of altcoins fall, while Ethereum edged up 0.2%.",
+      "oneLine": "Bitcoin dropped 1.2% to $49,360 on quantum-security concerns and market weakness that saw 71% of altcoins fall, while Ethereum edged up 0.2%.",
+      "newsCount": 8,
+      "topMover": {
+        "symbol": "TRIAUSDT",
+        "chgPct": 35.777957860615864
+      },
+      "venues": [
+        "Binance",
+        "Bybit",
+        "OKX",
+        "Bitget",
+        "Gate"
+      ],
+      "languages": [
+        "en",
+        "tr",
+        "zh"
+      ],
+      "status": "degraded",
+      "degradedReasons": [
+        "2 news feeds failed"
+      ],
+      "flagged": [],
+      "files": {
+        "html": "reports/2026-12-31/summary_2026-12-31.html",
+        "pdf": "reports/2026-12-31/summary_2026-12-31.pdf",
+        "md": "reports/2026-12-31/summary_2026-12-31.md"
+      }
+    },
     {
       "date": "2026-12-30",
       "kind": "market",

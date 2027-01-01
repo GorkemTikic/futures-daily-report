@@ -1,0 +1,235 @@
+{
+  "oneLine": "Bitcoin kuantum güvenliği endişeleri ve 71% altcoinin düştüğü pazar zayıflığı üzerine 1.2% düşerek $49,360'a indi, Ethereum ise 0.2% yukarı çıktı.",
+  "caveman": "Bitcoin bugün düştü. Sabah 50.000 dolar civarından başladı, gün sonunda 49.360 dolara indi. Ethereum sabit kaldı, 1.599 dolardan hareket etmedi.\n\nBugün kuantum bilgisayarlarından çok konuşuldu. Sabah Bitcoin geliştiricileri, Bitcoin'i kuantum bilgisayarı saldırılarından koruma planı açıkladılar. Bitcoin bu haberi sevdi ve 51.000 dolara kadar yükseldi. Ama sonra trader'lar planın detaylarını okudular ve beğenmedi. Plan herkeyi korumasını kullanmaya zorlayacak değildi. O zaman Bitcoin geri düştü.\n\nDiğer kripto paralar da düştü - 71 tanesinin. Genel olarak korkulu bir gündü. İnsanlar kuantum bilgisayarlarından endişeliydi ve pazar hep aşağı iniyordu.",
+  "priceVolumeSummary": "Bitcoin $49,360'da kapandı (-1.24%) ve Ethereum $1,599'da (+0.22%), beş büyük borsa arasında fiyat tutarlılığı sağlandı. Binance, Bitcoin vadeli işlemlerinde $14.8 milyar ve Ethereum vadeli işlemlerinde $8.6 milyar işlem hacmi ile hakim konumdaydı.",
+  "positioningSummary": "Finansman oranları karışıktı: Bitcoin çoğu borsada negatif finansman (-2.77% yıllıklandırılmış, Binance'de) gösterdi ve uzun pozisyon fazlasını yansıttı; Ethereum pozitif finansman (+3.71% yıllıklandırılmış) gösterdi, daha fazla satın alma ilgisini gösterdi. Bitcoin açık faiz 0.78% düştü, Ethereum'unki 2.64% düştü ve trader'ların belirsizlik döneminde pozisyon azalttığını gösterdi. Binance'de, en büyük trader'lar fiyat düşüşüne rağmen Bitcoin'de (1.96x oranı) ve Ethereum'da (1.76x oranı) ağırlıklı uzun pozisyon tuttu, bu düşüşlere satın almada inancı gösterdi. Alıcı/satıcı oranları neredeyse dengeli baskı (Bitcoin 1.05x satın almaya, Ethereum 0.99x satışa) gösterdi. Pazar genişliği derin negatifti, altcoinlerin 28.9%'u yükselirken, korkuaçgözlülük endeksi 19'da (Aşırı Korku) kalarak hafta başından değişmedi.",
+  "stocksSummary": "ABD hisseleri düştü: S&P 500 0.89% düştü, Nasdaq 0.97% düştü. ABD doları 0.53% güçlendi, bu güvenli liman akışlarını gösterdi. Kore piyasaları yıl sonu için kapalıydı (oturum yoktu). Hong Kong hisseleri keskin düştü—MiniMax 7.23% düştü ve Zhipu AI 6.61% düştü, duygu kötüleşmesini takip etti. Çin piyasaları Unitree Robotics'in 2.43% yükselişi ile dayanıklılık gösterdi. Emtialar hızlı yükseldi: Bakır 9.42% sıçradı, ham petrol (Brent ve WTI) 4–5% yükseldi ve değerli metaller 4–5% tırmandı (Gümüş +4.59%, Platin +5.17%), bu enflasyon korunması talebini gösterdi.",
+  "movers": [
+    {
+      "symbol": "TRIAUSDT",
+      "explanation": "35.8% kazancın açık bir nedeni tanımlanamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "C98USDT",
+      "explanation": "28.9% kazancın açık bir nedeni tanımlanamadı.",
+      "hasCause": false
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "explanation": "24.9% düşüşün açık bir nedeni tanımlanamadı.",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "Bitcoin kuantum güvenliği önerisi revizyon sonrası yükselip düştü",
+        "what": "Bitcoin 31 Aralık sabah, kripto geliştiricileri Bitcoin cüzdanlarını gelecekteki kuantum bilgisayar saldırılarından koruma teklifini açıkladıktan sonra $51,000'a sıçradı. Ralli geri döndü, trader'lar önerinin cüzdanların kuantum korumasından vazgeçmelerine izin vereceğini öğrenince. Aynı gün NSA, acil olarak post-kuantum kriptografisine geçişi uyaran bir takip notu yayınladı ve zaman çizelgesi ile koruma boşluklarıyla ilgili endişeler yarattı.",
+        "coins": "Bitcoin, Ethereum",
+        "timeUTC": "2026-12-31 22:08 UTC",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/"
+      },
+      {
+        "headline": "Bittensor güvenlik arızası 229.000 TAO çalınmasına sebep oldu",
+        "what": "Bittensor vakfı, geliştiricilerin cüzdan göçü güvenlik açığını saldırganlar istismar ettiğinde önceden yayınlanmış bir güvenlik yamasını uygulamadığını açıkladı, yaklaşık 229.000 TAO token çalınması ile sonuçlandı. Araştırma, saldırganın cüzdanlarını Eylül'e kadar uzanan 19 ayrı güvenlik olayı ile ilişkilendirdi ve bu istismarın bir desen gösterdi.",
+        "coins": "Bittensor",
+        "timeUTC": "2026-12-31 14:31 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+      },
+      {
+        "headline": "Ethereum araştırmacısı gizlilik havuzlarının kuantum güvenlik açıklarından risk altında olduğunu uyardı",
+        "what": "Ethereum araştırmacısı Justin Drake, BN254 eliptik eğrisine dayanan gizlilik odaklı DeFi havuzlarının, NSA tarafından aynı gün işaretlenen kuantum bilgisayar güvenlik açıkları nedeniyle günler veya haftalar içinde boşaltılabileceğini uyardı. Drake halka açık olarak doğrulanabilir bir kanıt sunmasa da, bu uyarı post-kuantum göçü endişelerini Ethereum protokollerinde tırmanıştırdı.",
+        "coins": "Ethereum",
+        "timeUTC": "2026-12-31 22:19 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "NSA eliptik eğri kriptografisini acil geçiş için işaretleyen takip notu yayınladı",
+          "what": "NSA ve diğer ABD kurumları 31 Aralık'ta post-kuantum kriptografisine (PQC) hızlı geçiş çağrısında bulunarak artan aciliyet ve öncelikle bir takip notu yayınladı. Uyarı, eliptik eğri algoritmaları—kripto güvenliğinin temelini—gelecekteki kuantum bilgisayar saldırılarına karşı savunmasız olarak işaretledi.",
+          "coins": "Bitcoin, Ethereum, tüm kripto paralar",
+          "timeUTC": "2026-12-31 15:36 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
+        },
+        {
+          "headline": "Kamboçya dolandırıcılık planında $1.2 milyar Bitcoin transferi ile ilişkili Kuzey Korelili tutukladı",
+          "what": "Kamboçya yetkilileri 31 Aralık'ta Amerikan ve Kanadalı vatandaşları hedef alan organize çevrimiçi dolandırıcılığa katılımdan Kuzey Korelili bir vatandaşı tutukladı. Birey, para aklamak için kripto para kullanan daha geniş suç ağları ile bağlantılı yaklaşık $1.2 milyar Bitcoin transferi ile ilişkilendirildi.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-31 08:00 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "Sahte Android VPN uygulaması kullanıcıları istismar ederek kripto cüzdan özel anahtarları çalıyor",
+          "what": "Kaspersky araştırmacıları, kullanıcıların telefonlarından kripto para cüzdan özel anahtarlarını çıkarabilen bir VPN uygulaması olarak gizlenmiş Android arka kapısını keşfetti. Kötü amaçlı uygulama, kripto para sahipleri için mobil cihaz güvenliğine devam eden bir tehdidi gösterdi.",
+          "coins": "Genel (tüm kripto paralar etkilenmiş)",
+          "timeUTC": "2026-12-31 10:01 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "Bitcoin aktif adresleri 2019'dan beri en düşeğe düştü ancak işlem hacmi yükseldi",
+          "what": "Bitcoin'in aktif adres sayısı bir hafta içinde 11% düştü 2019'dan beri en düşük seviyeye, ancak Noel haftası boyunca günlük işlem hacmi 37% yükseldi ve ağ işlem ücretleri Ocak 2020'den beri en düşeğe ulaştı. Düşen adresler ile yükselen hacim arasındaki açık çelişki, konsolidasyonun işaretleri için izlemeyi gerektiriyor.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-31 22:32 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return"
+        },
+        {
+          "headline": "Ethereum'un gerçek dünya varlık tokenizasyonu payı 2026'da 80%'den 14%'e çöktü",
+          "what": "Ethereum'un gerçek dünya varlığı (RWA) tokenizasyon hacmi payı 80%'den sadece 14%'e çöktü; toplam zincir üzerinde RWA değeri 2026'da 65% büyüdü ve $41.6 milyara ulaştı. Diğer blockchainler bu yüksek büyüme sektöründe Ethereum'un pazar payını aldı ve bu rekabet konumlandırması hakkında soru işaretleri yarattı.",
+          "coins": "Ethereum",
+          "timeUTC": "2026-12-31 17:00 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Inflation data releases: Germany CPI (Jan 5), Australia CPI (Jan 6), Eurozone Flash CPI (Jan 6), China CPI (Jan 9)",
+      "typicalReaction": "Enflasyon sürprizleri trader'ların faiz oranı beklentilerini yeniden fiyatlandırması ile volatiliteyi tetikleyebilir. Beklenenden daha yüksek enflasyon genellikle ABD dolarını güçlendirir ve piyasalar daha az oran indirimini görürse kripto değerlemelerine karşı rüzgarı yaratabilir."
+    },
+    {
+      "event": "US employment and services reports: ISM Manufacturing (Jan 5), ISM Services (Jan 7)",
+      "typicalReaction": "İmalat ve istihdam gücü pazar duygusu ve Fed beklentilerini değiştirebilir. Daha güçlü okumalar risk iştahını azaltabilir ve yüksek riskli varlıklar gibi kripto paraların yerine fiat para birimlerini tercih edebilir."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Altcoinler",
+      "definition": "Bitcoin ve Ethereum dışındaki kripto paralar."
+    },
+    {
+      "term": "Yıllıklandırılmış",
+      "definition": "Yıllık oran olarak ifade edilen (örneğin 2.8% yıllıklandırılmış, bu oranın bir yıl boyunca devam etmesi durumunda toplam 2.8% olacağı anlamına gelir)."
+    },
+    {
+      "term": "Arka Kapı",
+      "definition": "Bir yazılım veya sisteme yetkisiz giriş sağlayan gizli erişim noktası."
+    },
+    {
+      "term": "Blokzincir",
+      "definition": "İşlemleri kaydettiği ve kripto paraların temelini oluşturduğu dağıtılmış dijital muhasebe teknolojisi."
+    },
+    {
+      "term": "İhlal",
+      "definition": "Güvenli bir sistem veya cüzdanın yetkisiz erişim veya gizliliğinin ihlal edilmesi."
+    },
+    {
+      "term": "Türev Araçlar",
+      "definition": "Bitcoin gibi bir temel varlığın değerine bağlı finansal kontratlar; vadeli işlemler ve kalıcı swaplara dahildir."
+    },
+    {
+      "term": "Eliptik Eğri Kriptografisi",
+      "definition": "Kripto para anahtarlarını korumak için kullanılan matematiksel sistem; gelecekteki kuantum bilgisayar saldırılarına karşı savunmasız olarak kabul edilir."
+    },
+    {
+      "term": "Hisse Senetleri",
+      "definition": "Şirketlerin hisse senetleri veya payları."
+    },
+    {
+      "term": "Borsa Yatırım Fonu",
+      "definition": "Bitcoin gibi varlıkları tutan ve bir borsa gibi düzenli bir hisse senedi gibi ticareti yapılan yatırım fonu."
+    },
+    {
+      "term": "Korku ve Açgözlülük Endeksi",
+      "definition": "0 (Aşırı Korku) ile 100 (Aşırı Açgözlülük) arasında değişen ve genel yatırımcı psikolojisini yansıtan bir pazar duygusu göstergesi."
+    },
+    {
+      "term": "Finansman Oranı",
+      "definition": "Uzun (fiyat yükselişine bahis) ve kısa (fiyat düşüşüne bahis) pozisyondaki trader'lar arasında periyodik ödeme, kontrat fiyatlarını spot pazar fiyatlarına yakın tutmak için tasarlanmış."
+    },
+    {
+      "term": "Enflasyon Koruması",
+      "definition": "Ekonomideki fiyat artışlarında değeri artması beklenen varlıkları satın almak, satın alma gücünü korumak."
+    },
+    {
+      "term": "Uzun Pozisyon",
+      "definition": "Fiyatların yükselişine bahis veya pozisyon."
+    },
+    {
+      "term": "Uzun/Kısa Oran",
+      "definition": "Boğa görüşü (uzun) pozisyonu tutan trader'lar ile ayı görüşü (kısa) pozisyonu tutan trader'ların oranı."
+    },
+    {
+      "term": "İşaret Fiyatı",
+      "definition": "Bir türev borsasında finansman ücretleri ve kontrat değerlemeleri hesaplamak için kullanılan referans fiyatı, adil değeri yansıtmak için tasarlanmış."
+    },
+    {
+      "term": "Açık Faiz",
+      "definition": "Bir borsada açık kalan türev kontratlarının (hem uzun hem de kısa birleştirilmiş) toplam değeri veya sayısı."
+    },
+    {
+      "term": "Açık Faiz Değişimi",
+      "definition": "Belirli bir zaman diliminde toplam açık faiz oranındaki yüzde değişimi, trader'ların kaldıraçı artırıp azalttığını gösterir."
+    },
+    {
+      "term": "Zincir Üzerinde",
+      "definition": "Blokzincirin kendisinde meydana gelen faaliyet, geleneksel borsalardaki zincir dışı işlemlerin aksine."
+    },
+    {
+      "term": "Post-Kuantum Kriptografisi",
+      "definition": "Kuantum bilgisayarları tarafından başarılı saldırılara direnmek için tasarlanan yeni kriptografik yöntemler, gelecekte güncel şifrelemeyi kırabileceği düşünülen."
+    },
+    {
+      "term": "Özel Anahtar",
+      "definition": "Bir cüzdandaki kripto paranın erişimini ve sahipliğini kontrol eden gizli kriptografik anahtar."
+    },
+    {
+      "term": "Kuantum Bilgisayarı",
+      "definition": "Kuantum mekaniği kullanan teorik ileri bilgisayar, gelecekte kripto para'da kullanılan güncel şifreleme yöntemlerini kırabileceği düşünülür."
+    },
+    {
+      "term": "Gerçek Dünya Varlıkları",
+      "definition": "Tahvil, menkul kıymet veya emtialar gibi geleneksel varlıkların blokzincirde dijital jeton olarak dönüştürülmesi."
+    },
+    {
+      "term": "Güvenli Liman Akışları",
+      "definition": "Belirsizlik veya pazar stresi dönemlerinde daha az oynak, daha güvenli varlıklara doğru para hareketi."
+    },
+    {
+      "term": "Kısa Pozisyon",
+      "definition": "Fiyatların düşüşüne bahis veya pozisyon."
+    },
+    {
+      "term": "Alıcı/Satıcı Oranı",
+      "definition": "Agresif satın alma emirlerini agresif satış emirlerine kıyasla ölçen oran (1.0'ın üstü daha agresif satın almayı; 1.0'ın altı daha agresif satışı gösterir)."
+    },
+    {
+      "term": "Tokenizasyon",
+      "definition": "Gerçek dünya varlıklarını, blokzincirde izlenebilen ve ticareti yapılabilen dijital jeton'lara dönüştürme süreci."
+    },
+    {
+      "term": "Borsa",
+      "definition": "Kripto para türev ürünlerinin alındığı ve satıldığı kripto para borsası veya ticaret platformu."
+    },
+    {
+      "term": "Güvenlik Açığı",
+      "definition": "Yetkisiz erişim elde etmek veya veri çalmak için saldırganlar tarafından istismar edilebilecek yazılımdaki bir güvenlik zayıflığı."
+    },
+    {
+      "term": "Oynaklık",
+      "definition": "Fiyat salınımlarının büyüklüğü veya pazar türbülansı ve belirsizlik derecesi."
+    },
+    {
+      "term": "Cüzdan",
+      "definition": "Kripto para'yı depolayan ve bunu aktarmak için gerekli olan özel anahtarları içeren yazılım veya donanım."
+    }
+  ],
+  "_source": "cli-tr",
+  "_from": "9bde74352b81db90"
+}
