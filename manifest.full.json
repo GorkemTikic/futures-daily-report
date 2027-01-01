@@ -1,12 +1,12 @@
 {
   "title": "Futures Daily Report",
-  "generatedAt": "2027-01-01T00:11:43.685Z",
+  "generatedAt": "2027-01-01T01:08:09.230Z",
   "count": 198,
   "counts": {
     "total": 198,
     "market": 111,
     "divergence": 87,
-    "degraded": 1
+    "degraded": 0
   },
   "latest": "2026-12-31",
   "reports": [
@@ -19,11 +19,11 @@
       "widest": null,
       "macro": {
         "BTC": -1.2279048173651792,
-        "ETH": 0.2532
+        "ETH": 0.2156253134088892
       },
-      "marketSummary": "Bitcoin dropped 1.2% to $49,360 on quantum-security concerns and market weakness that saw 71% of altcoins fall, while Ethereum edged up 0.2%.",
-      "oneLine": "Bitcoin dropped 1.2% to $49,360 on quantum-security concerns and market weakness that saw 71% of altcoins fall, while Ethereum edged up 0.2%.",
-      "newsCount": 8,
+      "marketSummary": "Bitcoin fell 1.24% to $49,300 while Ethereum rose 0.22% to $1,595 on a heavily bearish day where only 22% of altcoins gained, amid quantum-security warnings from U.S. agencies and waning institutional confidence as 2026 closes.",
+      "oneLine": "Bitcoin fell 1.24% to $49,300 while Ethereum rose 0.22% to $1,595 on a heavily bearish day where only 22% of altcoins gained, amid quantum-security warnings from U.S. agencies and waning institutional confidence as 2026 closes.",
+      "newsCount": 11,
       "topMover": {
         "symbol": "TRIAUSDT",
         "chgPct": 35.777957860615864
@@ -40,10 +40,8 @@
         "tr",
         "zh"
       ],
-      "status": "degraded",
-      "degradedReasons": [
-        "2 news feeds failed"
-      ],
+      "status": "ok",
+      "degradedReasons": [],
       "flagged": [],
       "files": {
         "html": "reports/2026-12-31/summary_2026-12-31.html",

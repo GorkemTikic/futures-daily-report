@@ -1,98 +1,126 @@
 {
-  "oneLine": "Bitcoin dropped 1.2% to $49,360 on quantum-security concerns and market weakness that saw 71% of altcoins fall, while Ethereum edged up 0.2%.",
-  "caveman": "Bitcoin dropped today, starting around $50,000 and ending at $49,360, while Ethereum held steady at $1,599. The day was all about quantum computers. Early on, Bitcoin developers announced a plan to protect Bitcoin from future quantum-computer attacks (which could break Bitcoin's security). That made Bitcoin jump past $51,000. But when traders read the details, they weren't happy with the plan—it wouldn't force everyone to use the protection. So Bitcoin went back down. Almost all other cryptocurrencies fell too (71% of them). Overall, it was a scary day because people were worried about quantum computers and the market kept falling.",
-  "priceVolumeSummary": "Bitcoin closed at $49,360 (-1.24%) and Ethereum at $1,599 (+0.22%), with tight price agreement across all five major venues. Binance dominated volume with $14.8 billion in Bitcoin futures and $8.6 billion in Ethereum futures.",
-  "positioningSummary": "Funding rates were mixed: Bitcoin showed negative funding at most venues (-2.77% annualized on Binance) indicating oversupply of long positions, while Ethereum saw positive funding (+3.71% annualized) showing more buying interest. Bitcoin open interest fell 0.78% while Ethereum's declined 2.64%, reflecting traders reducing exposure amid uncertainty. On Binance, top traders remained heavily long on Bitcoin (1.96x ratio) and Ethereum (1.76x ratio) despite prices declining, suggesting conviction in dips. Taker buy/sell ratios showed nearly balanced pressure (Bitcoin 1.05x toward buying, Ethereum 0.99x toward selling). Market breadth was deeply negative at 28.9% of altcoins rising, with fear-and-greed index at 19 (Extreme Fear), unchanged from earlier in the week.",
-  "stocksSummary": "US equities fell: S&P 500 dropped 0.89%, Nasdaq fell 0.97%. The US dollar strengthened 0.53%, reflecting safe-haven flows. Korean markets were closed for year-end (no session). Hong Kong equities fell sharply—MiniMax dropped 7.23% and Zhipu AI dropped 6.61%, tracking sentiment deterioration. China markets showed resilience with Unitree Robotics up 2.43%. Commodities surged: Copper jumped 9.42%, crude oil (Brent and WTI) rose 4–5%, and precious metals climbed 4–5% (Silver +4.59%, Platinum +5.17%), suggesting inflation-hedging demand.",
+  "oneLine": "Bitcoin fell 1.24% to $49,300 while Ethereum rose 0.22% to $1,595 on a heavily bearish day where only 22% of altcoins gained, amid quantum-security warnings from U.S. agencies and waning institutional confidence as 2026 closes.",
+  "caveman": "Bitcoin went down a tiny bit and Ethereum barely moved on December 31st. The bigger story: the market was very scared. Out of hundreds of smaller coins, only about 22% went up — almost everything else fell. This is a bad sign. Traders who bet Bitcoin would go down left their bets open, meaning they expected prices to keep falling. The biggest traders (the richest funds) were still betting Bitcoin would go up, but regular traders were selling. The U.S. government issued an urgent warning: quantum computers (super-powerful computers from the future) could break the security that keeps Bitcoin safe. This made people nervous. At the same time, rules got stricter — the government stopped bets on wars and assassinations. Overall, it was a worrying day where fear grew and people wanted to pull money out of crypto.",
+  "priceVolumeSummary": "All five major exchanges agreed Bitcoin closed around $49,360, with tight price agreement across venues. Binance led volume at $14.8 billion (BTC/USDT), nearly three times larger than the next venue.",
+  "positioningSummary": "Bitcoin funding rates stayed negative across all five exchanges (ranging from -2.96% to -10.67% annualized), meaning traders paying a fee to stay short — a sign shorts expected lower prices. Binance Bitcoin open interest fell 3.6%, Ethereum fell 2.6%, showing traders unwinding positions overall. Yet the largest traders (top position ratio) were heavily long: Bitcoin at 1.957:1 and Ethereum 1.757:1, betting on higher prices. Taker buy/sell ratio for Bitcoin (1.0456) showed slightly more aggressive buying, but Ethereum (0.988) showed slightly more aggressive selling. Market breadth was severely bearish: only 21.74% of Binance altcoin perpetuals rose on the day — 78% fell.",
+  "stocksSummary": "South Korea's market was closed for year-end; no session moves to report. Hong Kong equities fell sharply: MiniMax declined 9.1% and Zhipu AI dropped 7.7% on AI/tech selloff. China had modest gains (Unitree Robotics +2.2%). Commodity perps on Binance surged amid broad risk-off: copper rose 9.83%, Brent crude +5.14%, WTI crude +3.97%, and silver +4.70% — flight to hard assets. U.S. stocks ended the year down: S&P 500 (SPY proxy) -0.89%, Nasdaq (ONEQ proxy) -0.97%, while the U.S. dollar (UUP proxy) gained 0.53%.",
   "movers": [
     {
       "symbol": "TRIAUSDT",
-      "explanation": "No clear public cause identified for 35.8% gain.",
+      "explanation": "Jumped 35.78% on the day with $167.7M volume. No clear public cause identified in crypto news.",
       "hasCause": false
     },
     {
       "symbol": "C98USDT",
-      "explanation": "No clear public cause identified for 28.9% gain.",
+      "explanation": "Gained 28.89% with $59.6M volume traded. No linked announcement found in news feeds.",
       "hasCause": false
     },
     {
       "symbol": "HOMEUSDT",
-      "explanation": "No clear public cause identified for 24.9% decline.",
+      "explanation": "Fell 24.94% on high $318.6M volume in a single day. No clear trigger found in news.",
       "hasCause": false
     }
   ],
   "news": {
     "topThree": [
       {
-        "headline": "Bitcoin rallies and reverses on quantum-security proposal revision",
-        "what": "Bitcoin jumped to $51,000 early on Dec 31 after crypto developers announced Waystone, a proposal to protect Bitcoin wallets from future quantum-computer attacks. The rally reversed when traders learned the proposal would allow wallets to opt out of quantum protection. The same day, the NSA issued a follow-up notice urging urgent migration to post-quantum cryptography, raising concerns about timeline and protection gaps.",
-        "coins": "Bitcoin, Ethereum",
-        "timeUTC": "2026-12-31 22:08 UTC",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/"
+        "headline": "NSA and five U.S. agencies accelerate post-quantum cryptography migration with stricter deadlines",
+        "what": "The Office of the National Cyber Director, NSA, CISA, NIST, and Director of National Intelligence issued joint warning flagging pairing-based cryptography, DSA, and deprecated Diffie-Hellman as high-risk. The agencies set accelerated phase-out deadlines: smaller elliptic curves (P-256, Ed25519) must be replaced by Dec 31, 2027 (one year away), stronger encryption by Dec 31, 2028, with full ban by Dec 31, 2032 — all moved forward from 2030–2035 targets.",
+        "coins": "All Bitcoin and Ethereum holdings; affects long-term security assumptions.",
+        "timeUTC": "2026-12-31 07:29 UTC",
+        "source": "CoinDesk / U.S. Agencies",
+        "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
       },
       {
-        "headline": "Bittensor security failure leads to 229,000 TAO theft",
-        "what": "Bittensor's foundation revealed that developers failed to apply a previously-released security patch when attackers exploited a wallet migration vulnerability, resulting in the theft of approximately 229,000 TAO tokens. Investigation linked the attacker's wallets to 19 separate security incidents dating back to September, indicating a pattern of exploitation.",
-        "coins": "Bittensor",
-        "timeUTC": "2026-12-31 14:31 UTC",
+        "headline": "Crypto venture funding collapsed 40% in 2026; prediction markets claimed 27% of deal value",
+        "what": "Crypto VC funding fell from prior year as prediction markets and AI-related projects captured outsized share of deal value. Industry showed consolidation around fewer, larger deals rather than broad startup growth. Reflects strategic shift within crypto capital toward specific themes.",
+        "coins": "Broad sector indicator; affects future development and protocol funding.",
+        "timeUTC": "2026-12-31",
         "source": "The Block",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+        "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
       },
       {
-        "headline": "Ethereum researcher warns privacy pools at risk from quantum vulnerabilities",
-        "what": "Ethereum researcher Justin Drake warned that privacy-focused DeFi pools relying on the BN254 elliptic curve could be drained within days or weeks due to quantum-computing vulnerabilities flagged by the NSA on the same day. While Drake provided no publicly-verifiable proof, the warning escalated post-quantum migration concerns across Ethereum protocols.",
-        "coins": "Ethereum",
-        "timeUTC": "2026-12-31 22:19 UTC",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed"
+        "headline": "Regulatory crackdown tightens year-end: Trump bans prediction market bets on conflicts, senator questions Polymarket over suspicious Cuba-strike bets",
+        "what": "U.S. government restricted prediction markets from accepting bets on wars and political assassinations (Death Bets Act). Separately, Sen. Richard Blumenthal publicly pressed Polymarket's CEO over suspicious trading activity ahead of U.S. military action on Cuba, flagging insider trading risks. Signals tightening regulatory posture on crypto-native markets ahead of 2027.",
+        "coins": "Polymarket (prediction market platform); broader regulation risk.",
+        "timeUTC": "2026-12-30–2026-12-31",
+        "source": "The Block / CNBC",
+        "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
       }
     ],
     "groups": {
       "Regulation and policy": [
         {
-          "headline": "NSA issues follow-up notice flagging elliptic-curve cryptography for urgent migration",
-          "what": "The NSA and other US agencies issued a follow-up notice on Dec 31 calling for expeditious migration to post-quantum cryptography (PQC) with increased urgency and prioritization. The warning flagged elliptic-curve algorithms—the foundation of most crypto security—as vulnerable to future quantum-computer attacks.",
-          "coins": "Bitcoin, Ethereum, all crypto",
-          "timeUTC": "2026-12-31 15:36 UTC",
+          "headline": "New York aligns stablecoin rules with federal GENIUS Act ahead of January rollout",
+          "what": "New York state regulator brought stablecoin licensing rules into alignment with federal framework, signaling coordinated state-federal approach to stablecoin regulation. Takes effect in January 2027.",
+          "coins": "All stablecoins (USDC, USDT, etc.)",
+          "timeUTC": "2026-12-30",
           "source": "The Block",
-          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
         },
         {
-          "headline": "Cambodia detains North Korean man linked to $1.2 billion Bitcoin transfers in fraud scheme",
-          "what": "Cambodian authorities arrested a North Korean national on Dec 31 for involvement in organized online fraud targeting American and Canadian citizens. The individual was linked to approximately $1.2 billion in Bitcoin transfers connected to broader criminal networks exploiting cryptocurrency for money laundering.",
-          "coins": "Bitcoin",
-          "timeUTC": "2026-12-31 08:00 UTC",
+          "headline": "Judge halts CFTC approval of single-stock perpetual futures, rules agency acted unlawfully",
+          "what": "Federal judge blocked CFTC's attempt to approve single-stock perpetual futures contracts, stating the agency exceeded its authority. Setback for derivatives expansion in crypto and traditional markets.",
+          "coins": "Bitcoin and Ethereum derivatives (affected by precedent).",
+          "timeUTC": "2026-12-29",
           "source": "The Block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079"
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "Bitcoin spot ETFs draw $53M inflows on penultimate 2026 trading day; year tracks for first net outflows since 2024 launch",
+          "what": "U.S. spot Bitcoin ETFs received $53M in net inflows on Dec 31 (one of the year's last trading days), but cumulative 2026 flows show roughly $7.34 billion in net outflows — on track to be the first full year of net withdrawals since spot ETFs launched in January 2024. Reflects waning institutional enthusiasm despite occasional inflow days.",
+          "coins": "Bitcoin ETFs (IBIT, FBTC, etc.)",
+          "timeUTC": "2026-12-31",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
         }
       ],
       "Hacks, exploits and outages": [
         {
-          "headline": "Fake Android VPN app exploits users to steal crypto wallet private keys",
-          "what": "Kaspersky researchers discovered an Android backdoor disguised as a VPN application that can extract cryptocurrency wallet private keys from users' phones. The malicious app demonstrates an ongoing threat to mobile device security for cryptocurrency holders.",
-          "coins": "General (all crypto affected)",
-          "timeUTC": "2026-12-31 10:01 UTC",
+          "headline": "Bittensor developers failed to apply released security fix before 229,000 TAO theft",
+          "what": "Attackers exploited a known vulnerability in Bittensor's wallet migration process, stealing approximately 229,000 TAO tokens (significant portion of the protocol's circulating supply). Investigation found that developers had not yet deployed a previously released security patch when the exploit occurred.",
+          "coins": "TAO (Bittensor)",
+          "timeUTC": "2026-12-31",
           "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+        },
+        {
+          "headline": "Kaspersky uncovers fake Android VPN app that steals crypto wallet private keys",
+          "what": "Security researchers discovered an Android backdoor disguised as a VPN application designed to exfiltrate cryptocurrency wallet private keys and seed phrases. Users believing they were downloading a legitimate privacy tool were exposing their wallet credentials.",
+          "coins": "All; affects user fund custody security.",
+          "timeUTC": "2026-12-31",
+          "source": "The Block / Kaspersky",
           "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "U.S. Federal Reserve releases December 8–9 FOMC meeting minutes, hawkish stance signals continued rate pressure",
+          "what": "Minutes from the Federal Reserve's mid-December policy meeting showed committee members' support for measured approach to policy, with little appetite for near-term rate cuts. Released on Dec 30 after market close. Context: crypto markets sensitive to Fed's interest-rate path.",
+          "coins": "All; affects macro backdrop.",
+          "timeUTC": "2026-12-30 (context from Dec 8-9 meeting)",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
         }
       ],
       "Unconfirmed and watch items": [
         {
-          "headline": "Bitcoin active addresses fall to lowest since 2019 even as transaction volume rises",
-          "what": "Bitcoin's number of active addresses fell 11% over one week to its lowest level since 2019, even as daily transaction volume rose 37% during Christmas week and network transaction fees reached their lowest since January 2020. The apparent contradiction between declining addresses and rising volume warrants monitoring for signs of consolidation.",
-          "coins": "Bitcoin",
-          "timeUTC": "2026-12-31 22:32 UTC",
+          "headline": "Ethereum researcher warns $500M at risk from privacy protocol vulnerability; calls for urgent withdrawals",
+          "what": "Researcher Justin Drake warned that privacy pools relying on the BN254 elliptic curve (affected by quantum risks) could be drained within days or weeks, potentially putting $500 million at risk. Drake provided no publicly verifiable proof of the exploit, status remains unconfirmed.",
+          "coins": "Ethereum privacy protocols.",
+          "timeUTC": "2026-12-31",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return"
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
         },
         {
-          "headline": "Ethereum's share of real-world asset tokenization collapsed from 80% to 14% in 2026",
-          "what": "Ethereum's share of real-world asset (RWA) tokenization volume collapsed from 80% to just 14%, while total on-chain RWA value grew 65% in 2026 to $41.6 billion. Other blockchains captured Ethereum's market share in this high-growth sector, raising questions about competitive positioning.",
-          "coins": "Ethereum",
-          "timeUTC": "2026-12-31 17:00 UTC",
-          "source": "The Block",
-          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979"
+          "headline": "[CONTEXT from Dec 30] Bitcoin developers compromise on quantum security plan; Waystone revised to allow standalone secp256k1",
+          "what": "Bitcoin Core developers led by Antoine Poinsot revised the Waystone quantum-upgrade proposal to allow secp256k1 alone as a valid option (instead of requiring stronger schemes in all cases). Compromise aimed to build broader consensus among wallet makers and node operators, but some developers argue it leaves holdings under-protected against future quantum threats.",
+          "coins": "Bitcoin",
+          "timeUTC": "2026-12-30 21:43 UTC (published before report day)",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
         }
       ]
     }
@@ -100,134 +128,46 @@
   "etfFlows": null,
   "calendarNotes": [
     {
-      "event": "Inflation data releases: Germany CPI (Jan 5), Australia CPI (Jan 6), Eurozone Flash CPI (Jan 6), China CPI (Jan 9)",
-      "typicalReaction": "Inflation surprises can trigger volatility as traders re-price interest-rate expectations. Higher-than-expected inflation typically strengthens the US dollar and may create headwinds for crypto valuations if markets see fewer rate cuts ahead."
+      "event": "Germany CPI Flash (January 2027) — Tue 05 Jan 13:00 UTC",
+      "typicalReaction": "Medium-impact eurozone data. If inflation stays high, may pressure risk assets including crypto."
     },
     {
-      "event": "US employment and services reports: ISM Manufacturing (Jan 5), ISM Services (Jan 7)",
-      "typicalReaction": "Manufacturing and employment strength can shift market sentiment and Fed expectations. Stronger readings may reduce risk appetite and favor fiat currencies over high-risk assets like crypto."
+      "event": "U.S. ISM Manufacturing PMI (January 2027) — Tue 05 Jan 15:00 UTC",
+      "typicalReaction": "U.S. economic health indicator. Weak data may trigger risk-off; strong data may support dollar and weigh on crypto."
     }
   ],
   "glossary": [
     {
-      "term": "Altcoins",
-      "definition": "Cryptocurrencies other than Bitcoin and Ethereum."
-    },
-    {
-      "term": "Annualized",
-      "definition": "Expressed as a yearly rate (e.g., 2.8% annualized means if that rate continues for a full year, the total would be 2.8%)."
-    },
-    {
-      "term": "Backdoor",
-      "definition": "Hidden access point in software allowing unauthorized entry to a device or system."
-    },
-    {
-      "term": "Blockchain",
-      "definition": "Distributed digital ledger technology that records transactions and underlies cryptocurrencies."
-    },
-    {
-      "term": "Breach",
-      "definition": "Unauthorized access to or compromise of a secure system or wallet."
-    },
-    {
-      "term": "Derivatives",
-      "definition": "Financial contracts whose value depends on an underlying asset like Bitcoin; include futures and perpetual swaps."
-    },
-    {
-      "term": "Elliptic-curve cryptography",
-      "definition": "Mathematical system used to protect cryptocurrency keys; considered vulnerable to future quantum-computer attacks."
-    },
-    {
-      "term": "Equities",
-      "definition": "Stocks or shares of companies."
-    },
-    {
-      "term": "ETF",
-      "definition": "Exchange-Traded Fund; an investment fund holding assets like Bitcoin that trades on a stock exchange like a regular stock."
+      "term": "Breadth (market breadth)",
+      "definition": "The percentage of coins in the market that rose on the day vs. fell. High breadth (above 50%) is bullish; low breadth (below 30%) is bearish and suggests weak market conviction."
     },
     {
       "term": "Fear and Greed Index",
-      "definition": "A market sentiment indicator ranging from 0 (Extreme Fear) to 100 (Extreme Greed), reflecting overall investor psychology."
+      "definition": "A sentiment gauge that measures investor emotion (0–100 scale, where 0 = extreme fear and 100 = extreme greed). Extreme Fear (below 25) often signals capitulation and oversold conditions; Extreme Greed (above 75) signals potential overbought conditions."
     },
     {
       "term": "Funding rate",
-      "definition": "A periodic payment between traders with long (bet up) and short (bet down) positions, designed to keep contract prices close to spot market prices."
-    },
-    {
-      "term": "Inflation hedging",
-      "definition": "Buying assets expected to rise in value when prices increase across the economy, protecting wealth from purchasing-power loss."
-    },
-    {
-      "term": "Long",
-      "definition": "A bet or position that prices will go up."
+      "definition": "A periodic fee that long and short traders pay each other on perpetual (leveraged) futures contracts. Negative funding means shorts pay longs (a sign traders expect prices to fall). Positive funding means longs pay shorts (a sign traders expect prices to rise)."
     },
     {
       "term": "Long/short ratio",
-      "definition": "The proportion of traders holding bullish (long) positions versus bearish (short) positions."
+      "definition": "The ratio of trader positions betting prices will rise (longs) to positions betting prices will fall (shorts). A ratio above 1.0 means more traders are bullish; below 1.0 means more traders are bearish."
     },
     {
       "term": "Mark price",
-      "definition": "A reference price used to calculate funding charges and contract valuations on a derivatives exchange, designed to reflect fair value."
+      "definition": "The reference price used to calculate gains/losses on futures contracts and funding fees. It is designed to stay close to the spot price (the real-world market price) to prevent manipulation."
     },
     {
       "term": "Open interest",
-      "definition": "The total value or number of derivative contracts (both long and short combined) that remain open on an exchange."
-    },
-    {
-      "term": "Open-interest change",
-      "definition": "The percentage shift in total open interest over a time period, indicating whether traders are increasing or reducing leverage."
-    },
-    {
-      "term": "On-chain",
-      "definition": "Activity occurring on the blockchain itself, as opposed to off-chain transactions on traditional exchanges."
-    },
-    {
-      "term": "Post-quantum cryptography",
-      "definition": "New cryptographic methods designed to resist attacks from quantum computers, which may eventually break current encryption."
-    },
-    {
-      "term": "Private key",
-      "definition": "A secret cryptographic key that controls access to and ownership of cryptocurrency in a wallet."
-    },
-    {
-      "term": "Quantum computer",
-      "definition": "A theoretical advanced computer using quantum mechanics that may eventually be able to break current encryption methods used in crypto."
-    },
-    {
-      "term": "RWA",
-      "definition": "Real-World Assets; traditional assets like bonds, securities, or commodities converted into digital tokens on a blockchain."
-    },
-    {
-      "term": "Safe-haven flows",
-      "definition": "Movement of money toward safer, less volatile assets during periods of uncertainty or market stress."
-    },
-    {
-      "term": "Short",
-      "definition": "A bet or position that prices will go down."
+      "definition": "The total number of open leveraged contracts (futures or perpetuals) across a market or exchange. Rising open interest suggests traders are adding positions; falling open interest suggests positions are being closed or liquidated."
     },
     {
       "term": "Taker buy/sell ratio",
-      "definition": "A ratio comparing aggressive buy orders to aggressive sell orders (above 1.0 means more aggressive buying; below 1.0 means more aggressive selling)."
+      "definition": "The ratio of market-order buying volume to market-order selling volume. Above 1.0 means more aggressive buying; below 1.0 means more aggressive selling."
     },
     {
-      "term": "Tokenization",
-      "definition": "The process of converting real-world assets into digital tokens that can be tracked and traded on a blockchain."
-    },
-    {
-      "term": "Venue",
-      "definition": "A cryptocurrency exchange or trading platform where derivatives are bought and sold."
-    },
-    {
-      "term": "Vulnerability",
-      "definition": "A security weakness in software that could be exploited by attackers to gain unauthorized access or steal data."
-    },
-    {
-      "term": "Volatility",
-      "definition": "The magnitude of price swings or the degree of market turbulence and uncertainty."
-    },
-    {
-      "term": "Wallet",
-      "definition": "Software or hardware that stores cryptocurrency and the private keys needed to access and transfer it."
+      "term": "Top trader long/short ratio",
+      "definition": "The long/short ratio among the largest traders (often large funds or institutions), not all accounts. A high ratio (above 1.5) suggests the biggest traders are strongly bullish."
     }
   ],
   "_source": "cli"

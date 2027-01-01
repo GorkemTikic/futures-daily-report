@@ -1,98 +1,126 @@
 {
-  "oneLine": "比特币因量子安全担忧和市场疲弱下跌1.2%至$49,360,71%的山寨币下跌,而以太坊小幅上涨0.2%。",
-  "caveman": "比特币今天跌了。它从大约$50,000开始,以$49,360结束。以太坊在$1,599基本持平。今天的大新闻是量子计算机。早上,比特币开发者宣布了一个计划,要保护比特币不被未来的量子计算机破坏(量子计算机可能会破坏比特币的安全)。大家听到这个消息都很兴奋,比特币涨到$51,000多。但后来,交易员们仔细看了这个计划的细节,不太满意——这个计划不会强制所有人都用这种保护。所以比特币又跌了下来。几乎所有其他加密货币也都跌了(其中71%跌了)。总之这是吓人的一天,因为大家都在担心量子计算机,市场一直在下跌。",
-  "priceVolumeSummary": "比特币收盘价$49,360(-1.24%),以太坊收盘价$1,599(+0.22%),五大交易所价格基本一致。币安主导交易量,比特币期货交易量$14.8亿,以太坊期货交易量$8.6亿。",
-  "positioningSummary": "资金费率形成混合格局:比特币在大多数交易所显示负资金费率(-2.77%年化),意味着多头头寸过多,而以太坊看到正资金费率(+3.71%年化),表明买盘更强。比特币未平仓头寸下降0.78%,以太坊下降2.64%,显示交易员在不确定中减少了头寸。币安的顶级交易员仍然在比特币(1.96倍)和以太坊(1.76倍)上保持重度多头,尽管价格下跌,这说明他们看好低位。吃单买卖比显示压力基本平衡(比特币1.05倍偏向买入,以太坊0.99倍偏向卖出)。市场广度深度为负,仅28.9%的山寨币上涨,恐惧和贪婪指数为19(极度恐惧),与本周早前持平。",
-  "stocksSummary": "美股下跌:标普500跌0.89%,纳斯达克跌0.97%。美元走强0.53%,反映避险资金流入。韩国市场因年终休市关闭(无交易)。香港股市大幅下跌——MiniMax跌7.23%,Zhipu AI跌6.61%,追踪市场情绪恶化。中国市场表现韧性,Unitree Robotics涨2.43%。大宗商品飙升:铜涨9.42%,原油(布伦特和WTI)涨4-5%,贵金属涨4-5%(白银+4.59%,铂族金属+5.17%),显示通胀对冲需求。",
+  "oneLine": "比特币下跌1.24%至49,300美元，以太坊上涨0.22%至1,595美元，在这个极度看空的交易日中仅有22%的山寨币上涨，美国监管机构的量子安全警告和机构信心衰退成为市场下行的主要背景。",
+  "caveman": "12月31号比特币稍微跌了点，以太坊几乎没动。市场非常害怕。在数百个小币中，只有约22%上升——其他全部下跌。这不是好信号。做空交易员保持头寸，说明他们预期价格继续跌。最大的交易员（最有钱的基金）仍在做多，但普通交易员在卖出。美国政府警告说：未来的超级电脑（量子计算机）可能破坏比特币的安全。这让人紧张。同时规则更严了——政府禁止了关于战争和暗杀的赌博。总体上这是个很让人担心的日子，恐惧在增长，人们想拿出资金。",
+  "priceVolumeSummary": "五家主要交易所对比特币收盘价约49,360美元高度一致，价格波动很小。币安交易量领先，达到148亿美元（BTC/USDT对），几乎是第二大交易所的三倍。",
+  "positioningSummary": "在五家交易所中，比特币融资费率均为负值（年化-2.96%至-10.67%），意味着做空者需要支付费用——这表明做空者预期价格下跌。币安比特币未平仓头寸下降3.6%，以太坊下降2.6%，显示交易员总体上在平仓。不过最大的交易员（头部交易员）仍然看多：比特币1.957:1，以太坊1.757:1的多空比，押注价格上涨。比特币的吃单买卖比（1.0456）显示略微激进的买入，但以太坊（0.988）显示略微激进的卖出。市场广度极度看空：币安山寨币永续合约中仅21.74%上涨——78%下跌。",
+  "stocksSummary": "韩国股市因年底休市无交易。香港股市大幅下跌：MiniMax下跌9.1%，智谱AI下跌7.7%，受AI和科技板块抛售影响。中国市场小幅上涨（宇树科技+2.2%）。币安商品永续合约在风险规避期间飙升：铜上涨9.83%，布伦特原油+5.14%，美国原油+3.97%，白银+4.70%——这是对硬资产的追逐。美国股市年末下跌：标普500指数（SPY代理）-0.89%，纳斯达克（ONEQ代理）-0.97%，美元指数（UUP代理）上涨0.53%。",
   "movers": [
     {
       "symbol": "TRIAUSDT",
-      "explanation": "没有发现明确的公开原因解释35.8%的涨幅。",
+      "explanation": "当日上涨35.78%，成交量1.677亿美元。加密新闻中未发现明确原因。",
       "hasCause": false
     },
     {
       "symbol": "C98USDT",
-      "explanation": "没有发现明确的公开原因解释28.9%的涨幅。",
+      "explanation": "上涨28.89%，成交量5960万美元。未在新闻源中找到相关公告。",
       "hasCause": false
     },
     {
       "symbol": "HOMEUSDT",
-      "explanation": "没有发现明确的公开原因解释24.9%的跌幅。",
+      "explanation": "当日下跌24.94%，成交量3.186亿美元。未在新闻中找到明确触发因素。",
       "hasCause": false
     }
   ],
   "news": {
     "topThree": [
       {
-        "headline": "比特币因量子安全提案修订而上涨后又下跌",
-        "what": "12月31日早期,比特币在加密开发者宣布Waystone(一项保护比特币钱包免受未来量子计算机攻击的提案)后跳升至$51,000。当交易员得知该提案将允许钱包选择退出量子保护时,这次涨幅随即逆转。同一天,美国国家安全局发布了后续通知,敦促紧急迁移至后量子密码术,引发了对时间表和保护缺口的担忧。",
-        "coins": "Bitcoin, Ethereum",
-        "timeUTC": "2026-12-31 22:08 UTC",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/"
+        "headline": "美国NSA和五个联邦机构加速后量子密码学迁移，制定更严格的截止期限",
+        "what": "国家网络总监办公室、NSA、CISA、NIST和国家情报总监联合发布警告，标记配对基密码学、DSA和已弃用的Diffie-Hellman为高风险。各机构制定加速阶段淘汰期限：较小的椭圆曲线（P-256、Ed25519）必须在2027年12月31日（一年后）更换，更强加密在2028年12月31日前完成，2032年12月31日完全禁用——所有期限均提前于原定的2030-2035目标。",
+        "coins": "所有比特币和以太坊资产；影响长期安全假设。",
+        "timeUTC": "2026-12-31 07:29 UTC",
+        "source": "CoinDesk / U.S. Agencies",
+        "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
       },
       {
-        "headline": "Bittensor安全失败导致229,000个TAO被盗",
-        "what": "Bittensor基金会披露,开发者未能在攻击者利用钱包迁移漏洞前应用之前发布的安全补丁,导致大约229,000个TAO代币被盗。调查将攻击者的钱包与19起始于9月的独立安全事件联系起来,表明存在系统性的利用模式。",
-        "coins": "Bittensor",
-        "timeUTC": "2026-12-31 14:31 UTC",
+        "headline": "加密风险投资2026年暴跌40%，预测市场占交易价值的27%",
+        "what": "加密风险投资相比上年下降，预测市场和AI相关项目获得了超额的交易价值份额。行业显示向数量较少但规模较大的交易集中，而非广泛的初创企业增长。反映了加密行业资本向特定主题的战略性转移。",
+        "coins": "广泛的行业指标；影响未来发展和协议融资。",
+        "timeUTC": "2026-12-31",
         "source": "The Block",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+        "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
       },
       {
-        "headline": "以太坊研究员警告隐私池面临量子漏洞风险",
-        "what": "以太坊研究员Justin Drake警告,依赖BN254椭圆曲线的注重隐私的DeFi池可能因美国国家安全局同一天提出的量子计算漏洞而在数天或数周内被清空。尽管Drake未提供可公开验证的证明,但这一警告加剧了以太坊协议中的后量子迁移担忧。",
-        "coins": "Ethereum",
-        "timeUTC": "2026-12-31 22:19 UTC",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed"
+        "headline": "监管收紧年底冲刺：特朗普禁止预测市场对冲突下注，议员质疑Polymarket存在可疑古巴袭击赌注",
+        "what": "美国政府限制预测市场接受关于战争和政治暗杀的赌注（死亡赌注法案）。同时参议员理查德·布卢门撒尔公开质问Polymarket首席执行官，指其在美国对古巴军事行动前存在可疑交易活动，标记了内幕交易风险。这表明在2027年前对加密原生市场的监管立场正在收紧。",
+        "coins": "Polymarket（预测市场平台）；更广泛的监管风险。",
+        "timeUTC": "2026-12-30–2026-12-31",
+        "source": "The Block / CNBC",
+        "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
       }
     ],
     "groups": {
       "Regulation and policy": [
         {
-          "headline": "美国国家安全局发布后续通知,标记椭圆曲线密码术需紧急迁移",
-          "what": "美国国家安全局及其他美国机构在12月31日发布后续通知,呼吁迅速迁移至后量子密码术,强调了更高的紧迫性和优先级。该警告标记椭圆曲线算法——大多数加密安全的基础——容易遭受未来量子计算机攻击。",
-          "coins": "Bitcoin, Ethereum, all crypto",
-          "timeUTC": "2026-12-31 15:36 UTC",
+          "headline": "纽约州使稳定币规则与联邦GENIUS法案一致，1月推出在即",
+          "what": "纽约州监管机构将稳定币许可证规则调整为与联邦框架一致，表明州联邦协调一致的稳定币监管方针。将在2027年1月生效。",
+          "coins": "所有稳定币（USDC、USDT等）",
+          "timeUTC": "2026-12-30",
           "source": "The Block",
-          "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
         },
         {
-          "headline": "柬埔寨拘留与$1.2亿比特币转账相关的朝鲜人,涉及欺诈计划",
-          "what": "柬埔寨当局在12月31日逮捕了一名朝鲜国民,涉嫌参与针对美国和加拿大公民的有组织网络欺诈。该人与大约$1.2亿的比特币转账有关,这些转账与更广泛的犯罪网络利用加密货币进行洗钱相关。",
-          "coins": "Bitcoin",
-          "timeUTC": "2026-12-31 08:00 UTC",
+          "headline": "法官叫停CFTC批准单只股票永续期货，判定机构行为违法",
+          "what": "联邦法官阻止CFTC批准单只股票永续期货合约，判定该机构超越了职权范围。这对加密和传统市场的衍生品扩展是一个挫折。",
+          "coins": "比特币和以太坊衍生品（受先例影响）。",
+          "timeUTC": "2026-12-29",
           "source": "The Block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079"
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+        }
+      ],
+      "Institutional flows and ETFs": [
+        {
+          "headline": "比特币现货ETF在2026年最后交易日吸引5300万美元流入；全年首次出现净流出",
+          "what": "美国现货比特币ETF在12月31日（年度最后交易日之一）获得5300万美元净流入，但2026年累计流出约73.4亿美元——有望成为2024年1月现货ETF推出以来首个全年净流出的年份。反映了尽管偶有流入日，但机构投资者热情在衰减。",
+          "coins": "比特币ETF（IBIT、FBTC等）",
+          "timeUTC": "2026-12-31",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
         }
       ],
       "Hacks, exploits and outages": [
         {
-          "headline": "虚假Android VPN应用利用用户窃取加密钱包私钥",
-          "what": "卡巴斯基研究人员发现一个伪装成VPN应用的Android后门,可以从用户手机中提取加密钱包私钥。这个恶意应用展示了对加密货币持有者移动设备安全的持续威胁。",
-          "coins": "General (all crypto affected)",
-          "timeUTC": "2026-12-31 10:01 UTC",
+          "headline": "Bittensor开发者未在229,000 TAO被盗前应用已发布的安全补丁",
+          "what": "攻击者利用Bittensor钱包迁移过程中的已知漏洞，盗取约229,000 TAO代币（协议流通供应量的重要部分）。调查发现开发者在漏洞被利用时尚未部署之前发布的安全补丁。",
+          "coins": "TAO（Bittensor）",
+          "timeUTC": "2026-12-31",
           "source": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+        },
+        {
+          "headline": "卡巴斯基发现伪造Android VPN应用程序窃取加密钱包私钥",
+          "what": "安全研究人员发现一个伪装成VPN应用程序的Android后门，设计用来窃取加密钱包私钥和助记词。用户以为在下载合法的隐私工具，实际上正在暴露钱包凭证。",
+          "coins": "所有币种；影响用户资金托管安全。",
+          "timeUTC": "2026-12-31",
+          "source": "The Block / Kaspersky",
           "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+        }
+      ],
+      "Traditional markets": [
+        {
+          "headline": "美国联邦储备委员会发布12月8-9日FOMC会议记录，鹰派立场预示持续的利率压力",
+          "what": "联邦储备委员会12月中旬政策会议的记录显示，委员会成员支持谨慎的政策方针，对近期降息的兴趣不大。于12月30日在收盘后发布。背景：加密市场对美联储利率路径敏感。",
+          "coins": "所有币种；影响宏观背景。",
+          "timeUTC": "2026-12-30（背景来自12月8-9日会议）",
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
         }
       ],
       "Unconfirmed and watch items": [
         {
-          "headline": "比特币活跃地址跌至2019年以来新低,尽管交易量上升",
-          "what": "比特币的活跃地址数一周内下降11%,跌至2019年以来的最低水平,尽管圣诞周期间日交易量上升37%,网络交易费降至2020年1月以来的最低水平。活跃地址下降与交易量上升之间的明显矛盾值得关注,以了解是否存在头寸集中迹象。",
-          "coins": "Bitcoin",
-          "timeUTC": "2026-12-31 22:32 UTC",
+          "headline": "以太坊研究员警告隐私协议漏洞威胁5亿美元，呼吁紧急提现",
+          "what": "研究员Justin Drake警告依赖BN254椭圆曲线的隐私池（受量子风险影响）可能在数天或数周内被清空，可能危及5亿美元。Drake未提供公开可验证的漏洞证明，状态仍未确认。",
+          "coins": "以太坊隐私协议。",
+          "timeUTC": "2026-12-31",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return"
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
         },
         {
-          "headline": "以太坊在现实资产代币化中的份额在2026年从80%跌至14%",
-          "what": "以太坊在现实资产(RWA)代币化交易量中的份额从80%崩跌至仅14%,而链上RWA总价值在2026年增长65%达$41.6亿。其他区块链在这个高增长领域抢占了以太坊的市场份额,这引发了对竞争力定位的疑问。",
-          "coins": "Ethereum",
-          "timeUTC": "2026-12-31 17:00 UTC",
-          "source": "The Block",
-          "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979"
+          "headline": "【12月30日背景】比特币开发者在量子安全计划上妥协；Waystone修订允许独立secp256k1",
+          "what": "由Antoine Poinsot领导的比特币核心开发者修订了Waystone量子升级提议，允许仅使用secp256k1作为有效选项（而不是在所有情况下要求更强的方案）。妥协旨在在钱包制造商和节点运营商间建立更广泛的共识，但一些开发者认为这样做可能导致资产对未来量子威胁的保护不足。",
+          "coins": "比特币",
+          "timeUTC": "2026-12-30 21:43 UTC（在报告日期前发布）",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
         }
       ]
     }
@@ -100,136 +128,48 @@
   "etfFlows": null,
   "calendarNotes": [
     {
-      "event": "Inflation data releases: Germany CPI (Jan 5), Australia CPI (Jan 6), Eurozone Flash CPI (Jan 6), China CPI (Jan 9)",
-      "typicalReaction": "通胀数据意外可能会引发波动性,因为交易员会重新定价利率预期。高于预期的通胀通常会增强美元强势,如果市场预期未来降息减少,可能会对加密货币估值造成阻力。"
+      "event": "Germany CPI Flash (January 2027) — Tue 05 Jan 13:00 UTC",
+      "typicalReaction": "欧元区中等影响数据。如果通胀保持高位，可能对包括加密在内的风险资产造成压力。"
     },
     {
-      "event": "US employment and services reports: ISM Manufacturing (Jan 5), ISM Services (Jan 7)",
-      "typicalReaction": "制造业和就业强势可能会改变市场情绪和美联储预期。更强劲的数据可能会减少风险偏好,有利于法币而非加密货币等高风险资产。"
+      "event": "U.S. ISM Manufacturing PMI (January 2027) — Tue 05 Jan 15:00 UTC",
+      "typicalReaction": "美国经济健康指标。弱数据可能引发风险规避；强数据可能支持美元并对加密造成压力。"
     }
   ],
   "glossary": [
     {
-      "term": "山寨币",
-      "definition": "除比特币和以太坊外的加密货币。"
+      "term": "广度（市场广度）",
+      "definition": "市场中当日上涨的币种占比与下跌币种的百分比。高广度（高于50%）看涨；低广度（低于30%）看跌，表明市场信念不足。"
     },
     {
-      "term": "年化",
-      "definition": "表示为年度利率(例如,2.8%年化意味着如果该利率持续整年,总额将为2.8%)。"
+      "term": "恐惧与贪婪指数",
+      "definition": "衡量投资者情绪的情绪指标（0-100分，其中0=极度恐惧，100=极度贪婪）。极度恐惧（低于25）通常预示投降和超卖；极度贪婪（高于75）预示潜在的超买。"
     },
     {
-      "term": "后门",
-      "definition": "软件中隐藏的访问点,允许未授权进入设备或系统。"
-    },
-    {
-      "term": "区块链",
-      "definition": "分布式数字账本技术,记录交易并是加密货币的基础。"
-    },
-    {
-      "term": "漏洞",
-      "definition": "对安全系统或钱包的未授权访问或危害。"
-    },
-    {
-      "term": "衍生品",
-      "definition": "价值取决于比特币等基础资产的金融合约;包括期货和永续合约。"
-    },
-    {
-      "term": "椭圆曲线密码术",
-      "definition": "用于保护加密货币密钥的数学系统;被认为容易遭受未来量子计算机攻击。"
-    },
-    {
-      "term": "股票",
-      "definition": "公司的股份。"
-    },
-    {
-      "term": "交易所交易基金",
-      "definition": "持有比特币等资产的投资基金,在股票交易所像普通股一样交易。"
-    },
-    {
-      "term": "恐惧和贪婪指数",
-      "definition": "市场情绪指标,范围从0(极度恐惧)到100(极度贪婪),反映总体投资者心理。"
-    },
-    {
-      "term": "资金费率",
-      "definition": "交易员之间的定期支付,多头(看涨)和空头(看跌)头寸之间的支付,旨在保持合约价格与现货市场价格接近。"
-    },
-    {
-      "term": "通胀对冲",
-      "definition": "购买预期在经济范围内价格上升时增值的资产,保护财富免受购买力损失。"
-    },
-    {
-      "term": "多头",
-      "definition": "价格上升的赌注或头寸。"
+      "term": "融资费率",
+      "definition": "在永续（杠杆）期货合约中，多头和空头交易者相互支付的周期性费用。负融资费率意味着空头支付多头（表明交易者预期价格下跌）。正融资费率意味着多头支付空头（表明交易者预期价格上升）。"
     },
     {
       "term": "多空比",
-      "definition": "持有看涨(多头)头寸的交易员比例与看跌(空头)头寸的比例。"
+      "definition": "看多头寸（看多）与看空头寸（看空）的比例。比例高于1.0表明更多交易者看涨；低于1.0表明更多交易者看跌。"
     },
     {
       "term": "标记价格",
-      "definition": "衍生品交易所上用于计算资金费用和合约估值的参考价格,旨在反映公平价值。"
+      "definition": "用于计算期货合约和融资费用的参考价格。设计用来保持接近现货价格（真实市场价格），以防止操纵。"
     },
     {
       "term": "未平仓头寸",
-      "definition": "在交易所保持开放的衍生品合约的总价值或数量(多头和空头组合)。"
-    },
-    {
-      "term": "未平仓头寸变化",
-      "definition": "一定时期内未平仓头寸总数的百分比变化,表明交易员是否在增加或减少杠杆。"
-    },
-    {
-      "term": "链上",
-      "definition": "在区块链本身上发生的活动,相对于传统交易所的链外交易。"
-    },
-    {
-      "term": "后量子密码术",
-      "definition": "设计用来抵抗量子计算机攻击的新密码学方法,量子计算机最终可能破坏当前加密方法。"
-    },
-    {
-      "term": "私钥",
-      "definition": "控制访问和加密货币所有权的秘密密码学密钥。"
-    },
-    {
-      "term": "量子计算机",
-      "definition": "使用量子力学的理论先进计算机,最终可能能够破坏当前在加密中使用的加密方法。"
-    },
-    {
-      "term": "现实资产",
-      "definition": "传统资产,如债券、证券或商品,转换为可在区块链上追踪和交易的数字代币。"
-    },
-    {
-      "term": "避险流动",
-      "definition": "在不确定或市场压力期间资金流向更安全、波动性更低的资产。"
-    },
-    {
-      "term": "空头",
-      "definition": "价格下降的赌注或头寸。"
+      "definition": "市场或交易所中开放的杠杆合约（期货或永续）总数。上升的未平仓头寸表明交易者在增加头寸；下降的未平仓头寸表明头寸正在平仓或清算。"
     },
     {
       "term": "吃单买卖比",
-      "definition": "比较激进买单与激进卖单的比率(高于1.0表示更多激进买入;低于1.0表示更多激进卖出)。"
+      "definition": "市价买入成交量与市价卖出成交量的比例。高于1.0表明更激进的买入；低于1.0表明更激进的卖出。"
     },
     {
-      "term": "代币化",
-      "definition": "将现实资产转换为数字代币的过程,可在区块链上追踪和交易。"
-    },
-    {
-      "term": "交易所",
-      "definition": "买卖衍生品的加密货币交易所或交易平台。"
-    },
-    {
-      "term": "安全缺陷",
-      "definition": "软件中的安全缺陷,可能被攻击者利用以获得未授权访问或窃取数据。"
-    },
-    {
-      "term": "波动性",
-      "definition": "价格波动的幅度或市场波动和不确定性的程度。"
-    },
-    {
-      "term": "钱包",
-      "definition": "存储加密货币和访问及转移所需私钥的软件或硬件。"
+      "term": "头部交易员多空比",
+      "definition": "最大交易员（通常是大型基金或机构）之间的多空比，不包括所有账户。高比例（高于1.5）表明最大的交易员强烈看涨。"
     }
   ],
   "_source": "cli-zh",
-  "_from": "9bde74352b81db90"
+  "_from": "707887f30a2a5cff"
 }
