@@ -1,0 +1,147 @@
+{
+  "oneLine": "比特币和以太坊在2027年元旦暴跌,极端恐慌笼罩市场,仅14%的币种上涨,同时立法者和协议漏洞加剧了监管和安全隐患。",
+  "caveman": "在2027年1月1日,比特币下跌4%,以太坊下跌3%。几乎所有其他币都跌了——那天只有7个币中的1个上涨。整个市场充满恐慌,大家都在卖币。发生了三件重要的事:在韩国,他们的新加密货币规则卡壳了,可能今年行不通。在美国,国会有了新领导,他们不喜欢加密货币。还有一个叫Relay的平台被黑了,不得不关闭。这是很令人担忧的一天。",
+  "priceVolumeSummary": "比特币跌至$47,275,以太坊跌至$1,546,成交量巨大;币安领先,比特币成交量86亿美元,以太坊成交量60亿美元,所有主要交易所的价格走势一致下跌。",
+  "positioningSummary": "资金费率在大多数交易所转向负值(OKX年化-4.3%,币安-6.6%),意味着做空交易者要付钱来维持看跌头寸。未平仓合约几乎没动(比特币上升0.5%),但大户仍然大幅看多,比例为2.18:1。尽管价格急剧下跌,散户仍在逢低买入——每分钟的Taker买卖比1.026显示买入比卖出略多一些。市场广度只有13.7%的币种上涨,确认抛售是广泛的、而非针对性的。",
+  "stocksSummary": "美国股市和亚洲股市因元旦休市,这些交易所没有开盘。美国原油(WTI)上涨4.71%,反映了经济担忧。",
+  "movers": [
+    {
+      "symbol": "BANUSDT",
+      "explanation": "小盘币成交量是正常水平的79倍;未发现明确的公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "USUSDT",
+      "explanation": "小盘币成交量是正常水平的115倍;未发现明确的公开原因。",
+      "hasCause": false
+    },
+    {
+      "symbol": "BICOUSDT",
+      "explanation": "小盘币成交量是正常水平的165倍;未发现明确的公开原因。",
+      "hasCause": false
+    }
+  ],
+  "news": {
+    "topThree": [
+      {
+        "headline": "新年新国会准备搅局加密货币派对——Warren、Waters和Brown掌权",
+        "what": "Elizabeth Warren(参议院银行委员会主席)、Maxine Waters(众议院金融服务委员会主席)和Sherrod Brown(参议院农业委员会主席)在新的民主党控制的国会中担任要职。业内人士预期加密货币和预测市场的监管审查会加强,重点关注伦理问题。",
+        "coins": "All (policy impact)",
+        "timeUTC": "2027-01-01 around 22:27 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986"
+      },
+      {
+        "headline": "韩国里程碑式加密货币法案因两大分歧卡在困局",
+        "what": "韩国《数字资产基本法》原本被期待成为里程碑式框架,但因两项条款而陷入僵局:交易所所有权上限20%(被批为国家没收)和银行必须在稳定币联盟中持股50%以上(被视为将金融科技降低为银行承包商)。一位分析师对该法案在2027年的运行机会描述为\"谨慎悲观\"。",
+        "coins": "All (policy/market access)",
+        "timeUTC": "2027-01-01 around 01:21 UTC",
+        "source": "The Block",
+        "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
+      },
+      {
+        "headline": "2027年伊始Relay暂停服务,疑似遭$11M漏洞攻击",
+        "what": "跨链协议Relay在区块链调查员ZachXBT发现$10.9百万漏洞后,暂停了所有EVM兼容链上的服务。该平台向用户保证客户资金没有风险,称已查明根本原因并在开发修复方案。",
+        "coins": "Relay (protocol exploit)",
+        "timeUTC": "2027-01-01 around 21:43 UTC",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      }
+    ],
+    "groups": {
+      "Regulation and policy": [
+        {
+          "headline": "新年新国会准备搅局加密货币派对——Warren、Waters和Brown掌权",
+          "what": "Elizabeth Warren(参议院银行委员会主席)、Maxine Waters(众议院金融服务委员会主席)和Sherrod Brown(参议院农业委员会主席)在新的民主党控制的国会中担任要职。业内人士预期加密货币和预测市场的监管审查会加强,重点关注伦理问题。",
+          "coins": "All (policy impact)",
+          "timeUTC": "2027-01-01 around 22:27 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986"
+        },
+        {
+          "headline": "韩国里程碑式加密货币法案因两大分歧卡在困局",
+          "what": "韩国《数字资产基本法》原本被期待成为里程碑式框架,但因两项条款而陷入僵局:交易所所有权上限20%(被批为国家没收)和银行必须在稳定币联盟中持股50%以上(被视为将金融科技降低为银行承包商)。一位分析师对该法案在2027年的运行机会描述为\"谨慎悲观\"。",
+          "coins": "All (policy/market access)",
+          "timeUTC": "2027-01-01 around 01:21 UTC",
+          "source": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
+        }
+      ],
+      "Hacks, exploits and outages": [
+        {
+          "headline": "2027年伊始Relay暂停服务,疑似遭$11M漏洞攻击",
+          "what": "跨链协议Relay在区块链调查员ZachXBT发现$10.9百万漏洞后,暂停了所有EVM兼容链上的服务。该平台向用户保证客户资金没有风险,称已查明根本原因并在开发修复方案。",
+          "coins": "Relay (protocol exploit)",
+          "timeUTC": "2027-01-01 around 21:43 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "Unconfirmed and watch items": [
+        {
+          "headline": "比特币挖矿难度首次出现年度下降,AI重塑行业",
+          "what": "比特币挖矿难度在2026年下降了14.6%——这是有记录以来的首次年度下降。下降反映了比特币价格下跌和矿工盈利压力。大约1.5吉瓦的挖矿基础设施已转换为AI数据中心,由于长期AI合同将设施锁定在加密货币用途之外,引发了对未来算力恢复的担忧。",
+          "coins": "BTC (industry/technical)",
+          "timeUTC": "2027-01-01 around 20:27 UTC",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ]
+    }
+  },
+  "etfFlows": null,
+  "calendarNotes": [
+    {
+      "event": "Germany CPI Flash (January 2027) — Tue 05 Jan, 13:00 UTC",
+      "typicalReaction": "中等影响数据;如果通胀意外,通常推动欧元波动和总体风险情绪。"
+    },
+    {
+      "event": "US ISM Manufacturing PMI (January 2027) — Tue 05 Jan, 15:00 UTC",
+      "typicalReaction": "中等影响的美国数据;较弱的制造业数据通常会软化美元并支持加密货币等风险资产。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "恐贪指数",
+      "definition": "一个情绪指标,从极度恐慌(0)到极度贪婪(100),由市场波动率、动量、社交媒体、成交量和主导地位指标推导而来。低值(极度恐慌)表示认输和潜在的恐慌抛售。"
+    },
+    {
+      "term": "资金费率",
+      "definition": "永续合约中多头和空头交易者之间的定期支付。负资金费率意味着空头付给多头(看跌情绪);正资金费率意味着多头付给空头(看涨情绪)。年化费率显示持仓一整年的成本或收益。"
+    },
+    {
+      "term": "多空比",
+      "definition": "交易所交易者中多头杠杆(看涨押注)与空头杠杆(看跌押注)的比率。高于1.0表示看涨头寸更多;低于1.0表示看跌头寸更多。"
+    },
+    {
+      "term": "市场广度",
+      "definition": "当天上升的币种或资产相对下跌的比例。极低的广度(如13.7%上升)表示广泛抛售而非选择性疲软,表明市场压力。"
+    },
+    {
+      "term": "标记价格",
+      "definition": "交易所在衍生品市场中用来计算资金费用和清算的参考价格。它通过纳入现货市场和指数价格来保持接近现货价格。"
+    },
+    {
+      "term": "未平仓合约",
+      "definition": "衍生品市场中所有未平仓多头和空头合约的总美元价值。上升的未平仓合约意味着新杠杆被添加;下降的未平仓合约意味着头寸被平仓或被清算。"
+    },
+    {
+      "term": "未平仓合约变化",
+      "definition": "报告期内总未平仓合约的百分比增加或减少。正变化表示新杠杆进入市场;负变化表示净清算。"
+    },
+    {
+      "term": "头寸布局",
+      "definition": "市场中多头杠杆与空头杠杆的当前平衡,由多空比和未平仓合约趋势所显示。用于衡量交易者是在押注价格上升还是下跌。"
+    },
+    {
+      "term": "Taker买卖比",
+      "definition": "主动买单(\"Taker\"接受当前卖价)与主动卖单(\"Taker\"接受当前买价)的比率。高于1.0表示买入更激进;低于1.0表示卖出更激进。"
+    },
+    {
+      "term": "大户多空比",
+      "definition": "交易所最大交易者(鲸鱼)之间多头与空头杠杆的比率,通常被视为市场方向的领先指标。高比率表示鲸鱼看涨;低比率表示最大玩家中存在看跌情绪。"
+    }
+  ],
+  "_source": "cli-zh",
+  "_from": "a048519334ea27ee"
+}
